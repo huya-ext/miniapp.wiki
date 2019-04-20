@@ -1,4 +1,4 @@
-![](http://hd.huya.com/gzopen/img/dw-card.jpg)
+![](https://v-cms-img.huya.com/huya/hy-ext/logo.png)
 
 ## 虎牙小程序
 * 虎牙小程序是一款可以由第三方开发者在虎牙直播间内开发视频与观众互动程序的应用，例如小游戏，直播数据展示，互动投票等。
@@ -11,4 +11,9 @@
 * 丰富的Open Api
     * 为开发者提供诸如弹幕、订阅、支付、消息推送等api,让直播间能够孵化出更强大的应用。
 
-
+## 如何开发小程序
+* [快速接入](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
+* [开发者中心](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
+* [开发者后台服务](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
+* [API使用](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
+* [脚手架](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
