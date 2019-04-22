@@ -1,4 +1,4 @@
-## 使用说明
+## 开发说明
 
 * [快速上手](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [脚手架](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
