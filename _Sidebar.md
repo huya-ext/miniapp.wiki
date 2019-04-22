@@ -4,6 +4,7 @@
 * [脚手架](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [API](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [EBS(开发者后台)](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [历史版本](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
 ## EMS(开发者中心)
 
@@ -16,10 +17,6 @@
 
 * [小程序安装与卸载](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
-## 版本说明
-
-* [V1.0](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [V2.0](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
 ## 联系我们
 
