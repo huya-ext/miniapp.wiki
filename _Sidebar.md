@@ -1,25 +1,26 @@
-## 开发说明
+## Getting Start
 
-* [快速上手](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+## 前端开发指南
 * [脚手架](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [API](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [EBS(开发者后台)](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [历史版本](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
-## EMS(开发者中心)
-
-* [创建小程序](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [提测](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [发布](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+## 开发者中心
+* [创建](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [提测与发布](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [审核](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
-## 商店
+## 小程序商店
+* 建设中。。
 
-* [小程序安装与卸载](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+## SDK & API使用
+* [SDK文档](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [历史版本说明](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [开放api](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [开发者后台api](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
 
 ## 联系我们
-
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [issue](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * Email: hy-ext@huya.com
+
