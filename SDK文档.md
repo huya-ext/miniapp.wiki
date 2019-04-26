@@ -237,15 +237,7 @@ hyExt.context.leadBarrage().then(() => {
 
 ### `hyExt.context.showActivityBadge()`
 
-**【观众端专用】**互动通道扩展专用，显示图标红点。WEB的效果如下：
-
-![WEB红点效果](./assets/activity-badge-web.png)
-
-APP：
-
-![APP红点效果](./assets/activity-badge-app.jpg)
-
-例子：
+**【观众端专用】**互动通道扩展专用，显示图标红点，例子：
 
 ```javascript
 hyExt.context.showActivityBadge()
@@ -255,15 +247,7 @@ hyExt.context.showActivityBadge()
 
 ### `hyExt.context.showToast(msg)`
 
-显示一个通用的Toast样式提示。WEB的效果如下：
-
-![WEB Toast效果](./assets/toast-web.png)
-
-APP：
-
-![APP Toast效果](./assets/toast-app.jpg)
-
-例子：
+显示一个通用的Toast样式提示，例子：
 
 ```javascript
 hyExt.context.showToast('我是提示')
