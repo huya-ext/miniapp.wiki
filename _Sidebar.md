@@ -13,7 +13,7 @@
 * 建设中。。
 
 ## [SDK & API使用](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [SDK文档](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [SDK文档](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)
 * [历史版本说明](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [开放api](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [开发者后台api](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
