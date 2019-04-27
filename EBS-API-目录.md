@@ -13,4 +13,4 @@
 接口名 |说明
 ------------------|----------------
 [deliverByUnionId](https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId)                |用户单播接口
-[deliverRoomByUnionId](https://github.com/TarsCloud/Tars/blob/master/docs/deliverRoomByUnionId.md)             |直播间广播接口
+[deliverRoomByUnionId](https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverRoomByUnionId)             |直播间广播接口
