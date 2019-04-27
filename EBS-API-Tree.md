@@ -1,0 +1,16 @@
+## EBS API 说明
+
+
+### 公用说明
+
+目录 |说明
+------------------|----------------
+[EBS鉴权说明](https://github.com/TarsCloud/Tars/blob/master/docs/tars_http.md)                |鉴权方式说明
+[错误码列表](https://github.com/TarsCloud/Tars/blob/master/docs/tars_idc_set.md)             |接口错误码说明
+
+### 接口说明
+
+接口名 |说明
+------------------|----------------
+[deliverByUnionId](https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId)                |用户单播接口
+[deliverRoomByUnionId](https://github.com/TarsCloud/Tars/blob/master/docs/deliverRoomByUnionId.md)             |直播间广播接口
