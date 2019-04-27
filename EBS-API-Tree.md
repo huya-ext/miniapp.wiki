@@ -5,7 +5,7 @@
 
 目录 |说明
 ------------------|----------------
-[EBS鉴权说明](https://github.com/TarsCloud/Tars/blob/master/docs/tars_http.md)                |鉴权方式说明
+[EBS鉴权说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/EBS%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)                |鉴权方式说明
 [错误码列表](https://github.com/TarsCloud/Tars/blob/master/docs/tars_idc_set.md)             |接口错误码说明
 
 ### 接口说明
