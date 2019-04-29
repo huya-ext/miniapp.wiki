@@ -7,7 +7,7 @@ hyext是虎牙小程序的前端开发脚手架，它提供了一套无需配置
 hyext的安装非常简单，在终端执行如下命令即可！            
 
 ```
-	npm install -g hyext
+npm install -g hyext
 ```
 
 ## 分类            
@@ -23,7 +23,7 @@ hyext的安装非常简单，在终端执行如下命令即可！
 要创建新应用，您可以使用如下方式：                      
 
 ```
-	hyext init myApp
+hyext init myApp
 ```
            
 这个命令将给出一个选项，你可以选择其中的某个框架作为应用的开发基础:                 
@@ -66,34 +66,34 @@ myApp
 无论是web端还是app端的初始化，均没有配置或复杂的文件夹结构，只是构建应用程序所需的文件。 安装完成后，您可以打开项目文件夹：                 
 
 ```
-	cd myApp
+cd myApp
 ```
              
 ## 脚本命令    
 
 在新创建的项目中，您可以运行一些内置命令：                
 
-### 一     
+### 一 开发模式    
 
 ```
-	hyext run dev
+hyext run dev
 ```
 
 在开发模式下运行应用程序。 对于web端，打开http://localhost:8080以在浏览器中查看它；对于app端，将生成一个二维码，使用虎牙小程序开发者app扫码查看它.
 
                                     
-### 二
+### 二 生产模式
 
 ```
-	hyext run build
+hyext run build
 ```
 
 只对web端有效，产生打包后的代码到项目工程下的dist目录。                     
 
-### 三
+### 三 打包上传模式
 
 ```
-	hyext run release
+hyext run release
 ```
 
 生成上传源码目录。对于web端，将在项目工程下生成web目录;对于app端，将在项目工程下生成app目录。                                    
@@ -103,10 +103,10 @@ myApp
 
 [](https://github.com/huya-ext/miniapp/wiki/images/test-zip.png)
 
-### 四  
+### 四 更新SDK
 
 ```
-	hyext run update
+hyext run update
 ```
 
 只对app端有效，用于更新虎牙小程序app SDK.
