@@ -1,6 +1,6 @@
 # 开始    
 
-hyext是虎牙小程序的前端开发脚手架，它提供了一套无需配置的现代构建设置。
+hyext是虎牙小程序的前端开发脚手架，它提供了一套无需配置的现代构建工具。
 
 ## 安装 
 
@@ -28,7 +28,7 @@ hyext init myApp
            
 这个命令将给出一个选项，你可以选择其中的某个框架作为应用的开发基础:                 
 
-[](https://github.com/huya-ext/miniapp/wiki/images/hyext-init.png)
+![](https://github.com/huya-ext/miniapp/wiki/images/hyext-init.png)
 
 ### web端选项   
 
@@ -101,7 +101,7 @@ hyext run release
 
 如：test.zip
 
-[](https://github.com/huya-ext/miniapp/wiki/images/test-zip.png)
+![](https://github.com/huya-ext/miniapp/wiki/images/test-zip.png)
 
 ### 四 更新SDK
 
