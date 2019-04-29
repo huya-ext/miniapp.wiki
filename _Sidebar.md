@@ -1,7 +1,7 @@
 ## Getting Start
 
 ## [前端开发指南](https://github.com/huya-ext/miniapp/wiki/frontendGuide)
-* [脚手架](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [脚手架](https://github.com/huya-ext/miniapp/wiki/hyext)
 * [调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
 ## [开发者中心](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
