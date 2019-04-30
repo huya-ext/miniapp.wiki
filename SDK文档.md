@@ -1,12 +1,13 @@
-## 前端扩展SDK接口文档（1.1.0）
+# 前端扩展SDK接口
 
-## 伪代码
+## 接口概述
 
 ```javascript
 var hyExt = {
   observer: {
     on: (topic, message => void) => void,
-    off: (topic, onFunc) => void
+    off: (topic, onFunc) => void,
+    emit: (topic, message) => Promise()
   },
   context: {
     on: (topic, message => void) => void,
@@ -24,7 +25,9 @@ var hyExt = {
     onBarrageChange: (options, barrageInfo => void) => void,
     // 通用ui
     showActivityBadge: () => Promise(),
-    showToast: msg => Promise()
+    showToast: msg => Promise(),
+    // 用户信息相关
+    getUserInfo: () => Promise({ userNick, userAvatar })
   },
   logger: {
     debug: (...args) => void,
@@ -34,7 +37,9 @@ var hyExt = {
   },
   storage: {
     getItem: key => Promise(obj),
-    setItem: (key, value) => Promise()
+    setItem: (key, value) => Promise(),
+    getKeys: () => Promise(keys),
+    removeItem: key => Promise()
   },
   requestEbs: ({ header, host, port, path, httpMethod, param, cookies }) => Promise({ res, msg }),
   onLoad: (() => void) => void,
@@ -46,13 +51,7 @@ var hyExt = {
 
 ## 消息通道相关
 
-扩展SDK为扩展业务提供了一套消息通道，供扩展服务器（EBS）给扩展前端推送消息：
-
-```javascript
-hyExt.observer.on('foo', message => {
-  hyExt.logger.info('recieve a message from ebs', message)
-})
-```
+扩展SDK为扩展业务提供了一套消息通道，供扩展服务器（EBS）给扩展前端推送消息。
 
 ### `hyExt.observer.on(topic, message => void)`
 
@@ -62,12 +61,39 @@ hyExt.observer.on('foo', message => {
 2. 回调函数，其中：
     1. `message`：消息内容，SDK会使用`JSON.parse()`对原始消息内容进行反序列化
 
+例子：
+
+```javascript
+hyExt.observer.on('foo', message => {
+  hyExt.logger.info('收到扩展后台推送过来的消息', message)
+})
+```
+
 ### `hyExt.observer.off(topic, onFunc)`
 
 方法，取消监听，其中：
 
 1. `topic`：取消监听的事件名。
 2. `onFunc`：调用`huyaExt.observer.on()`时传入的函数的引用。
+
+### `hyExt.context.emit(topic, message)`
+
+**【主播端专用】**主播端发起消息广播，其中：
+
+1. `topic`：消息名
+2. `message`：消息内容
+
+例子：
+
+```javascript
+// 观众端
+hyExt.observer.on('test', msg => {
+  hyExt.logger.info('收到扩展后台推送过来的消息')
+})
+
+// 主播端
+hyExt.observer.emit('test', 'msg')
+```
 
 ## 宿主（上下文）相关
 
@@ -144,18 +170,18 @@ hyExt.context.getSubscriberSummary().then(subscriberSummary => {
 
 其中`subscriberSummary`的结构为：
 
-* TODO
+* `subscribeList`：订阅者列表，其中每一项的结构：
+    * `userNick`：用户昵称
 
 ### `hyExt.context.onSubscriberChange(options, subscriberInfo => void)`
 
 **【主播端专用】**监听订阅者变化，其中：
 
-1. `options`：过滤条件，具体格式见上文。
+1. `options`：过滤条件，其中：
+    * `userNick`：根据用户昵称进行过滤
 2. 回调函数，其中：
     1. `subscriberInfo`：订阅者的信息，其中：
-        * `nick`：送礼人的昵称
-        * `avatarUrl`：送礼人的头像地址
-        * `gender`：送礼人的性别
+        * `subscribeList`：订阅者列表，结构见上文
 
 ### `hyExt.context.leadGift()`
 
@@ -237,7 +263,15 @@ hyExt.context.leadBarrage().then(() => {
 
 ### `hyExt.context.showActivityBadge()`
 
-**【观众端专用】**互动通道扩展专用，显示图标红点，例子：
+**【观众端专用】**互动通道扩展专用，显示图标红点。WEB的效果如下：
+
+![WEB红点效果](./assets/activity-badge-web.png)
+
+APP：
+
+![APP红点效果](./assets/activity-badge-app.jpg)
+
+例子：
 
 ```javascript
 hyExt.context.showActivityBadge()
@@ -247,7 +281,15 @@ hyExt.context.showActivityBadge()
 
 ### `hyExt.context.showToast(msg)`
 
-显示一个通用的Toast样式提示，例子：
+显示一个通用的Toast样式提示。WEB的效果如下：
+
+![WEB Toast效果](./assets/toast-web.png)
+
+APP：
+
+![APP Toast效果](./assets/toast-app.jpg)
+
+例子：
 
 ```javascript
 hyExt.context.showToast('我是提示')
@@ -256,6 +298,24 @@ hyExt.context.showToast('我是提示')
 ```
 
 **注意：调用频次为1次/分钟。**
+
+### `hyExt.context.getUserInfo()`
+
+获取当前用户（观众或者主播）的用户信息，暂时只有用户昵称和头像，**需要用户授权后方能使用**。返回一个`Promise`，其中：
+
+1. `userNick`：当前用户的昵称
+2. `userAvatarUrl`：当前用户的头像地址
+
+例子：
+
+```javascript
+hyExt.context.getUserInfo().then(({ userNick, userAvatarUrl }) => {
+  hyExt.logger.info('用户昵称', userNick)
+  hyExt.logger.info('用户头像地址', userAvatarUrl)
+}).catch(err => {
+  hyExt.logger.warn('获取用户信息失败', err)
+})
+```
 
 ## 日志相关
 
@@ -286,10 +346,25 @@ hyExt.logger.info('Hello world!')
 虎牙扩展SDK为扩展开发者提供了少量数据的KV存储：
 
 ```javascript
-hyExt.storage.setItem('key', val).then(() => {
-  hyExt.storage.getItem('key').then(val => {
-    hyExt.logger.info('key', val)
+// 主播端
+hyExt.storage.setItem('key', val)
+  .then(() => hyExt.storage.getKeys())
+  .then(keys => {
+    hyExt.logger.info('当前存储的key有', keys)
+    return hyExt.storage.removeItem('key')
   })
+  .then(() => {
+    hyExt.logger.info('删除成功')
+  })
+  .catch(err => {
+    hyExt.logger.warn('操作失败', err)
+  })
+
+// 主播端和观众端通用
+hyExt.storage.getItem('key').then(val => {
+  hyExt.logger.info('获取成功', val)
+}).catch(err => {
+  hyExt.logger.warn('获取失败', err)
 })
 ```
 
@@ -303,10 +378,22 @@ hyExt.storage.setItem('key', val).then(() => {
 
 ### `hyExt.storage.setItem(key, val)`
 
-设置一个键对应的值，其中：
+**【主播端专用】**设置一个键对应的值，其中：
 
 1. `key`：键
 2. `val`：值
+
+返回一个`Promise`。
+
+### `hyExt.storage.getKeys()`
+
+**【主播端专用】**获取存储中所有的键值的集合，返回一个`Promise`。
+
+### `hyExt.storage.removeItem(key)`
+
+**【主播端专用】**删除一个键对应的值，其中：
+
+1. `key`：键
 
 返回一个`Promise`。
 
@@ -339,6 +426,7 @@ hyExt.requestEbs({
 
 1. `9001`：用户取消登陆。
 2. `9002`：用户拒绝授权。
+3. `9003`：调用超时
 3. 待定。
 
 ### `requestEbs({ header, host, port, path, httpMethod, param, cookies }) => Promise({ res, msg, ebsResponse })`
