@@ -4,10 +4,15 @@
 * [脚手架](https://github.com/huya-ext/miniapp/wiki/脚手架)
 * [调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
-## [开发者中心](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [创建](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [提测与发布](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [审核](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+## [开发者中心](./ems.md)
+* [简介](./ems.md#简介)
+* [创建小程序](./ems.md#1-创建小程序)
+* [创建版本](./ems.md#21-创建版本)
+* [开发](./ems.md#22-版本开发)
+* [设置](./ems.md#23-版本设置)
+* [测试](./ems.md#24-版本测试)
+* [审核](./ems.md#25-版本审核)
+* [发布](./ems.md#26-版本发布)
 
 ## 小程序商店
 * 建设中。。
