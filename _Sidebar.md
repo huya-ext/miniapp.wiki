@@ -1,6 +1,6 @@
-## Getting Start
+## [Getting Start](https://github.com/huya-ext/miniapp/wiki/前端开发指南)
 
-## [前端开发指南](https://github.com/huya-ext/miniapp/wiki/前端开发指南)
+## 前端开发指南
 * [脚手架](https://github.com/huya-ext/miniapp/wiki/脚手架)
 * [调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
