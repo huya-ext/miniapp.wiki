@@ -14,6 +14,7 @@
 
 ## [SDK & API使用](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [SDK文档](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)
+    * [接口概述](https://github.com/huya-ext/miniapp/wiki/SDK%E6%96%87%E6%A1%A3#接口概述)
 * [历史版本说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E5%8E%86%E5%8F%B2%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
 * [开放api](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [开发者后台api](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
