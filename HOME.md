@@ -1,4 +1,4 @@
-#Getting Start
+# Getting Start
 ## 小程序创建流程
 ![](https://v-cms-img.huya.com/huya/hy-ext/new8.png)
 
