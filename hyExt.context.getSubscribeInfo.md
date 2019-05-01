@@ -20,4 +20,4 @@ hyExt.context.getSubscribeInfo().then(isSubscribed => {
 
 | 状态 | 说明 | 备注 |
 | - | - | - |
-| 成功 | 发起订阅成功 | 返回`Promise.resolve()` |
+| 成功 | 发起订阅成功 | 返回`Promise.resolve(isSubscribed)`，已订阅为`true`未订阅为`false` |
