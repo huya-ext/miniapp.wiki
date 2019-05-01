@@ -3,31 +3,34 @@
 ![](https://v-cms-img.huya.com/huya/hy-ext/new8.png)
 
 ## 开发者中心
-。。。。
+提供简单易用的开发者管理后台，简化开发者对小程序的配置、版本管理、审核发布等流程。[了解更多>>](https://github.com/huya-ext/miniapp/wiki/ems)
+
 ## 小程序商店
-。。。。
+主播在商店能够对其直播间进行小程序的安装与卸载。[了解更多>>](https://github.com/huya-ext/miniapp/wiki/ems)
+
 ## 终端
-
-
 
 ### 形态
 一个完整的小程序需要需要对3个终端进行开发，亦可以根据实际需要，只对某个终端进行开发。
 
 具体终端如下：
 * 主播端: 用于主播在开播时设置小程序面向观众所展示的相关内容，入口放置于开播工具内。 
+
 * 观众网页端: 在web端直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
+
 * 观众APP端: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
 
 ## 开发模式
 * 小程序终端开发方式主要以Web前端开发的技术栈为主，包括 html+css+js 以及 React-Native
+
 * 请务必使用官方提供的[脚手架(hyext)](https://github.com/huya-ext/miniapp/issues)进行开发，目前支持框架以及类库包括Vue、React、Jquery以及原生React-Native。
+
 * 小程序会对开发者所使用的框架、插件依赖有所限制，如需新增插件与类库，可发送邮件至hy-ext@huya.com或到[github issue](https://github.com/huya-ext/miniapp/issues)反馈，我们会及时跟进。
 
 主播端 | 观众网页端 | 观众APP端
 ------------ | ------------- | -------------
 HTML + JS + CSS | HTML + JS + CSS | React-Native
 
-[快速上手小程序开发](https://github.com/huya-ext/miniapp/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 
 ## 创建你的HelloWorld
 
@@ -55,9 +58,9 @@ hyext run build
 6. 在小程序商店进行安装
 7. 进入直播间，预览开发好的小程序。
 
-## 如何开发小程序
-* [Getting Start](https://github.com/huya-ext/miniapp/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
-* [开发者中心](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
-* [前端开发指南](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
-* [SDK & API使用](http://iosdevtips.co/post/121756573323/ios-9-xcode-7-http-connect-server-error)
-
+## 小程序相关开发导航
+* [开发示例](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E7%A4%BA%E4%BE%8B)
+* [开发者中心](https://github.com/huya-ext/miniapp/wiki/ems)
+* [前端开发指南](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%8C%87%E5%8D%97)
+* [SDK文档](https://github.com/huya-ext/miniapp/wiki/SDK%E6%96%87%E6%A1%A3)
+* [开发者后台API](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
