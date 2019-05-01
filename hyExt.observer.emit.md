@@ -28,4 +28,4 @@ hyExt.observer.emit('foo', 'test')
 | 状态 | 说明 |
 | - | - |
 | Promise.resolve() | 发送成功 |
-| Promise.reject() | 发送失败，详情参考[这里](#) |
+| Promise.reject() | 发送失败，详情参考[这里](./HyExtError) |
