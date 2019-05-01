@@ -1,7 +1,5 @@
 ## EBS API 说明
 
-### API 说明
-
 <escape>
 	<table>
 	  <tr>
