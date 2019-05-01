@@ -10,8 +10,8 @@
 | 宿主（消息） | [hyExt.context.on](./hyExt.observer.on) | 监听宿主消息 |
 | | [hyExt.context.off](./hyExt.context.off) | 取消监听宿主消息 |
 | 宿主（订阅） | [hyExt.context.leadSubscribe](./hyExt.context.leadSubscribe) | 【观众】发起订阅 |
-| | hyExt.context.getSubscribeInfo | 【观众】获取当前观众是否已订阅 |
-| | hyExt.context.getSubscriberSummary | 【主播】获取当前主播的订阅概况 |
+| | [hyExt.context.getSubscribeInfo](./hyExt.context.getSubscribeInfo) | 【观众】获取当前观众是否已订阅 |
+| | [hyExt.context.getSubscriberSummary](./hyExt.context.getSubscriberSummary) | 【主播】获取当前主播的订阅概况 |
 | | hyExt.context.onSubscriberChange | 【主播】监听订阅变化消息 |
 | 宿主（礼物） | hyExt.context.leadGift | 【观众】发起送礼引导 |
 | | hyExt.context.onGiftChange | 监听礼物变化消息 |
