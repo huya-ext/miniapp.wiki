@@ -13,8 +13,8 @@
 * [发布](https://github.com/huya-ext/miniapp/wiki/ems#26-版本发布)
 
 ## 前端开发指南
-* [脚手架](https://github.com/huya-ext/miniapp/wiki/脚手架)
-* [调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)
+* [开发调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 
 
 
