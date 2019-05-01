@@ -10,7 +10,21 @@
 
 ### 接口说明
 
-接口名 |说明
-------------------|----------------
-[deliverByUnionId](https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId)                |用户单播接口
-[deliverRoomByUnionId](https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverRoomByUnionId)             |直播间广播接口
+<escape>
+	<table>
+	  <tr>
+	    <th>模块</th>
+	    <th>接口名</th>
+	    <th>说明</th>
+	  </tr>
+	  <tr>
+	    <td rowspan="2">消息</td>
+	    <td><a herf="https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId">deliverByUnionId</a></td>
+	    <td>用户单播接口</td>
+	  </tr>
+	  <tr>
+	    <td><a herf="https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverRoomByUnionId">deliverRoomByUnionId</a></td>
+	    <td>直播间广播接口</td>
+	  </tr>
+	</table>
+</escape>
