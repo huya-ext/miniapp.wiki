@@ -1,4 +1,4 @@
-## [Getting Start](https://github.com/huya-ext/miniapp/wiki/前端开发指南)
+## [Getting Start](https://github.com/huya-ext/miniapp/wiki)
 
 ## 前端开发指南
 * [脚手架](https://github.com/huya-ext/miniapp/wiki/脚手架)
