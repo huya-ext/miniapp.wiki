@@ -4,7 +4,7 @@
 
 | 模块 | 接口名 | 说明 |
 | - | - | - |
-| 扩展消息 | [hyExt.observer.on](#hyExt_obserer_on) | 监听扩展消息 |
+| [扩展消息](#user-content-扩展消息) | [hyExt.observer.on](#user-content-hyExt.observer.on) | 监听扩展消息 |
 | | hyExt.observer.off | 取消监听扩展消息 |
 | | hyExt.observer.emit | 【主播】触发扩展消息 |
 | 宿主（消息） | hyExt.context.on | 监听宿主消息 |
@@ -34,25 +34,34 @@
 | | hyExt.onEnterForeground | 监听进入前台消息 |
 | | hyExt.onLeaveForeground | 监听退出前台消息 |
 
-## 消息通道相关
+## 扩展消息
 
-扩展SDK为扩展业务提供了一套消息通道，供扩展服务器（EBS）给扩展前端推送消息。
+> - 扩展SDK为扩展业务提供了一套消息通道，供扩展后台给扩展前端推送消息。
 
-### `hyExt.observer.on(topic, message => void)`
+### hyExt.observer.on
 
-监听扩展级的自定义消息，其中：
+> - 监听扩展级的自定义消息
+> - 主播端和观众端通用
+> - 消息内容会使用`JSON.parse()`对原始消息内容进行反序列化
 
-1. `topic`：消息名，可由扩展自行定义
-2. 回调函数，其中：
-    1. `message`：消息内容，SDK会使用`JSON.parse()`对原始消息内容进行反序列化
-
-例子：
+#### 例子
 
 ```javascript
 hyExt.observer.on('foo', message => {
   hyExt.logger.info('收到扩展后台推送过来的消息', message)
 })
 ```
+
+#### 参数
+
+| 参数名称 | 类型 | 备注 |
+| - | - | - |
+| topic | String | 消息名，由扩展自行定义 |
+| callback | Function | 回调函数，其中`message`参数，表示消息内容 |
+
+#### 返回
+
+无
 
 ### `hyExt.observer.off(topic, onFunc)`
 
