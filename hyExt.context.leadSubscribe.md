@@ -29,4 +29,4 @@ hyExt.context.leadSubscribe().then(() => {
 | - | - | - |
 | 成功 | 发起订阅成功 |
 | 失败 | 用户已经订阅了当前主播 | 详情参考[这里](./HyExtError) |
-| - | 用户还没完成上一次交互 | 详情参考[这里](./HyExtError) |
+| | 用户还没完成上一次交互 | 详情参考[这里](./HyExtError) |
