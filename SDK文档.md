@@ -63,6 +63,20 @@ hyExt.observer.on('foo', message => {
 
 无
 
+
+
+
+
+
+
+
+
+
+
+
+
+-------------
+
 ### `hyExt.observer.off(topic, onFunc)`
 
 方法，取消监听，其中：
