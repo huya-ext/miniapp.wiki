@@ -4,50 +4,35 @@
 
 | 模块 | 接口名 | 说明 |
 | - | - | - |
-| 扩展消息 | hyExt.observer.on | 监听扩展消息 |
+| 扩展消息 | [hyExt.observer.on](#hyExt_obserer_on) | 监听扩展消息 |
 | | hyExt.observer.off | 取消监听扩展消息 |
-| | hyExt.observer.emit | 【主播端】触发扩展消息 |
+| | hyExt.observer.emit | 【主播】触发扩展消息 |
 | 宿主（消息） | hyExt.context.on | 监听宿主消息 |
 | | hyExt.context.off | 取消监听宿主消息 |
-| 宿主（订阅）| hyExt.context.leadSubscribe | 【观众端】发起订阅 |
-| | hyExt.context.getSubscribeInfo | 【观众端】获取当前观众是否已订阅 |
-| | hyExt.context.getSubscriberSummary | 【主播端】获取当前主播的订阅概况 |
-| | hyExt.context.onSubscriberChange | 【主播端】监听订阅变化消息 |
-
-```javascript
-var hyExt = {
-  context: {
-    // 礼物相关
-    leadGift: () => Promise(),
-    onGiftChange: (options, giftInfo => void) => void,
-    // 弹幕相关
-    leadBarrage: () => Promise(),
-    onBarrageChange: (options, barrageInfo => void) => void,
-    // 通用ui
-    showActivityBadge: () => Promise(),
-    showToast: msg => Promise(),
-    // 用户信息相关
-    getUserInfo: () => Promise({ userNick, userAvatar })
-  },
-  logger: {
-    debug: (...args) => void,
-    info: (...args) => void,
-    warn: (...args) => void,
-    error: (...args) => void
-  },
-  storage: {
-    getItem: key => Promise(obj),
-    setItem: (key, value) => Promise(),
-    getKeys: () => Promise(keys),
-    removeItem: key => Promise()
-  },
-  requestEbs: ({ header, host, port, path, httpMethod, param, cookies }) => Promise({ res, msg }),
-  onLoad: (() => void) => void,
-  onUnload: (() => void) => void,
-  onEnterForeground: (() => void) => void,
-  onLeaveForeground: (() => void) => void
-}
-```
+| 宿主（订阅） | hyExt.context.leadSubscribe | 【观众】发起订阅 |
+| | hyExt.context.getSubscribeInfo | 【观众】获取当前观众是否已订阅 |
+| | hyExt.context.getSubscriberSummary | 【主播】获取当前主播的订阅概况 |
+| | hyExt.context.onSubscriberChange | 【主播】监听订阅变化消息 |
+| 宿主（礼物） | hyExt.context.leadGift | 【观众】发起送礼引导 |
+| | hyExt.context.onGiftChange | 监听礼物变化消息 |
+| 宿主（弹幕） | hyExt.context.leadBarrage | 【观众】发起发言引导 |
+| | hyExt.context.onBarrageChange | 监听弹幕变化消息 |
+| 宿主（UI） | hyExt.context.showActivityBadge | 显示互动通道红点 |
+| | hyExt.context.showToast | 显示Toast提示 |
+| 宿主（用户） | hyExt.context.getUserInfo | 获取用户信息 |
+| 日志 | hyExt.logger.debug | 记录DEBUG级别日志 |
+| | hyExt.logger.info | 记录INFO级别日志 |
+| | hyExt.logger.warn | 记录WARN级别日志 |
+| | hyExt.logger.error | 记录ERROR级别日志 |
+| 存储 | hyExt.storage.getItem | 获取值 |
+| | hyExt.storage.setItem | 【主播】设置值 |
+| | hyExt.storage.getKeys | 【主播】获取键的集合 |
+| | hyExt.storage.removeItem | 【主播】删除值 |
+| 代理 | hyExt.requestEbs | 调用网络（扩展后台） |
+| 生命周期 | hyExt.onLoad | 监听load消息 |
+| | hyExt.onUnload | 监听unload消息 |
+| | hyExt.onEnterForeground | 监听进入前台消息 |
+| | hyExt.onLeaveForeground | 监听退出前台消息 |
 
 ## 消息通道相关
 
