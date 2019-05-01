@@ -1,8 +1,6 @@
 ## [Getting Start](https://github.com/huya-ext/miniapp/wiki)
 
-## 前端开发指南
-* [脚手架](https://github.com/huya-ext/miniapp/wiki/脚手架)
-* [调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+
 
 ## [开发者中心](https://github.com/huya-ext/miniapp/wiki/ems)
 * [简介](https://github.com/huya-ext/miniapp/wiki/ems#简介)
@@ -14,8 +12,11 @@
 * [审核](https://github.com/huya-ext/miniapp/wiki/ems#25-版本审核)
 * [发布](https://github.com/huya-ext/miniapp/wiki/ems#26-版本发布)
 
-## 小程序商店
-* 建设中。。
+## 前端开发指南
+* [脚手架](https://github.com/huya-ext/miniapp/wiki/脚手架)
+* [调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+
+
 
 ## [SDK & API使用](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [SDK文档](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)
@@ -31,6 +32,8 @@
 * [开放api](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [开发者后台api](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
 
+## 小程序商店
+* 建设中。。
 
 ## 联系我们
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
