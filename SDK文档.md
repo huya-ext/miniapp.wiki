@@ -6,7 +6,7 @@
 | - | - | - |
 | 扩展消息 | [hyExt.observer.on](./hyExt.observer.on) | 监听扩展消息 |
 | | [hyExt.observer.off](./hyExt.observer.off) | 取消监听扩展消息 |
-| | hyExt.observer.emit(./hyExt.observer.emit) | 【主播】触发扩展消息 |
+| | [hyExt.observer.emit](./hyExt.observer.emit) | 【主播】触发扩展消息 |
 | 宿主（消息） | hyExt.context.on | 监听宿主消息 |
 | | hyExt.context.off | 取消监听宿主消息 |
 | 宿主（订阅） | hyExt.context.leadSubscribe | 【观众】发起订阅 |
