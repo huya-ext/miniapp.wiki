@@ -7,7 +7,7 @@
 ###### 接口调用说明
 
 	http请求方式：POST
-	https://apiext.huya.com/message/deliverRoomByUnionId?appId=APPID&extId=EXTID
+	https://apiext.huya.com/message/deliverRoomByUnionId?appId=APPID&extUuid=EXTID
 
 
 ###### header参数：
@@ -40,9 +40,9 @@
 
 | 参数名称            |  说明                                      |
 | --------------- | -------------------- | 
-| 200       | 成功              |
-| 501   | 参数错误 |
-| 502   | 广播失败 |
-| 503   | 超出调用次数 |
-| 504   | 超出消息大小 |
-| 599   | 服务器异常 |
+| 0       | 成功              |
+| 1001  | 参数错误 |
+| 1002  | 广播失败 |
+| 1003  | 服务器异常 |
+| 1009  | 超出调用次数 |
+| 1010  | 超出消息大小 |
