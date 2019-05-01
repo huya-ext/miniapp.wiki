@@ -18,7 +18,13 @@
 
 * 观众网页端: 在web端直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
 
+![](https://v-cms-img.huya.com/huya/hy-ext/new11.png)
+
 * 观众APP端: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
+
+![](https://v-cms-img.huya.com/huya/hy-ext/new12.png)   
+
+![](https://v-cms-img.huya.com/huya/hy-ext/new13.png)
 
 ## 开发模式
 * 小程序终端开发方式主要以Web前端开发的技术栈为主，包括 html+css+js 以及 React-Native
