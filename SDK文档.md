@@ -4,7 +4,7 @@
 
 | 模块 | 接口名 | 说明 |
 | - | - | - |
-| [扩展消息](#user-content-扩展消息) | [hyExt.observer.on](#user-content-hyExt.observer.on) | 监听扩展消息 |
+| [扩展消息](#user-content-扩展消息) | [hyExt.observer.on](#user-content-hyExtobserveron) | 监听扩展消息 |
 | | hyExt.observer.off | 取消监听扩展消息 |
 | | hyExt.observer.emit | 【主播】触发扩展消息 |
 | 宿主（消息） | hyExt.context.on | 监听宿主消息 |
