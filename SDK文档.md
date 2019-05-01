@@ -2,21 +2,21 @@
 
 ## 接口概述
 
+| 模块 | 接口名 | 说明 |
+| - | - | - |
+| 扩展消息 | hyExt.observer.on | 监听扩展消息 |
+| | hyExt.observer.off | 取消监听扩展消息 |
+| | hyExt.observer.emit | 【主播端】触发扩展消息 |
+| 宿主（消息） | hyExt.context.on | 监听宿主消息 |
+| | hyExt.context.off | 取消监听宿主消息 |
+| 宿主（订阅）| hyExt.context.leadSubscribe | 【观众端】发起订阅 |
+| | hyExt.context.getSubscribeInfo | 【观众端】获取当前观众是否已订阅 |
+| | hyExt.context.getSubscriberSummary | 【主播端】获取当前主播的订阅概况 |
+| | hyExt.context.onSubscriberChange | 【主播端】监听订阅变化消息 |
+
 ```javascript
 var hyExt = {
-  observer: {
-    on: (topic, message => void) => void,
-    off: (topic, onFunc) => void,
-    emit: (topic, message) => Promise()
-  },
   context: {
-    on: (topic, message => void) => void,
-    off: (topic, onFunc) => void,
-    // 订阅相关
-    leadSubscribe: () => Promise(),
-    getSubscribeInfo: () => Promise(isSubscribed),
-    getSubscriberSummary: () => Promise(subscriberSummary),
-    onSubscriberChange: (options, subscriberInfo => void) => void,
     // 礼物相关
     leadGift: () => Promise(),
     onGiftChange: (options, giftInfo => void) => void,
