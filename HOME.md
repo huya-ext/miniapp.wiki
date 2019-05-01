@@ -29,8 +29,31 @@ HTML + JS + CSS | HTML + JS + CSS | React-Native
 
 [快速上手小程序开发](https://github.com/huya-ext/miniapp/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 
+## 创建你的HelloWorld
 
+1. 安装开发者工具脚手架
+```
+npm install npm install -g hyext
+```
+2. 初始化项目并选择框架
+```
+hyext init Hello World
+```
+![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
 
+3. 执行命令启动本地服务开发
+```
+hyext run dev
+```
+![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
+
+4. 开发完毕，执行命令生成zip包
+```
+hyext run build
+```
+5. 在开发者中心创建小程序并上传zip包，提交测试
+6. 在小程序商店进行安装
+7. 进入直播间，预览开发好的小程序。
 
 ## 如何开发小程序
 * [Getting Start](https://github.com/huya-ext/miniapp/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
