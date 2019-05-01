@@ -265,11 +265,11 @@ hyExt.context.leadBarrage().then(() => {
 
 **【观众端专用】**互动通道扩展专用，显示图标红点。WEB的效果如下：
 
-![WEB红点效果](./assets/activity-badge-web.png)
+![WEB红点效果](https://raw.githubusercontent.com/wiki/huya-ext/miniapp/images/sdk/activity-badge-web.png)
 
 APP：
 
-![APP红点效果](./assets/activity-badge-app.jpg)
+![APP红点效果](https://raw.githubusercontent.com/wiki/huya-ext/miniapp/images/sdk/activity-badge-app.jpg)
 
 例子：
 
@@ -283,11 +283,11 @@ hyExt.context.showActivityBadge()
 
 显示一个通用的Toast样式提示。WEB的效果如下：
 
-![WEB Toast效果](./assets/toast-web.png)
+![WEB Toast效果](https://raw.githubusercontent.com/wiki/huya-ext/miniapp/images/sdk/toast-web.png)
 
 APP：
 
-![APP Toast效果](./assets/toast-app.jpg)
+![APP Toast效果](https://raw.githubusercontent.com/wiki/huya-ext/miniapp/images/sdk/toast-app.jpg)
 
 例子：
 
