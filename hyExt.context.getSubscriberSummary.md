@@ -17,6 +17,6 @@ hyExt.context.getSubscriberSummary().then(subscriberSummary => {
 
 #### 返回
 
-| 状态 | 说明 | 备注 |
-| - | - | - |
-| 成功 | 发起订阅成功 | `Promise.resolve(summaryInfo)`，结构TODO |
+| 状态 | 说明 | 备注 | 备注2 |
+| - | - | - | - |
+| 成功 | 发起订阅成功 | `Promise.resolve()` | 结构TODO |
