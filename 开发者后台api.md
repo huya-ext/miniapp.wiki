@@ -19,7 +19,7 @@
 	  </tr>
 	  <tr>
 	    <td rowspan="2">消息</td>
-	    <td><a herf="https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId">deliverByUnionId</a></td>
+	    <td>[deliverByUnionId](https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId)</td>
 	    <td>用户单播接口</td>
 	  </tr>
 	  <tr>
