@@ -4,6 +4,21 @@
 > - 主播端和观众端通用
 > - 消息内容是对象
 
+#### 例子
+
+```javascript
+hyExt.context.on('subscribeSubmit', isSubscribed => {
+  hyExt.logger.info('收到平台订阅变化消息', isSubscribed)
+})
+```
+
+#### 参数
+
+| 参数 | 类型 | 备注 |
+| - | - | - |
+| topic | String | 消息名，由扩展自行定义 |
+| callback | Function | 回调函数 |
+
 #### 平台级消息名
 
 | 消息名 | 备注 |
@@ -50,21 +65,6 @@
 | nobleLevel | Number | 发言人的贵族等级 |
 | fansLevel | Number | 发言人的粉丝等级 |
 | content | String | 发言内容 |
-
-#### 例子
-
-```javascript
-hyExt.context.on('subscribeSubmit', isSubscribed => {
-  hyExt.logger.info('收到平台订阅变化消息', isSubscribed)
-})
-```
-
-#### 参数
-
-| 参数 | 类型 | 备注 |
-| - | - | - |
-| topic | String | 消息名，由扩展自行定义 |
-| callback | Function | 回调函数 |
 
 #### 返回
 
