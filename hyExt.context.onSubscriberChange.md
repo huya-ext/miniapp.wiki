@@ -36,6 +36,7 @@ hyExt.context.onSubscriberChange({
     userNick: 'bar'
   }]
 }
+```
 
 #### 返回
 
