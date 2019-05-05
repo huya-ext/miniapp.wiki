@@ -25,6 +25,18 @@ hyExt.context.onSubscriberChange({
 | options | Object | 过滤条件 | 字段userNick：用户昵称关键字 |
 | callback | Function | 消息处理函数 | 参数subscriberInfo：新观众订阅信息 |
 
+其中新观众订阅信息的结构：
+
+```javascript
+// subscriberInfo
+{
+  subscriberList: [{
+    userNick: 'foo'  // 用户昵称
+  }, {
+    userNick: 'bar'
+  }]
+}
+
 #### 返回
 
 | 状态 | 说明 | 备注 |
