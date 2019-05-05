@@ -14,7 +14,7 @@
 | | [hyExt.context.getSubscriberSummary](./hyExt.context.getSubscriberSummary) | 【主播】获取当前主播的订阅概况 |
 | | [hyExt.context.onSubscriberChange](./hyExt.context.onSubscriberChange) | 【主播】监听订阅变化消息 |
 | 宿主（礼物） | [hyExt.context.leadGift](./hyExt.context.leadGift) | 【观众】发起送礼引导 |
-| | hyExt.context.onGiftChange | 监听礼物变化消息 |
+| | [hyExt.context.onGiftChange](./hyExt.context.onGiftChange) | 监听礼物变化消息 |
 | 宿主（弹幕） | hyExt.context.leadBarrage | 【观众】发起发言引导 |
 | | hyExt.context.onBarrageChange | 监听弹幕变化消息 |
 | 宿主（UI） | hyExt.context.showActivityBadge | 显示互动通道红点 |
