@@ -25,7 +25,7 @@ hyExt.observer.emit('foo', 'test')
 
 #### 返回
 
-| 状态 | 说明 |
-| - | - |
-| Promise.resolve() | 发送成功 |
-| Promise.reject() | 发送失败，详情参考[这里](./HyExtError) |
+| 状态 | 说明 | 备注 |
+| - | - | - |
+| 成功 | 发送成功 | Promise.resolve() |
+| 失败 | 发送失败 | Promise.reject()，详情参考[这里](./HyExtError) |
