@@ -17,7 +17,7 @@
 | | [hyExt.context.onGiftChange](./hyExt.context.onGiftChange) | 监听礼物变化消息 |
 | 宿主（弹幕） | [hyExt.context.leadBarrage](./hyExt.context.leadBarrage) | 【观众】发起发言引导 |
 | | [hyExt.context.onBarrageChange](./hyExt.context.onBarrageChange) | 监听弹幕变化消息 |
-| 宿主（UI） | hyExt.context.showActivityBadge | 显示互动通道红点 |
+| 宿主（UI） | [hyExt.context.showActivityBadge](./hyExt.context.showActivityBadge) | 显示互动通道红点 |
 | | hyExt.context.showToast | 显示Toast提示 |
 | 宿主（用户） | hyExt.context.getUserInfo | 获取用户信息 |
 | 日志 | hyExt.logger.debug | 记录DEBUG级别日志 |
