@@ -27,7 +27,7 @@
 | 存储 | [hyExt.storage.getItem](./hyExt.storage.getItem) | 获取值 |
 | | [hyExt.storage.setItem](./hyExt.storage.setItem) | 【主播】设置值 |
 | | [hyExt.storage.getKeys](./hyExt.storage.getKeys) | 【主播】获取键的集合 |
-| | hyExt.storage.removeItem | 【主播】删除值 |
+| | [hyExt.storage.removeItem](./hyExt.storage.removeItem) | 【主播】删除值 |
 | 代理 | hyExt.requestEbs | 调用网络（扩展后台） |
 | 生命周期 | hyExt.onLoad | 监听load消息 |
 | | hyExt.onUnload | 监听unload消息 |
