@@ -17,7 +17,13 @@ hyExt.observer.on('foo', message => {
 | 参数名称 | 类型 | 备注 |
 | - | - | - |
 | topic | String | 消息名，由扩展自行定义 |
-| callback | Function | 回调函数，其中`message`参数，表示消息内容 |
+| callback | Function | 回调函数 |
+
+其中回调函数的参数为：
+
+| 参数名称 | 类型 | 备注 |
+| - | - | - |
+| message | String | 消息内容 |
 
 #### 返回
 
