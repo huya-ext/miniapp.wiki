@@ -20,10 +20,16 @@ hyExt.context.onSubscriberChange({
 
 #### 参数
 
-| 参数名称 | 类型 | 备注 | 备注2 |
-| - | - | - | - |
-| options | Object | 过滤条件 | 字段userNick：用户昵称关键字 |
-| callback | Function | 消息处理函数 | 参数subscriberInfo：新观众订阅信息 |
+| 参数 | 类型 | 备注 |
+| - | - | - |
+| options | Object | 过滤条件 |
+| callback | Function | 消息处理函数 |
+
+其中过滤条件的结构是：
+
+| 字段 | 类型 | 备注 |
+| - | - | - |
+| userNick | String | 用户昵称关键字 |
 
 其中新观众订阅信息的结构：
 
