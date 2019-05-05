@@ -27,6 +27,5 @@ hyExt.context.leadSubscribe().then(() => {
 
 | 状态 | 说明 | 备注 |
 | - | - | - |
-| 成功 | 发起订阅成功 |
-| 失败 | 用户已经订阅了当前主播 | 详情参考[这里](./HyExtError) |
-| | 用户还没完成上一次交互 | 详情参考[这里](./HyExtError) |
+| 成功 | 发起订阅成功 | Promise.resolve() |
+| 失败 | 发起订阅失败 | Promise.reject(), 详情参考[这里](./HyExtError) |
