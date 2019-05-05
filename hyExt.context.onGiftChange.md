@@ -33,7 +33,7 @@ hyExt.context.onGiftChange({
 | minSendItemCount | Number | 礼物数量的最小值 |
 | minSendItemComboHits | Number | 礼物连击的最小值 |
 
-其中新观众订阅信息的结构：
+其中礼物信息的结构：
 
 | 字段 | 类型 | 备注 |
 | - | - | - |
