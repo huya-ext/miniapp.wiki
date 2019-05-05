@@ -18,6 +18,13 @@ hyExt.context.getSubscribeInfo().then(isSubscribed => {
 
 #### 返回
 
-| 状态 | 说明 | 备注 | 备注2 |
-| - | - | - | - |
-| 成功 | 发起订阅成功 | 返回`Promise.resolve()` | 已订阅为`true`未订阅为`false` |
+| 状态 | 说明 | 备注 |
+| - | - | - |
+| 成功 | 获取订阅状态成功 | Promise.resolve() |
+| 失败 | 获取订阅状态失败 | Promise.reject()，详情见[这里](./HyExtError) |
+
+其中获取成功的内容为：
+
+| 参数 | 类型 | 备注 |
+| - | - | - |
+| isSubcribed | Boolean | 当前观众是否订阅主播 |
