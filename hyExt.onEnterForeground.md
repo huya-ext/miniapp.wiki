@@ -1,0 +1,21 @@
+### hyExt.onEnterForeground
+
+> - 监听扩展进入前台生命周期
+
+#### 例子
+
+```javascript
+hyExt.onEnterForeground(() => {
+  hyExt.logger.info('enter foreground')
+})
+```
+
+#### 参数
+
+| 参数名称 | 类型 | 备注 |
+| - | - | - |
+| callback | Function | 回调函数 |
+
+#### 返回
+
+无
