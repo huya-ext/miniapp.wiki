@@ -28,6 +28,6 @@ hyExt.context.onSubscriberChange({
 #### 返回
 
 | 状态 | 说明 | 备注 |
-| - | - | - | - |
+| - | - | - |
 | 成功 | 监听消息成功 | `Promise.resolve()` |
 | 失败 | 监听消息失败 | `Promise.reject()`，详情见[这里](./HyExtError) |
