@@ -13,7 +13,7 @@
 | | [hyExt.context.getSubscribeInfo](./hyExt.context.getSubscribeInfo) | 【观众】获取当前观众是否已订阅 |
 | | [hyExt.context.getSubscriberSummary](./hyExt.context.getSubscriberSummary) | 【主播】获取当前主播的订阅概况 |
 | | [hyExt.context.onSubscriberChange](./hyExt.context.onSubscriberChange) | 【主播】监听订阅变化消息 |
-| 宿主（礼物） | hyExt.context.leadGift | 【观众】发起送礼引导 |
+| 宿主（礼物） | [hyExt.context.leadGift](./hyExt.context.leadGift) | 【观众】发起送礼引导 |
 | | hyExt.context.onGiftChange | 监听礼物变化消息 |
 | 宿主（弹幕） | hyExt.context.leadBarrage | 【观众】发起发言引导 |
 | | hyExt.context.onBarrageChange | 监听弹幕变化消息 |
