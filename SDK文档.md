@@ -19,7 +19,7 @@
 | | [hyExt.context.onBarrageChange](./hyExt.context.onBarrageChange) | 监听弹幕变化消息 |
 | 宿主（UI） | [hyExt.context.showActivityBadge](./hyExt.context.showActivityBadge) | 显示互动通道红点 |
 | | [hyExt.context.showToast](./hyExt.context.showToast) | 显示Toast提示 |
-| 宿主（用户） | hyExt.context.getUserInfo | 获取用户信息 |
+| 宿主（用户） | [hyExt.context.getUserInfo](./hyExt.context.getUserInfo) | 获取用户信息 |
 | 日志 | hyExt.logger.debug | 记录DEBUG级别日志 |
 | | hyExt.logger.info | 记录INFO级别日志 |
 | | hyExt.logger.warn | 记录WARN级别日志 |
