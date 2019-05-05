@@ -24,7 +24,7 @@
 | | hyExt.logger.info | 记录INFO级别日志 |
 | | hyExt.logger.warn | 记录WARN级别日志 |
 | | hyExt.logger.error | 记录ERROR级别日志 |
-| 存储 | hyExt.storage.getItem | 获取值 |
+| 存储 | [hyExt.storage.getItem](./hyExt.storage.getItem) | 获取值 |
 | | hyExt.storage.setItem | 【主播】设置值 |
 | | hyExt.storage.getKeys | 【主播】获取键的集合 |
 | | hyExt.storage.removeItem | 【主播】删除值 |
