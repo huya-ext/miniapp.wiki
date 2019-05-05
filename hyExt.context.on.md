@@ -6,7 +6,7 @@
 
 #### 平台级消息名
 
-| 消息名 | 说明 |
+| 消息名 | 备注 |
 | - | - |
 | subscribeSubmit | 当前观众订阅状态发生变化 |
 | giftSubmit | 当前观众送礼 |
@@ -14,19 +14,19 @@
 
 其中subscribeSubmit的消息内容是：
 
-| 参数 | 类型 | 说明 |
+| 参数 | 类型 | 备注 |
 | - | - | - |
 | isSubscribed | Boolean | 当前用户是否订阅了主播 |
 
 其中giftSubmit的消息内容是：
 
-| 参数 | 类型 | 说明 |
+| 参数 | 类型 | 备注 |
 | - | - | - |
 | giftInfo | Object | 礼物的信息 |
 
 礼物信息的具体字段是：
 
-| 字段 | 类型 | 说明 |
+| 字段 | 类型 | 备注 |
 | - | - | - |
 | sendNick | String | 送礼人的昵称 |
 | senderAvatarUrl | String | 送礼人的头像地址 |
@@ -36,13 +36,13 @@
 
 其中barrageSubmit的消息内容是：
 
-| 参数 | 类型 | 说明 |
+| 参数 | 类型 | 备注 |
 | - | - | - |
 | barrageInfo | Object | 发言的信息 |
 
 发言信息的具体字段是：
 
-| 字段 | 类型 | 说明 |
+| 字段 | 类型 | 备注 |
 | - | - | - |
 | sendNick | String | 发言人的昵称 |
 | senderAvatarUrl | String | 发言人的头像地址 |
