@@ -21,7 +21,7 @@ hyExt.observer.emit('foo', 'test')
 | 参数名称 | 类型 | 备注 |
 | - | - | - |
 | topic | String | 触发的消息名 |
-| callback | Function | 消息内容 |
+| message | Function | 消息内容 |
 
 #### 返回
 
