@@ -17,6 +17,21 @@ hyExt.context.getSubscriberSummary().then(subscriberSummary => {
 
 #### 返回
 
-| 状态 | 说明 | 备注 | 备注2 |
-| - | - | - | - |
-| 成功 | 发起订阅成功 | `Promise.resolve()` | 结构TODO |
+| 状态 | 说明 | 备注 |
+| - | - | - |
+| 成功 | 获取订阅概况成功 | Promise.resolve() |
+| 失败 | 获取订阅概况失败 | Promise.reject()，详情见[这里](./HyExtError) |
+
+其中获取成功的内容为：
+
+| 参数 | 类型 | 备注 |
+| - | - | - |
+| subscribeSummary | Object | 订阅概况 |
+
+其中订阅概况的结构为：
+
+```javascript
+{
+  // TODO
+}
+```
