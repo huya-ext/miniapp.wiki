@@ -38,6 +38,7 @@
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [issue](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * Email: hy-ext@huya.com
+* QQ交流群: 619023706
 
 
 
