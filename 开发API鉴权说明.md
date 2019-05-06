@@ -20,7 +20,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk
 Header.Payload.Signature
 
 #### 3.各字段说明（不用关心head与payload json中key的字典序，按照自己代码生成完成token）
-3.1 Header 部分是一个 JSON 对象，描述 JWT 的元数据，通常是下面的样子。
+##### 3.1 Header 部分是一个 JSON 对象，描述 JWT 的元数据，通常是下面的样子。
 
 	{
 	    "alg": "HS256",
@@ -31,7 +31,7 @@ Header.Payload.Signature
 - (2)typ属性表示这个令牌（token）的类型（type），字符串类型，JWT 令牌统一写为JWT；
 - (3)接入虎牙api也是使用HMAC SHA256加密算法，将json string运用Base64URL算法(可在jwt.io网站验证)，base64UrlEncode(Header)对应转换后字符串为eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 
-3.2 Payload
+##### 3.2 Payload
 Payload 部分也是一个 JSON 对象，用来存放实际需要传递的数据。虎牙api约定以下字段：
 
 	{
@@ -49,7 +49,7 @@ Payload 部分也是一个 JSON 对象，用来存放实际需要传递的数据
 -    eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwicm9vbUlkIjoxMDAwNzI2MywiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
 - *注意，JWT 默认是不加密的，任何人都可以读到，所以不要把秘密信息放在这个部分。
 
-3.3 Signature
+##### 3.3 Signature
 Signature 部分是对前两部分的签名，防止数据篡改。
 首先，需要指定一个密钥（secret），这个密钥对应的是开发者申请的appid的secret
 - (1)使用HMACSHA256算法算出签名,完整的签名生成如下（可以在jwt.io官网验证）：
