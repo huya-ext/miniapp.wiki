@@ -1,8 +1,8 @@
 # 开放API 协议说明
 
-## 一、协议说明
+### 一、协议说明
 
-### 1.command命令请求json格式
+#### 1.command命令请求json格式
 
 	{
 	    "command":"subscribeNotice",
@@ -10,7 +10,7 @@
 	    "reqId":"请求端的某一次请求的唯一标识",
 	}
 
-#### 1.1目前支持两种命令：
+##### 1.1目前支持两种命令：
 
 - (1)subscribeNotice订阅消息命令；
 - (2)unsubscribeNotice取消订阅消息命令；
@@ -21,7 +21,7 @@
 - (4)可以在同一个websocket连接中通过发送命令，来同时订阅多个事件，也可以取消订阅，更加灵活
 
 
-### 2.通用回包结构，包括命令回包（订阅/取消订阅），以及所有的订阅通知消息通用返回json数据格式
+#### 2.通用回包结构，包括命令回包（订阅/取消订阅），以及所有的订阅通知消息通用返回json数据格式
 
 	{
 	    "notice:"xxxxxxxxx";         //对应通知类型，command：表示命令回包；getMessageNotice：弹幕事件；getSendItemNotice：送礼事件；getVipEnterBannerNotice：进场事件
@@ -30,7 +30,7 @@
 	    "statusMsg":"xxxxxxx"        //其他错误返回的描述信息
 	}
 
-### 3.命令回包对应data字段，对应notice：command
+#### 3.命令回包对应data字段，对应notice：command
 
 	{
 	    "command":"subscribeNotice",   //对应的命令（订阅/取消订阅），subscribeNotice：订阅； unsubscribeNotice：取消订阅
@@ -41,7 +41,7 @@
 	    "msg":"xxxxx"   						//对应ret的msg信息 
 	}
 
-### 4.弹幕事件对应通用回包结构data字段，对应notice：getMessageNotice
+#### 4.弹幕事件对应通用回包结构data字段，对应notice：getMessageNotice
 
 	{
 	    "badgeName":"小九",              //粉丝徽章名称
@@ -56,7 +56,7 @@
 	    "showMode":0
 	}
 
-### 5.送礼事件对应通用回包结构data字段，对应notice：getSendItemNotice
+#### 5.送礼事件对应通用回包结构data字段，对应notice：getSendItemNotice
 
 	{
 	    "itemName":"钞票枪",
@@ -69,7 +69,7 @@
 		"senderAvatarurl":"http://huyaimg.msstatic.com/avatar/1025/06/fc11540e8d823369d21988b7b52996_180_135.jpg"
 	}
 
-### 6.高级用户进场事件对应通用回包结构data字段，对应notice：getVipEnterBannerNotice
+#### 6.高级用户进场事件对应通用回包结构data字段，对应notice：getVipEnterBannerNotice
 
 	{
 	    "badgeName":"小九",
@@ -82,7 +82,7 @@
 	    "userNick":"仙剑其夏装"
 	}
 
-### 7.上电视中奖事件
+#### 7.上电视中奖事件
 
 	{
 	    "roomId":1234567,           //房间号
@@ -93,9 +93,9 @@
 	    "awardUserList":[{"unionId":"xxxxxxxxxx", "userNick":"xxxxxx", "awardName":"xxxxx", "content":"xxxxx", }]   //中奖列表
 	}
 
-## 二、返回json数据例子：
+### 二、返回json数据例子：
 
-### 1.发送命令的rsp：
+#### 1.发送命令的rsp：
 
 	{
 	    "data":
@@ -112,7 +112,7 @@
 	    "statusMsg":""
 	}
 
-### 2.高级用户进场消息
+#### 2.高级用户进场消息
 
 	{
 	    "data":
@@ -129,7 +129,7 @@
 	    "statusMsg":""
 	}
 
-### 3.弹幕消息
+#### 3.弹幕消息
 
 	{
 	    "data":
@@ -150,7 +150,7 @@
 	    "statusMsg":""
 	}
 
-### 4.送礼消息
+#### 4.送礼消息
 
 	{
 	    "data":
@@ -169,7 +169,7 @@
 	    "statusMsg":""
 	}
 
-### 5.上电视中奖消息
+#### 5.上电视中奖消息
 
 	 {
 	    "data":
