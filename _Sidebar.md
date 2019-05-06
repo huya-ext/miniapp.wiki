@@ -29,7 +29,7 @@
     * [前端错误码](https://github.com/huya-ext/miniapp/wiki/SDK%E6%96%87%E6%A1%A3#前端错误码)
     * [生命周期相关](https://github.com/huya-ext/miniapp/wiki/SDK%E6%96%87%E6%A1%A3#生命周期相关)
 * [历史版本说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E5%8E%86%E5%8F%B2%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
-## [API 使用](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
+## [API使用说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
 * [小程序后台api](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
     * [EBS鉴权说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/EBS%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
     * [错误码列表](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%88%97%E8%A1%A8) 
