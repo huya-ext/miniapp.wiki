@@ -28,5 +28,5 @@ hyExt.context.showToast('foo').then(() => {
 
 | 状态 | 说明 | 备注 |
 | - | - | - |
-| 成功 | 发起送礼成功 | Promise.resolve() |
-| 失败 | 发起送礼失败 | Promise.reject(), 详情参考[这里](./HyExtError) |
+| 成功 | 显示成功 | Promise.resolve() |
+| 失败 | 显示失败 | Promise.reject(), 详情参考[这里](./HyExtError) |
