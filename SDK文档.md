@@ -13,13 +13,13 @@
 | | [hyExt.context.getSubscribeInfo](./hyExt.context.getSubscribeInfo) | 【观众】获取当前观众是否已订阅 |
 | | [hyExt.context.getSubscriberSummary](./hyExt.context.getSubscriberSummary) | 【主播】获取当前主播的订阅概况 |
 | | [hyExt.context.onSubscriberChange](./hyExt.context.onSubscriberChange) | 【主播】监听订阅变化消息 |
-| | [hyExt.context.offSubscriberChange](./hyExt.context.offSubscriberChange) | 【主播】监听订阅变化消息 |
+| | [hyExt.context.offSubscriberChange](./hyExt.context.offSubscriberChange) | 【主播】取消监听订阅变化消息 |
 | 宿主（礼物） | [hyExt.context.leadGift](./hyExt.context.leadGift) | 【观众】发起送礼引导 |
 | | [hyExt.context.onGiftChange](./hyExt.context.onGiftChange) | 监听礼物变化消息 |
-| | [hyExt.context.offGiftChange](./hyExt.context.offGiftChange) | 监听礼物变化消息 |
+| | [hyExt.context.offGiftChange](./hyExt.context.offGiftChange) | 取消监听礼物变化消息 |
 | 宿主（弹幕） | [hyExt.context.leadBarrage](./hyExt.context.leadBarrage) | 【观众】发起发言引导 |
 | | [hyExt.context.onBarrageChange](./hyExt.context.onBarrageChange) | 监听弹幕变化消息 |
-| | [hyExt.context.offBarrageChange](./hyExt.context.offBarrageChange) | 监听弹幕变化消息 |
+| | [hyExt.context.offBarrageChange](./hyExt.context.offBarrageChange) | 取消监听弹幕变化消息 |
 | 宿主（UI） | [hyExt.context.showActivityBadge](./hyExt.context.showActivityBadge) | 显示互动通道红点 |
 | | [hyExt.context.showToast](./hyExt.context.showToast) | 显示Toast提示 |
 | 宿主（用户） | [hyExt.context.getUserInfo](./hyExt.context.getUserInfo) | 获取用户信息 |
