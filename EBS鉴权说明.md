@@ -39,12 +39,12 @@
 | 参数名称            | 类型   |  备注                                       |
 | --------------- | ---- | -------------------- | 
 | creator      | string  | 创建者（token生成方：SYS平台，DEV开发者）             |
-| role      | string  | 用户身份：U用户，P主播              |
+| role      | string  | 用户身份：U用户，P主播（可选）              |
 | profileId      | string  | 主播用户unionId              |
 | extId      | string  | 小程序uuid              |
 | exp      | number  | 过期时间戳（秒）              |
-| userId      | string  | 用户unionId              |
+| userId      | string  | 用户unionId（可选）              |
 | iat      | number  | token生成时间戳（秒）             |
-| roomId      | string  | 主播房间号              |
+| roomId      | string  | 主播房间号（可选）             |
 
 
