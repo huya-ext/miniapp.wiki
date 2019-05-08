@@ -16,6 +16,7 @@
 * [开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)
 * [开发调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [Web开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
+    * [App开发调试](https://github.com/huya-ext/miniapp/wiki/App开发调试)
 
 
 
