@@ -154,7 +154,7 @@ hyext release
 hyExt.requestEbs()
 
 **使用方法：**
-直接请求开发者服务器，服务器返回JSON格式消息，如果端口是80，则使用http协议，否则使用https协议；关闭直接请求开发者服务器，则返回右边编辑框中自定义JSON转换成的字符串
+开启直接请求开发者服务器时，服务器返回JSON格式消息，如果端口是80，则使用http协议，否则使用https协议；关闭直接请求开发者服务器时，则返回右边编辑框中自定义JSON消息转换成的字符串
 
 ![](media/15572306885666/15572312947325.jpg)
 
@@ -167,7 +167,7 @@ hyExt.requestEbs()
 hyExt.context.getSubscribeInfo()
 
 **使用方法：**
-点击订阅主播和取消订阅模拟订阅行为，通过hyExt.context.getSubscribeInfo()监听订阅结果
+点击订阅主播和取消订阅模拟订阅行为，通过hyExt.context.getSubscribeInfo()监听是否订阅的结果
 
 ![](media/15572306885666/15572314775563.jpg)
 
@@ -219,7 +219,7 @@ hyExt.context.onGiftChange()
 **接口：** hyExt.storage.getItem()
 
 **使用方法：**
-点击存储KV，存储编辑框中设置的key-value值。设置的消息必须为json格式，并且包含key、value字段，key为存储的键必须为string，value为存储的值可以为任意json格式内容
+点击存储KV，存储编辑框中设置的key-value值；通过hyExt.storage.getItem()获取对应key的value值。设置的kv值必须为json格式，并且包含key、value字段，key为存储的键，必须为string格式，value为存储的值，可以为任意json格式内容
 
 ![](media/15572306885666/15572320967127.jpg)
 
@@ -230,7 +230,7 @@ hyExt.context.onGiftChange()
 **接口：** hyExt.context.getUserInfo()
 
 **使用方法：**
-编辑框中设置的用户昵称和头像url。设置的消息必须为json格式，并且包含userNick、userAvatarUrl字段，userNick为用户昵称、userAvatarUrl为用户头像url，userNick、userAvatarUrl必须为string
+编辑框中设置用户昵称和头像url，通过hyExt.context.getUserInfo()获取户昵称和头像url消息。设置的消息必须为json格式，并且包含userNick、userAvatarUrl字段，userNick为用户昵称，userAvatarUrl为用户头像url，userNick、userAvatarUrl都必须为string格式
 
 ![](media/15572306885666/15572814701593.jpg)
 
