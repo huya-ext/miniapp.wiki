@@ -27,7 +27,7 @@
 	eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NTYyNjU3NzIsImlhdCI6MTU1NjI2NTE3Miwicm9vbUlkIjoyMDEzMTQsImFwcElkIjoiIGRldjhjOWU1YTJlNHc5MmQ2ZCAifQ.Ev4XMgh_nSXGmFZFbPr6sglRz5r-RZ-U584na7Qwp0E
 
 
-(2)、JS demon：
+(2)、JS demo：
 
 - 1.建立webSocket连接
 
