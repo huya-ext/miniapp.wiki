@@ -60,13 +60,22 @@ hyext run dev
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
 
-4. 开发完毕，执行命令生成zip包
+4. 开发完毕，执行命令生测试模拟线上打包测试
 ```
 hyext run build
 ```
-5. 在开发者中心创建小程序并上传zip包，提交测试
+打包测试无误，即可执行release命令，生成最终文件目录,并将目录整合后打成zip包
+```
+hyext release
+```
+5. 在开发者中心创建小程序并上传zip包
+![](https://v-cms-img.huya.com/huya/hy-ext/new15.png)
+
 6. 在小程序商店进行安装
+![](https://v-cms-img.huya.com/huya/hy-ext/new14.png)
+
 7. 进入直播间，预览开发好的小程序。
+
 
 ## 小程序相关开发导航
 * [开发示例](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E7%A4%BA%E4%BE%8B)
