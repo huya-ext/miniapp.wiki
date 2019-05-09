@@ -15,9 +15,9 @@ hyExt.requestEbs({
   param: { 'a': 'b', 'c': 'd' },
   cookies: { 'e': 'f', 'g': 'h' }
 }).then(({ res, msg, ebsResponse: { entity, status, header } }) => {
-  console.info('调用成功', entity, status, header)
+  hyExt.logger.info('调用成功', entity, status, header)
 }).catch(err => {
-  hyExt.warn('调用失败', err)
+  hyExt.logger.warn('调用失败', err)
 })
 ```
 
