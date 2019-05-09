@@ -13,7 +13,7 @@
 	    <td>主播端单播接口</td>
 	  </tr>
 	  <tr>
-	    <td><a href="https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverRoomByUnionId">deliverRoomByUnionId</a></td>
+	    <td><a href="https://github.com/huya-ext/miniapp/wiki/deliverRoomByProfileId">deliverRoomByProfileId</a></td>
 	    <td>直播间广播接口</td>
 	  </tr>
 	</table>
