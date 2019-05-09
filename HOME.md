@@ -3,6 +3,12 @@
 ## 小程序系统结构
 ![](https://v-cms-img.huya.com/huya/hy-ext/system.jpg)
 
+* 小程开发平台：
+   * 开发核心
+   * 开发者中心
+* 小程序商店：
+* 小程序：
+
 ## 小程序创建流程
 ![](https://v-cms-img.huya.com/huya/hy-ext/new8.png)
 
