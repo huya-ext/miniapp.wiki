@@ -35,7 +35,7 @@ hyExt.context.onBarrageChange({
 | nobleLevel | Number | 贵族等级 |
 | fansLevel | Number | 粉丝等级 |
 
-其中礼物信息的结构：
+其中弹幕信息的结构：
 
 | 字段 | 类型 | 备注 |
 | - | - | - |
