@@ -70,11 +70,11 @@ hyext run dev
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
 
-4. 开发完毕，执行命令测试模拟线上打包测试
+4. 开发完毕，执行命令进行打包测试
 ```
 hyext run build
 ```
-打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包
+   打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包
 ```
 hyext release
 ```
