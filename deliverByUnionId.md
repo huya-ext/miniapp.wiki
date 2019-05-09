@@ -22,7 +22,7 @@
 
 | 参数名称            | 类型   |  备注                                       |
 | --------------- | ---- | -------------------- | 
-| unionId      | string  | 用户唯一标识              |
+| profileId      | string  | 主播唯一标识              |
 | event   | string  | 自定义事件标识 |
 | message      | string  | 自定义消息内容（大小不超过1K）|
 
