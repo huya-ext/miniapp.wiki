@@ -10,7 +10,7 @@
 	  <tr>
 	    <td rowspan="2">消息</td>
 	    <td><a href="https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId">deliverByUnionId</a></td>
-	    <td>用户单播接口</td>
+	    <td>主播端单播接口</td>
 	  </tr>
 	  <tr>
 	    <td><a href="https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverRoomByUnionId">deliverRoomByUnionId</a></td>
