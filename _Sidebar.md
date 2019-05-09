@@ -34,7 +34,7 @@
 
 
 ## 小程序商店
-* 建设中。。
+* 暂未开放
 
 ## [联系我们](https://github.com/huya-ext/miniapp/wiki/%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC)
 * [FAQ](https://github.com/huya-ext/miniapp/wiki/FAQ)
