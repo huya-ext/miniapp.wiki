@@ -9,7 +9,7 @@
 	  </tr>
 	  <tr>
 	    <td rowspan="2">消息</td>
-	    <td><a href="https://github.com/huya-ext/HuyaMiniPrograms/wiki/deliverByUnionId">deliverByUnionId</a></td>
+	    <td><a href="https://github.com/huya-ext/miniapp/wiki/deliverByProfileId">deliverByProfileId</a></td>
 	    <td>主播端单播接口</td>
 	  </tr>
 	  <tr>
