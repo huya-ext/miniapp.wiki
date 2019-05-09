@@ -8,7 +8,7 @@
 ```javascript
 hyExt.requestEbs({
   header: { 'x-header', 'foo' },
-  host: 'https://ebs.com',
+  host: 'ebs.com',
   port: 80,
   path: '/path/to/service',
   httpMethod: 'POST',
