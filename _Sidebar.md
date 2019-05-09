@@ -37,8 +37,8 @@
 * 建设中。。
 
 ## [联系我们](https://github.com/huya-ext/miniapp/wiki/%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC)
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [issue](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [FAQ](https://github.com/huya-ext/miniapp/wiki/FAQ)
+* [issue](https://github.com/huya-ext/miniapp/issues)
 * Email: hy-ext@huya.com
 * QQ交流群: 619023706
 
