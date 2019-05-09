@@ -56,7 +56,7 @@ HTML + JS + CSS | HTML + JS + CSS | React-Native
 
 1. 安装开发者工具脚手架
 ```
-npm install npm install -g hyext
+npm install -g hyext
 ```
 2. 初始化项目并选择框架
 ```
