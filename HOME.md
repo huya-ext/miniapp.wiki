@@ -24,32 +24,33 @@
 ## 终端显示
 
 ### 形态
-一个完整的小程序需要需要对3个终端进行开发，亦可以根据实际需要，只对某个终端进行开发。
+虎牙小程序支持在虎牙平台的主要终端运行小程序，开发者可根据具体业务场景设计对应终端的小程序。
 
 具体终端如下：
 * 主播端: 用于主播在开播时设置小程序面向观众所展示的相关内容，入口放置于开播工具内。 
 
-* 观众网页端: 在web端直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
+* 观众网页端（WEB端）: 在([虎牙主站>>](https://www.huya.com))直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new11.png)
 
-* 观众APP端: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
+* 观众移动端（APP端）: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new12.png)   
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new13.png)
 
-## 开发模式
-* 小程序终端开发方式主要以Web前端开发的技术栈为主，包括 html+css+js 以及 React-Native
+## 开发技术栈说明
+* 小程序终端开发方式主要以WEB前端开发的技术栈为主，包括 html+css+js 以及 React-Native
 
-* 请务必使用官方提供的[脚手架(hyext)](https://github.com/huya-ext/miniapp/issues)进行开发，目前支持框架以及类库包括Vue、React、Jquery以及原生React-Native。
+* 请务必使用官方提供的[脚手架(hyext)](https://github.com/huya-ext/miniapp/issues)进行开发，目前支持框架以及类库包括Vue、React、JQuery以及原生React-Native。
 
-* 小程序会对开发者所使用的框架、插件依赖有所限制，如需新增插件与类库，可发送邮件至hy-ext@huya.com或到[github issue](https://github.com/huya-ext/miniapp/issues)反馈，我们会及时跟进。
+* 虎牙小程序对开发者所使用的框架、插件依赖有所限制，如需新增插件与类库，可发送邮件至hy-ext@huya.com或到[github issue](https://github.com/huya-ext/miniapp/issues)反馈，我们会及时跟进。
+
+终端与WEB前端技术栈的对应关系：
 
 主播端 | 观众网页端 | 观众APP端
 ------------ | ------------- | -------------
 HTML + JS + CSS | HTML + JS + CSS | React-Native
-
 
 ## 创建你的HelloWorld
 
@@ -69,11 +70,11 @@ hyext run dev
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
 
-4. 开发完毕，执行命令生测试模拟线上打包测试
+4. 开发完毕，执行命令测试模拟线上打包测试
 ```
 hyext run build
 ```
-打包测试无误，即可执行release命令，生成最终文件目录,并将目录整合后打成zip包
+打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包
 ```
 hyext release
 ```
@@ -84,7 +85,6 @@ hyext release
 ![](https://v-cms-img.huya.com/huya/hy-ext/new14.png)
 
 7. 进入直播间，预览开发好的小程序。
-
 
 ## 小程序相关开发导航
 * [开发示例](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E7%A4%BA%E4%BE%8B)
