@@ -41,4 +41,5 @@ hyext框架将对require进行处理，上传rn项目时自动上传到虎牙服
 
 ## 不允许使用WebView组件
 hyext rn项目中不允许使用WebView组件。当App.js代码中使用了WebView组件，模拟调试器界面如下图所示。
+
 ![](media/15572306885666/15573883990489.jpg)
