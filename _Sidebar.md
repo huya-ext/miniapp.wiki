@@ -12,7 +12,7 @@
 * [审核](https://github.com/huya-ext/miniapp/wiki/ems#25-版本审核)
 * [发布](https://github.com/huya-ext/miniapp/wiki/ems#26-版本发布)
 
-## [前端开发指南](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%8C%87%E5%8D%97)
+## [前端开发指南](https://github.com/huya-ext/miniapp/wiki/前端开发指南)
 * [开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)
 * [开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
     * [Web开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
