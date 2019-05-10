@@ -1,4 +1,4 @@
-## EBS API 说明
+## 小程序后台API 说明
 
 <escape>
 	<table>
