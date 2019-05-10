@@ -1,0 +1,44 @@
+# App开发API使用限制
+## 不允许使用网络通信相关的js接口
+hyext rn项目开发中不允许使用以下向服务端发送请求的js接口:
+
+- XMLHttpRequest
+- WebSocket
+- fetch
+
+## Image组件的图片来源仅支持本地图片
+hyext rn项目中的Image组件不允许使用以下来源的图片:
+
+- 网络url格式
+
+```js        
+<Image
+          source={{uri: 'https://facebook.github.io/react-native/docs/assets/favicon.png'}}
+          
+        /> //不支持
+```
+- base64格式
+
+```js
+<Image
+          source={{uri: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADMAAAAzCAYAAAA6oTAqAAAAEXRFWHRTb2Z0d2FyZQBwbmdjcnVzaEB1SfMAAABQSURBVGje7dSxCQBACARB+2/ab8BEeQNhFi6WSYzYLYudDQYGBgYGBgYGBgYGBgYGBgZmcvDqYGBgmhivGQYGBgYGBgYGBgYGBgYGBgbmQw+P/eMrC5UTVAAAAABJRU5ErkJggg=='}}
+        /> //不支持
+
+```
+当App.js代码中出现上述类型图片时，模拟调试器界面如下图所示。
+![](media/15573858712888/15573882267589.jpg)
+
+hyext rn项目中只允许使用以下图片：
+
+- require格式的本地图片
+
+```js
+<Image
+          source={require('./react-native/img/favicon.png')}
+        /> //支持
+```
+hyext框架将对require进行处理，上传rn项目时自动上传到虎牙服务器，并转换成url。
+
+## 不允许使用WebView组件
+hyext rn项目中不允许使用WebView组件。当App.js代码中使用了WebView组件，模拟调试器界面如下图所示。
+![](media/15573858712888/15573883990489.jpg)
