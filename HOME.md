@@ -42,7 +42,7 @@
 ## 开发技术栈说明
 * 小程序终端开发方式主要以WEB前端开发的技术栈为主，包括 html+css+js 以及 React-Native
 
-* 请务必使用官方提供的[脚手架(hyext)](https://github.com/huya-ext/miniapp/issues)进行开发，目前支持框架以及类库包括Vue、React、JQuery以及原生React-Native。
+* 请务必使用官方提供的[脚手架(hyext)](https://github.com/huya-ext/miniapp/wiki/%E8%84%9A%E6%89%8B%E6%9E%B6)进行开发，目前支持框架以及类库包括Vue、React、JQuery以及原生React-Native。
 
 * 虎牙小程序对开发者所使用的框架、插件依赖有所限制，如需新增插件与类库，可发送邮件至hy-ext@huya.com或到[github issue](https://github.com/huya-ext/miniapp/issues)反馈，我们会及时跟进。
 
