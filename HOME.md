@@ -54,34 +54,36 @@ HTML + JS + CSS | HTML + JS + CSS | React-Native
 
 ## 创建你的HelloWorld
 
-1. 安装开发者工具脚手架
+1. 安装开发者工具脚手架。
 ```
 npm install -g hyext
 ```
-2. 初始化项目并选择框架
+2. 初始化项目并选择框架。
 ```
 hyext init HelloWorld
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
 
-3. 执行命令启动本地服务开发
+3. 执行命令启动本地服务开发。
 ```
 hyext run dev
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
 
-4. 开发完毕，执行命令进行打包测试
+4. 开发完毕，执行命令进行打包测试。
 ```
 hyext run build
 ```
-      打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包
+      打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包。
 ```
 hyext release
 ```
-5. 在开发者中心创建小程序并上传zip包
+5. 在开发者中心创建小程序,配置好测试路径，并上传zip包，点击“在商店中查看”按钮进入小程序商店。
+
 ![](https://v-cms-img.huya.com/huya/hy-ext/new15.png)
 
-6. 在小程序商店进行安装
+6. 在小程序商店进行安装。
+
 ![](https://v-cms-img.huya.com/huya/hy-ext/new14.png)
 
 7. 进入直播间，预览开发好的小程序。
