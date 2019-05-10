@@ -64,29 +64,24 @@ hyext init HelloWorld
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
 
-3. 执行命令启动本地服务开发。
+3. 执行命令启动本地服务进行开发调试。
 ```
 hyext run dev
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
 
-4. 开发完毕，执行命令进行打包测试。
-```
-hyext run build
-```
-      打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包。
-```
-hyext release
-```
-5. 在开发者中心创建小程序,配置好测试路径，并上传zip包，点击“在商店中查看”按钮进入小程序商店。
+4. 在开发者中心创建小程序,配置好测试路径以及访问白名单，点击“在商店中查看”按钮进入小程序商店。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new18.png)
+![](https://v-cms-img.huya.com/huya/hy-ext/new20.png)
 
-6. 在小程序商店进行安装。
+5. 在小程序商店进行安装。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new14.png)
 
-7. 进入直播间，预览开发好的小程序。
+6. 进入直播间，在互动通道栏找到配置好的小程序icon,点击打开即可预览预览。
+
+![](https://v-cms-img.huya.com/huya/hy-ext/new19.png)
 
 ## 小程序相关开发导航
 * [开发示例](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E7%A4%BA%E4%BE%8B)
