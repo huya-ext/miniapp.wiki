@@ -74,7 +74,7 @@ hyext run dev
 ```
 hyext run build
 ```
-   打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包
+      打包测试无误，即可执行release命令，生成最终文件目录，并将目录整合后打成zip包
 ```
 hyext release
 ```
