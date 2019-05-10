@@ -37,6 +37,11 @@
 ## 小程序商店
 * 暂未开放
 
+## 敬请期待
+* 支付能力
+* 音视频能力
+* AI能力
+
 ## [联系我们](https://github.com/huya-ext/miniapp/wiki/%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC)
 * [FAQ](https://github.com/huya-ext/miniapp/wiki/FAQ)
 * [issue](https://github.com/huya-ext/miniapp/issues)
