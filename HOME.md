@@ -80,7 +80,7 @@ hyext release
 ```
 5. 在开发者中心创建小程序,配置好测试路径，并上传zip包，点击“在商店中查看”按钮进入小程序商店。
 
-![](https://v-cms-img.huya.com/huya/hy-ext/new15.png)
+![](https://v-cms-img.huya.com/huya/hy-ext/new18.png)
 
 6. 在小程序商店进行安装。
 
