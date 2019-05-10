@@ -31,7 +31,7 @@ hyExt.context.onGiftChange({
 | 字段 | 类型 | 备注 |
 | - | - | - |
 | sendNick | String | 用户昵称关键字 |
-| itemNick | String | 礼物名称关键字 |
+| itemName| String | 礼物名称关键字 |
 | minSendItemCount | Number | 礼物数量的最小值 |
 | minSendItemComboHits | Number | 礼物连击的最小值 |
 
