@@ -60,7 +60,7 @@ npm install -g hyext
 ```
 2. 初始化项目并选择框架
 ```
-hyext init Hello World
+hyext init HelloWorld
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
 
