@@ -1,5 +1,10 @@
 # 前端扩展SDK接口
 
+## 当前版本
+
+* WEB：[https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js)
+* PC：[https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-pc.js)
+
 ## 接口概述
 
 | 模块 | 接口名 | 说明 |
