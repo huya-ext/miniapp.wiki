@@ -1,6 +1,4 @@
-## [Getting Start](https://github.com/huya-ext/miniapp/wiki)
-
-
+## [快速开始](https://github.com/huya-ext/miniapp/wiki)
 
 ## [开发者中心](https://github.com/huya-ext/miniapp/wiki/ems)
 * [简介](https://github.com/huya-ext/miniapp/wiki/ems#简介)
