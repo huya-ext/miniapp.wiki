@@ -30,16 +30,14 @@
 * **主播端**: 用于主播在开播时设置小程序面向观众所展示的相关内容，入口放置于开播工具内。 
 
 
-* **观众网页端（WEB端）**: 在([虎牙主站>>](https://www.huya.com))直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
+* **观众网页端（WEB端）**: 在([虎牙主站>>](https://www.huya.com))直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/web1.jpg)
 
 
-* **观众移动端（APP端）**: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开。（更多放置入口目前正在开发中，敬请期待）。
+* **观众移动端（APP端）**: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
 
-![](https://v-cms-img.huya.com/huya/hy-ext/new12.png)   
-
-![](https://v-cms-img.huya.com/huya/hy-ext/new13.png)
+![](https://v-cms-img.huya.com/huya/hy-ext/APP.jpg)   ![](https://v-cms-img.huya.com/huya/hy-ext/APP2.jpg)
 
 ## 开发技术栈说明
 * 小程序终端开发方式主要以WEB前端开发的技术栈为主，包括 html+css+js 以及 React-Native
