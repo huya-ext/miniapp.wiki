@@ -39,6 +39,10 @@
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/APP.jpg)![](https://v-cms-img.huya.com/huya/hy-ext/APP2.jpg)
 
+<center class="half">
+    <img src="https://v-cms-img.huya.com/huya/hy-ext/APP.jpg" width="200"/><img src="https://v-cms-img.huya.com/huya/hy-ext/APP2.jpg" width="200"/>
+</center>
+
 ## 开发技术栈说明
 * 小程序终端开发方式主要以WEB前端开发的技术栈为主，包括 html+css+js 以及 React-Native
 
