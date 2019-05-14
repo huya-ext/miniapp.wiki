@@ -1,4 +1,4 @@
-# Getting Start
+# 快速开始
 
 ## 小程序系统结构
 ![](https://v-cms-img.huya.com/huya/hy-ext/system.jpg)
