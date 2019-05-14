@@ -1,6 +1,4 @@
-## [Getting Start](https://github.com/huya-ext/miniapp/wiki)
-
-
+## [快速开始](https://github.com/huya-ext/miniapp/wiki)
 
 ## [开发者中心](https://github.com/huya-ext/miniapp/wiki/ems)
 * [简介](https://github.com/huya-ext/miniapp/wiki/ems#简介)
@@ -12,29 +10,35 @@
 * [审核](https://github.com/huya-ext/miniapp/wiki/ems#25-版本审核)
 * [发布](https://github.com/huya-ext/miniapp/wiki/ems#26-版本发布)
 
-## [前端开发指南](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%8C%87%E5%8D%97)
+## [前端开发指南](https://github.com/huya-ext/miniapp/wiki/前端开发指南)
 * [开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)
-* [开发调试](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
     * [Web开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
     * [App开发调试](https://github.com/huya-ext/miniapp/wiki/App开发调试)
+    * [App开发API使用限制](https://github.com/huya-ext/miniapp/wiki/App开发API使用限制)
 
 
 
 ## [SDK使用说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)
 * [SDK文档](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)
 * [历史版本说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E5%8E%86%E5%8F%B2%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
-## [API使用说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
-* [小程序后台api](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
-    * [EBS鉴权说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/EBS%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
+## [API使用说明](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%90%8E%E5%8F%B0API)
+* [小程序后台api](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%90%8E%E5%8F%B0API)
+    * [鉴权说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/EBS%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
     * [错误码列表](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%88%97%E8%A1%A8) 
 * [开放api](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91API%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
-    * [开发API鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91API%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
+    * [开放API鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91API%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
     * [开放API接入方式](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E6%8E%A5%E5%85%A5%E6%96%B9%E5%BC%8F)
     * [开放API协议说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E5%8D%8F%E8%AE%AE%E8%AF%B4%E6%98%8E)
 
 
 ## 小程序商店
-* 建设中。。
+* 暂未开放
+
+## 敬请期待
+* 支付能力
+* 音视频能力
+* AI能力
 
 ## [联系我们](https://github.com/huya-ext/miniapp/wiki/%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC)
 * [FAQ](https://github.com/huya-ext/miniapp/wiki/FAQ)
