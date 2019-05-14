@@ -37,10 +37,8 @@
 
 * **观众移动端（APP端）**: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
 
-![](https://v-cms-img.huya.com/huya/hy-ext/APP.jpg)![](https://v-cms-img.huya.com/huya/hy-ext/APP2.jpg)
-
 <center class="half">
-    <img src="https://v-cms-img.huya.com/huya/hy-ext/APP.jpg" width="200"/><img src="https://v-cms-img.huya.com/huya/hy-ext/APP2.jpg" width="200"/>
+    <img src="https://v-cms-img.huya.com/huya/hy-ext/APP.jpg" width="380"/>  <img src="https://v-cms-img.huya.com/huya/hy-ext/APP2.jpg" width="380"/>
 </center>
 
 ## 开发技术栈说明
