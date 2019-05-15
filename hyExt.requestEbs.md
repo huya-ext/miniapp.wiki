@@ -13,8 +13,7 @@ hyExt.requestEbs({
   port: 80,
   path: '/path/to/service',
   httpMethod: 'POST',
-  param: { 'a': 'b', 'c': 'd' },
-  cookies: { 'e': 'f', 'g': 'h' }
+  param: { 'a': 'b', 'c': 'd' }
 }).then(({ res, msg, ebsResponse: { entity, status, header } }) => {
   hyExt.logger.info('调用成功', entity, status, header)
 }).catch(err => {
@@ -38,7 +37,6 @@ hyExt.requestEbs({
 | path | String | 扩展后台服务路径 |
 | httpMethod | String | HTTP方法 |
 | param | Object | 参数 |
-| cookies | Object | 模拟cookie |
 
 #### 返回
 
