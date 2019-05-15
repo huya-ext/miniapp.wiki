@@ -14,8 +14,8 @@ hyExt.requestEbs({
   path: '/path/to/service',
   httpMethod: 'POST',
   param: { 'a': 'b', 'c': 'd' }
-}).then(({ res, msg, ebsResponse: { entity, status, header } }) => {
-  hyExt.logger.info('调用成功', entity, status, header)
+}).then(({ res, msg, ebsResponse: { entity, statusCode, header } }) => {
+  hyExt.logger.info('调用成功', entity, statusCode, header)
 }).catch(err => {
   hyExt.logger.warn('调用失败', err)
 })
@@ -64,5 +64,5 @@ hyExt.requestEbs({
 | 字段 | 类型 | 备注 |
 | - | - | - |
 | entity | String | 扩展后台响应的内容 |
-| status | Number | 扩展后台响应的HTTP状态码 |
+| statusCode| Number | 扩展后台响应的HTTP状态码 |
 | header | Object | 扩展后台响应的HTTP头 |
