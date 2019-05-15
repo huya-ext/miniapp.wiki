@@ -2,6 +2,7 @@
 
 > - 使用代理调用扩展后台接口
 > - 需要用户授权使用
+> - 后台接口需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)
 
 #### 例子
 
