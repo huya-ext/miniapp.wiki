@@ -50,9 +50,9 @@
 
 终端与WEB前端技术栈的对应关系：
 
-主播端&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 观众网页端&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 观众APP端&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
----------------|---------|-----                      
-HTML + JS + CSS                        | HTML + JS + CSS                        | React-Native                        
+主播端 | 观众网页端 | 观众APP端
+----------|----------|----------
+HTML + JS + CSS | HTML + JS + CSS | React-Native                        
 
 ## 创建你的HelloWorld
 
