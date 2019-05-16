@@ -14,6 +14,7 @@
 * [开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)
 * [开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
     * [Web开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
+    * [Web开发API使用限制](https://github.com/huya-ext/miniapp/wiki/Web开发API使用限制)
     * [App开发调试](https://github.com/huya-ext/miniapp/wiki/App开发调试)
     * [App开发API使用限制](https://github.com/huya-ext/miniapp/wiki/App开发API使用限制)
 
