@@ -16,7 +16,7 @@ hyExt.context.on('subscribeSubmit', isSubscribed => {
 
 | 参数 | 类型 | 备注 |
 | - | - | - |
-| topic | String | 消息名，由扩展自行定义 |
+| topic | String | 消息名，由小程序自行定义 |
 | callback | Function | 回调函数 |
 
 #### 平台级消息名

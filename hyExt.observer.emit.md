@@ -1,6 +1,6 @@
 ### hyExt.observer.emit
 
-> - 触发扩展级消息
+> - 触发小程序级消息
 > - 主播端专用
 > - 消息内容是字符串
 > - 频率限制（每分钟最高请求10次）
@@ -9,7 +9,7 @@
 
 ```javascript
 let handler = message => {
-  hyExt.logger.info('收到扩展后台推送过来的消息', message)
+  hyExt.logger.info('收到小程序后台推送过来的消息', message)
 }
 hyExt.observer.on('foo', handler)
 // 触发消息
