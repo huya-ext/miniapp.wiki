@@ -7,7 +7,7 @@
 
 # 入门
 
-在浏览器中输入虎牙小程序平台线上[开发环境](http://hyext.msstatic.com/hy-ext-comp/1.1.0/dev/index.html)：
+在浏览器中输入虎牙小程序平台线上[开发环境(http://hyext.msstatic.com/hy-ext-comp/1.1.0/dev/index.html)](http://hyext.msstatic.com/hy-ext-comp/1.1.0/dev/index.html)：
 
 ![001](https://raw.githubusercontent.com/wiki/huya-ext/miniapp/images/dev/web/001.png)
 
