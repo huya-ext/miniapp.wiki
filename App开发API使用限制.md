@@ -9,13 +9,6 @@ hyext rn项目开发中不允许使用以下向服务端发送请求的js接口:
 ## Image组件的图片来源仅支持本地图片
 hyext rn项目中的Image组件不允许使用以下来源的图片:
 
-- 网络url格式
-
-只支持指定域名的url，目前支持以下域名：
-1. hyext.com
-2. msstatic.com
-3. huya.com
-
 - base64格式
 
 ```js
@@ -28,6 +21,11 @@ hyext rn项目中的Image组件不允许使用以下来源的图片:
 ![](media/15572306885666/15573882267589.jpg)
 
 hyext rn项目中只允许使用以下图片：
+
+- 指定域名的url图片，目前支持以下域名：
+1. hyext.com
+2. msstatic.com
+3. huya.com
 
 - require格式的本地图片
 
