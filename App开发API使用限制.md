@@ -1,6 +1,5 @@
 # App开发API使用限制
-## 不允许使用网络通信相关的js接口
-hyext rn项目开发中不允许使用以下向服务端发送请求的js接口:
+## 不允许使用以下js接口
 
 - XMLHttpRequest
 - WebSocket
