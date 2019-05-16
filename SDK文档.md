@@ -1,4 +1,4 @@
-# 前端扩展SDK接口
+# 前端小程序SDK接口
 
 ## 当前版本
 
@@ -9,9 +9,9 @@
 
 | 模块 | 接口名 | 说明 |
 | - | - | - |
-| 扩展消息 | [hyExt.observer.on](./hyExt.observer.on) | 监听扩展消息 |
-| | [hyExt.observer.off](./hyExt.observer.off) | 取消监听扩展消息 |
-| | [hyExt.observer.emit](./hyExt.observer.emit) | 【主播】触发扩展消息 |
+| 小程序消息 | [hyExt.observer.on](./hyExt.observer.on) | 监听小程序消息 |
+| | [hyExt.observer.off](./hyExt.observer.off) | 取消监听小程序消息 |
+| | [hyExt.observer.emit](./hyExt.observer.emit) | 【主播】触发小程序消息 |
 | 宿主（消息） | [hyExt.context.on](./hyExt.context.on) | 监听宿主消息 |
 | | [hyExt.context.off](./hyExt.context.off) | 取消监听宿主消息 |
 | 宿主（订阅） | [hyExt.context.leadSubscribe](./hyExt.context.leadSubscribe) | 【观众】发起订阅 |
@@ -36,7 +36,7 @@
 | | [hyExt.storage.setItem](./hyExt.storage.setItem) | 【主播】设置值 |
 | | [hyExt.storage.getKeys](./hyExt.storage.getKeys) | 【主播】获取键的集合 |
 | | [hyExt.storage.removeItem](./hyExt.storage.removeItem) | 【主播】删除值 |
-| 代理 | [hyExt.requestEbs](./hyExt.requestEbs) | 调用网络（扩展后台） |
+| 代理 | [hyExt.requestEbs](./hyExt.requestEbs) | 调用网络（小程序后台） |
 | 生命周期 | [hyExt.onLoad](./hyExt.onLoad) | 监听load消息 |
 | | [hyExt.onUnload](./hyExt.onUnload) | 监听unload消息 |
 | | [hyExt.onEnterForeground](./hyExt.onEnterForeground) | 监听进入前台消息 |
