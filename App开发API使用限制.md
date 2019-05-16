@@ -14,7 +14,7 @@
 - FileList
 - FileReader
 
-## Image组件的图片来源仅支持本地图片
+## Image组件的图片来源仅支持本地图片和指定域名图片
 hyext rn项目中的Image组件不允许使用以下来源的图片:
 
 - base64格式
