@@ -11,6 +11,9 @@ hyext rn项目开发中不允许使用以下向服务端发送请求的js接口:
 - Worker
 - SharedWorker
 - ServiceWorker
+- File
+- FileList
+- FileReader
 
 ## Image组件的图片来源仅支持本地图片
 hyext rn项目中的Image组件不允许使用以下来源的图片:
