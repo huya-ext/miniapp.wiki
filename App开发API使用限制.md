@@ -6,6 +6,7 @@
 - fetch
 - EventSource
 - Function
+- eval
 - alert
 - Worker
 - SharedWorker
