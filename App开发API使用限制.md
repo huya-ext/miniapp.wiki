@@ -11,12 +11,11 @@ hyext rn项目中的Image组件不允许使用以下来源的图片:
 
 - 网络url格式
 
-```js        
-<Image
-          source={{uri: 'https://facebook.github.io/react-native/docs/assets/favicon.png'}}
-          
-        /> //不支持
-```
+只支持指定域名的url，目前支持以下域名：
+1. hyext.com
+2. msstatic.com
+3. huya.com
+
 - base64格式
 
 ```js
