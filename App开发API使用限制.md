@@ -5,6 +5,12 @@ hyext rn项目开发中不允许使用以下向服务端发送请求的js接口:
 - XMLHttpRequest
 - WebSocket
 - fetch
+- EventSource
+- Function
+- alert
+- Worker
+- SharedWorker
+- ServiceWorker
 
 ## Image组件的图片来源仅支持本地图片
 hyext rn项目中的Image组件不允许使用以下来源的图片:
@@ -36,7 +42,11 @@ hyext rn项目中只允许使用以下图片：
 ```
 hyext框架将对require进行处理，上传rn项目时自动上传到虎牙服务器，并转换成url。
 
-## 不允许使用WebView组件
+## 不允许使用React Native WebView组件
 hyext rn项目中不允许使用WebView组件。当App.js代码中使用了WebView组件，模拟调试器界面如下图所示。
 
 ![](media/15572306885666/15573883990489.jpg)
+
+## 不允许使用React Native Linking组件
+
+## 不允许使用React Native Alert、AlertIOS组件
