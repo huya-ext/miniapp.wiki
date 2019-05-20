@@ -66,22 +66,33 @@ hyext init HelloWorld
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
 
-3. 执行命令启动本地服务进行开发调试。
+3. 引用web端SDK
+
+对于主播端，请在html中引用如下sdk链接:           
+```
+https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-pc.js
+```
+对于用户端，请在html中引用如下sdk链接:           
+```
+https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js
+```
+
+4. 执行命令启动本地服务进行开发调试。
 ```
 hyext run dev
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
 
-4. 在开发者中心创建小程序,配置好测试路径以及访问白名单，点击“在商店中查看”按钮进入小程序商店。
+5. 在开发者中心创建小程序,配置好测试路径以及访问白名单，点击“在商店中查看”按钮进入小程序商店。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new18.png)
 ![](https://v-cms-img.huya.com/huya/hy-ext/new20.png)
 
-5. 在小程序商店进行安装。
+6. 在小程序商店进行安装。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new14.png)
 
-6. 进入直播间，在互动通道栏找到配置好的小程序icon,点击打开即可预览。
+7. 进入直播间，在互动通道栏找到配置好的小程序icon,点击打开即可预览。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new19.png?v1)
 
