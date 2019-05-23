@@ -1,0 +1,14 @@
+如果在创建项目时选择使用 ReactNative 开发小程序，你会需要虎牙 App 来调试小程序。不同于正式版本，提供给开发者的特殊版本包含调试所需的工具，你可以按下面的说明下载使用。
+
+### iOS
+iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight/) 进行分发，你需要先在 AppStore 下载 TestFlight，然后按如下方法安装。如果你手机上已经有正式版的虎牙 App，TestFlight 版本会覆盖正式版本。
+
+#### 方法一
+打开 TestFlight，点击右上角 Redeem，输入 **kTq4kQS6** 即可开始下载
+
+#### 方法二
+手机浏览器打开 [https://testflight.apple.com/join/kTq4kQS6](https://testflight.apple.com/join/kTq4kQS6)，点击“开始测试”，会自动跳转到 TestFlight 中，点击接受并下载即可。
+![](https://github.com/huya-ext/miniapp/wiki/images/tf_web.png)
+![](https://github.com/huya-ext/miniapp/wiki/images/tf_install.png)
+
+### Android
