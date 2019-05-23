@@ -1,7 +1,7 @@
 ### hyExt.context.getSubscriberSummary
 
 > - 主播端专用
-> - 获取当前主播的订阅概况（TODO）
+> - 获取当前主播的订阅概况
 
 #### 例子
 
