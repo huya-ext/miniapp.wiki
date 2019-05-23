@@ -23,8 +23,8 @@ hyExt.context.on('subscribeSubmit', isSubscribed => {
 
 | 消息名 | 备注 |
 | - | - |
-| subscribeSubmit | 当前观众订阅状态发生变化 |
-| giftSubmit | 当前观众送礼 |
+| subscribeSubmit | 【观众端】当前观众订阅状态发生变化 |
+| giftSubmit | 【观众端】当前观众送礼 |
 | barrageSubmit | 当前观众发送弹幕 |
 
 其中subscribeSubmit的消息内容是：
