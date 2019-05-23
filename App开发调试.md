@@ -4,7 +4,7 @@
 # 模拟调试器界面教程
 使用虎牙小程序开发者app扫码可以打开虎牙小程序模拟调试器。模拟调试器界面如下图所示
 
-![](media/15572306885666/15572106339477.jpg)
+![模拟调试器界面](media/15572306885666/15572106339477.jpg)
 
 ## 模拟调试列表
 列出了可以进行模拟调试的接口模块，选中该模块，在右边的模拟操作界面进行调试
@@ -141,7 +141,6 @@ hyExt.context.onGiftChange()
 编辑框中设置用户昵称和头像url，通过hyExt.context.getUserInfo()获取户昵称和头像url消息。设置的消息必须为json格式，并且包含userNick、userAvatarUrl字段，userNick为用户昵称，userAvatarUrl为用户头像url，userNick、userAvatarUrl都必须为string格式
 
 ![](media/15572306885666/15572814701593.jpg)
-
 
 
 
