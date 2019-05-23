@@ -8,7 +8,9 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 
 #### 方法二
 手机浏览器打开 [https://testflight.apple.com/join/kTq4kQS6](https://testflight.apple.com/join/kTq4kQS6)，点击“开始测试”，会自动跳转到 TestFlight 中，点击接受并下载即可。
-![](https://github.com/huya-ext/miniapp/wiki/images/tf_web.png)
-![](https://github.com/huya-ext/miniapp/wiki/images/tf_install.png)
+<div align="center">
+<img src="./images/tf_web.png" width="200px" />
+<img src="./images/tf_install.png" width="200px" style="margin-left:40px"/>
+</div>
 
 ### Android
