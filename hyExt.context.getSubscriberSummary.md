@@ -32,6 +32,6 @@ hyExt.context.getSubscriberSummary().then(subscriberSummary => {
 
 ```javascript
 {
-  // TODO
+  subscribeCount: 5 // 当前主播订阅人数
 }
 ```
