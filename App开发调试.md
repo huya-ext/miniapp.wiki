@@ -54,6 +54,7 @@ hyExt.requestEbs()
 **使用方法：**
 
 模拟器支持直接请求开发者服务器和使用自定义模拟数据，开发者服务器返回数据和自定义模拟数据必须是JSON格式。请求开发者服务器时默认使用https协议，关闭https开关后使用http协议。**如果小程序加载完就发送ebs请求，关闭https开关后需要reload才生效**
+
 开发者服务器可能需要JWT，调试环境请求开发者服务器时默认不会携带JWT，开发者可以通过header参数携带模拟JWT，key必须使用authorization，header如下：
 
 ```
