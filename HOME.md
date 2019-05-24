@@ -83,7 +83,7 @@ https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js
 ```
 hyext run dev
 ```
-![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
+![](https://v-cms-img.huya.com/huya/hy-ext/new10.png?v1)
 
 5. 在开发者中心创建小程序,配置好测试路径以及访问白名单，点击“在商店中查看”按钮进入小程序商店。
 
