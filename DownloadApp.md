@@ -14,3 +14,15 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 </div>
 
 ### Android
+
+#### 最新版本
+下载地址|MD5
+---- | ---
+|[虎牙直播-6.15.7-24635](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24635-official.apk)|6D5FB471DCC55762B75E77ABE5352BE5|
+
+#### 历史版本
+仅保留最近三个
+
+下载地址|MD5
+---- | ---
+|[虎牙直播-6.15.7-24635](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24635-official.apk)|6D5FB471DCC55762B75E77ABE5352BE5|
