@@ -16,6 +16,8 @@
 | sToken             | string     | jwt鉴权生成的token             |
 
 ##### 1.2.接口返回JSON
+
+##### 成功返回
 ```
 {
   "code": 200,//200:成功，407:鉴权失败，500:查不到对应签约公会信息，其他：失败
@@ -27,5 +29,14 @@
     "channelNumber": 9068,//公会号
     "channelLogo": "https://huyaimg.msstatic.com/cdnimage/channellogo/5f18/72/9209e0c0f851a53a7b04d5b359_100_100_1534313187040.jpg"//公会LOGO
   }
+}
+```
+
+##### 失败返回
+```
+{
+  "code": 500,//200:成功，407:鉴权失败，500:查不到对应签约公会信息，其他：失败
+  "message": "房间号不存在",//消息提示
+  "data": null
 }
 ```
