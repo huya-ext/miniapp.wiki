@@ -15,7 +15,13 @@
 | exp             | int     | jwt过期时间（unix时间戳）           |
 | sToken             | string     | jwt鉴权生成的token             |
 
-##### 1.2.接口返回JSON
+##### 1.2.调用例子
+
+```
+curl "https://open-apiext.huya.com/channel/index?do=getChannelInfoByRoom&roomId=334224&appId=dev235kljsf234lkfsdfdf&iat=1556265172&&exp=1556265800&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTg3MTM2MDAsImV4cCI6MTU1ODgwMDAwMCwicm9vbUlkIjo1MTg1MTIsImFwcElkIjoiZGV2OGM5ZTVhOTJkNmQzYSJ9.uG6l_MWKMyeX-pqi-925dIQsIIPGnSoBuYdXTnZmSqY"
+```
+
+##### 1.3.接口返回JSON
 
 ##### 成功返回
 ```
