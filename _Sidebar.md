@@ -35,7 +35,7 @@
         * [开放API协议说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E5%8D%8F%E8%AE%AE%E8%AF%B4%E6%98%8E)
     * [开放API（https）](https://github.com/huya-ext/miniapp/wiki/https%E6%8E%A5%E5%85%A5%E6%96%B9%E5%BC%8F)
         * [开放API 接入方式](https://github.com/huya-ext/miniapp/wiki/https%E6%8E%A5%E5%85%A5%E6%96%B9%E5%BC%8F)
-        * [开放API 接入方式](https://github.com/huya-ext/miniapp/wiki/https-API%E5%8D%8F%E8%AE%AE%E8%AF%B4%E6%98%8E)
+        * [开放API协议说明](https://github.com/huya-ext/miniapp/wiki/https-API%E5%8D%8F%E8%AE%AE%E8%AF%B4%E6%98%8E)
 
 
 ## 小程序商店
