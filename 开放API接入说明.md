@@ -8,7 +8,7 @@
 
 ### 二、JS demo(token可以按照上面的说明到jwt.io生成然后写到js代码中)
 
-(1)、签名
+(1)、生成签名
 
 按照[开放API 鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（JWT token）
 
@@ -84,7 +84,7 @@ socket.onmessage = function(event){
 
 ### 二、例子
 
-(1)、签名
+(1)、生成签名
 
 按照[开放API 鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（JWT token）
 
