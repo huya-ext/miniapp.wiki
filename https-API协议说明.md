@@ -23,7 +23,7 @@
   "code": 200,//200:成功，407:鉴权失败，500:查不到对应信息，其他：失败
   "message": "",//消息提示
   "data": {
-    "channelDesc": "公会描述",//公会描述
+    "channelDesc": "虎牙官方星秀公会",//公会描述
     "isPlaintum": true,//true:白金公会;false:非白金公会
     "channelName": "虎牙星秀",//公会名称
     "channelNumber": 9068,//公会号
