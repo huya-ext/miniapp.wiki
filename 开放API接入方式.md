@@ -4,7 +4,7 @@
 
 > 正式环境域名：ws-apiext.huya.com
 
-### 二、JS demon(token可以按照上面的说明到jwt.io生成然后写到js代码中)
+### 二、JS demo(token可以按照上面的说明到jwt.io生成然后写到js代码中)
 
 (1)、签名
 
