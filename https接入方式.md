@@ -4,4 +4,4 @@
 
 > 正式环境域名：https://open-apiext.huya.com
 
-### 二、生成鉴权sToken(可以按照上面的说明到jwt.io生成然后写到代码中)
+### 二、按照[开放API 鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成鉴权sToken
