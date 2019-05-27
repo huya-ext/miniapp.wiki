@@ -23,11 +23,11 @@
 | -------           | -------    | -------                  |
 | code             | int     | 参考下面的接口返回码             |
 | message             | string     | 消息提示             |
-| data.channelNumber             | long     | 公会号             |
-| data.channelName             | string     | 公会名称           |
-| data.channelLogo             | string     | 公会LOGO             |
-| data.isPlaintum             | bool     | true：是白金公会；false：非白金公会             |
-| data.channelDesc             | string     | 公会描述             |
+| data["channelNumber"]             | long     | 公会号             |
+| data["channelName"]             | string     | 公会名称           |
+| data["channelLogo"]             | string     | 公会LOGO             |
+| data["isPlaintum"]             | bool     | true：是白金公会；false：非白金公会             |
+| data["channelDesc"]             | string     | 公会描述             |
 
 ##### 接口返回码
 
