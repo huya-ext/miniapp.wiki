@@ -8,7 +8,7 @@
 	    <th>说明</th>
 	  </tr>
 	  <tr>
-	    <td rowspan="2">消息</td>
+	    <td rowspan="3">消息</td>
 	    <td><a href="https://github.com/huya-ext/miniapp/wiki/deliverByProfileId">deliverByProfileId</a></td>
 	    <td>主播端单播接口</td>
 	  </tr>
