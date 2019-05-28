@@ -50,23 +50,24 @@ Payload部分也是一个JSON字符串，用来存放实际需要传递的数据
 ```
 eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
 ```
-- *注意，JWT 默认是不加密的，任何人都可以读到，所以不要把秘密信息放在这个部分。*
+- *注意，JWT的数据传递默认是不加密的，请不要把秘密信息放在这个部分。*
 
-##### 3.3 Signature
-Signature 部分是对前两部分的签名，防止数据篡改。
-首先，需要指定一个密钥（secret），这个密钥对应的是开发者申请的appid的secret
-- (1)使用HMACSHA256算法算出签名,完整的签名生成如下（可以在jwt.io官网验证）：
+##### 3.3 Signature（sToken）
+Signature部分是对前两部分（Header和Payload）的签名，防止数据篡改。
 
-    HMACSHA256(
-        base64UrlEncode(Header) + "." +
-        base64UrlEncode(Payload),
-        secret)
-
-- (2)将算出的签名使用Base64URL算法转成字符串，对应的上面Header以及Payload（假设secret为123456）生成签名：
+- (1)首先需要指定一个密钥（secret），这个密钥对应的是开发者申请的appId的secret。
+- (2)使用HMACSHA256算法计算出签名,完整的签名生成如下（可在[jwt.io](https://jwt.io/)验证）（例子中的secret为123456）：
+```
+HMACSHA256(
+    base64UrlEncode(Header) + "." +
+    base64UrlEncode(Payload),
+    secret)
+```
+- (3)将计算出的签名进行base64UrlEncode（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
 ```
 DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
-- (3)最后把 Header、Payload、Signature 三个部分拼成一个字符串，每个部分之间用"."（点）分隔，对应的就是上面完整的token：
+- (4)最后把Header、Payload、Signature三个部分拼成一个字符串，每个部分之间用"."（点）分隔，上面例子对应的sToken是：
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
