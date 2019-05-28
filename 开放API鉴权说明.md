@@ -67,7 +67,8 @@ Signature 部分是对前两部分的签名，防止数据篡改。
 DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 - (3)最后把 Header、Payload、Signature 三个部分拼成一个字符串，每个部分之间用"."（点）分隔，对应的就是上面完整的token：
-```		eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 
 #### 4.jwt官方网站上有各种语言的类库。
