@@ -16,13 +16,14 @@ JWT通过以下三部分组成：
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 
-#### 3.各字段说明（不用关心head与payload json中key的字典序，按照自己代码生成完成token）
+#### 2.各字段说明
 ##### 3.1 Header 部分是一个 JSON 对象，描述 JWT 的元数据，通常是下面的样子。
-
-	{
-	    "alg": "HS256",
-	    "typ": "JWT"
-	}
+```
+{
+    "alg": "HS256",
+    "typ": "JWT"
+}
+```
 
 - (1)上面alg属性表示签名的算法（algorithm），字符串类型，默认是 HMAC SHA256（写成 HS256）；
 - (2)typ属性表示这个令牌（token）的类型（type），字符串类型，JWT 令牌统一写为JWT；
