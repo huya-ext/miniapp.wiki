@@ -1,6 +1,6 @@
 # 开放API 鉴权说明
 
-> JWT Token，虎牙api接入验签说明、使用介绍（jwt相关详细可以参考官方网站：https://jwt.io/）
+虎牙开放API通过[JWT](https://jwt.io/)的作为接入验签的主要方式，jwt相关详细可以参考官方网站：https://jwt.io/
 
 ### 一、JWT 的数据结构
 
