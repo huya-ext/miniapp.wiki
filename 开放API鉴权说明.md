@@ -27,7 +27,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk
 
 - (1)alg属性表示签名的算法，字符串类型，默认是HS256（HMACSHA256）；
 - (2)typ属性表示token的类型，字符串类型，统一为JWT；
-- (3)将Header Json字符串进行base64UrlEncode（可在jwt.io网站验证），对应转换后的字符串为：
+- (3)将Header Json字符串进行base64UrlEncode（可在https://jwt.io/验证），转换后的字符串为：
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 ```
