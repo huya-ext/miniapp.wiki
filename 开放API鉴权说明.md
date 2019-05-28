@@ -42,9 +42,8 @@ Payload 部分也是一个 JSON 对象，用来存放实际需要传递的数据
 
 - (1)上面iat属性表示当前的unix时间戳，整型；
 - (2)exp等于iat加600,即exp=iat+600，整型；
-- (3)roomId为房间号，整型；
-- (4)appId为开发者申请的开发者账号，字符串类型；
-- (5)将上面的json string运用Base64URL算法（可以在jwt.io网站验证）；base64UrlEncode(Payload)，对应上面就是：
+- (3)appId为开发者申请的开发者账号，字符串类型；
+- (4)将上面的json string运用Base64URL算法（可以在jwt.io网站验证）；base64UrlEncode(Payload)，对应上面就是：
 -    eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
 - *注意，JWT 默认是不加密的，任何人都可以读到，所以不要把秘密信息放在这个部分。
 
