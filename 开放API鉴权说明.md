@@ -3,15 +3,15 @@
 虎牙开放API通过[JWT](https://jwt.io/)方式进行接入验签操作。
 
 #### 1.JWT的结构：
+JWT通过以下三部分组成：
 ```
-    Header（头部） 
-    Payload（负载） 
-    Signature（签名） 
+    Header
+    Payload
+    Signature
 
     通过英文点号"."拼接成 Header.Payload.Signature
 ```
 样例如下：
-
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
