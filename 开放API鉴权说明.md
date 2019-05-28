@@ -17,7 +17,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk
 ```
 
 #### 2.各字段说明
-##### 3.1 Header 部分是一个 JSON 对象，描述 JWT 的元数据，通常是下面的样子。
+##### 3.1 Header是一个JSON字符串，描述 JWT 的元数据：
 ```
 {
     "alg": "HS256",
@@ -25,9 +25,9 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk
 }
 ```
 
-- (1)上面alg属性表示签名的算法（algorithm），字符串类型，默认是 HMAC SHA256（写成 HS256）；
-- (2)typ属性表示这个令牌（token）的类型（type），字符串类型，JWT 令牌统一写为JWT；
-- (3)接入虎牙api也是使用HMAC SHA256加密算法，将json string运用Base64URL算法(可在jwt.io网站验证)，base64UrlEncode(Header)对应转换后字符串为
+- (1)alg属性表示签名的算法，字符串类型，默认是HS256（HMACSHA256）；
+- (2)typ属性表示token的类型，字符串类型，统一为JWT；
+- (3)将Header Json字符串进行base64UrlEncode（可在jwt.io网站验证），对应转换后的字符串为：
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 ```
