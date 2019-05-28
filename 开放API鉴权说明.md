@@ -7,9 +7,11 @@
     Header（头部） 
     Payload（负载） 
     Signature（签名） 
+
+    通过英文点号"."拼接成 Header.Payload.Signature
 ```
-中间通过英文点号"."拼接，样例如下：
-Header.Payload.Signature
+样例如下：
+
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
