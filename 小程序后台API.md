@@ -16,5 +16,9 @@
 	    <td><a href="https://github.com/huya-ext/miniapp/wiki/deliverRoomByProfileId">deliverRoomByProfileId</a></td>
 	    <td>直播间广播接口</td>
 	  </tr>
+	  <tr>
+	    <td><a href="https://github.com/huya-ext/miniapp/wiki/deliverByUserId">deliverByUserId</a></td>
+	    <td>观众端单播接口</td>
+	  </tr>
 	</table>
 </escape>
