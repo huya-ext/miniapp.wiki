@@ -7,7 +7,7 @@
 #### 1.实际的 JWT 大概就像下面这样，它是一个很长的字符串，中间用点（.）分隔成三个部分。
 注意，JWT 内部是没有换行的。
 ```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwicm9vbUlkIjoxMDAwNzI2MywiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.b_SzsgUdAycx0IMNdDGvKXj5wFZhotNWA8i7-wxP7sg
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 
 #### 2.JWT 的三个部分依次如下。
@@ -45,7 +45,7 @@ Payload 部分也是一个 JSON 对象，用来存放实际需要传递的数据
 - (3)roomId为房间号，整型；
 - (4)appId为开发者申请的开发者账号，字符串类型；
 - (5)将上面的json string运用Base64URL算法（可以在jwt.io网站验证）；base64UrlEncode(Payload)，对应上面就是：
--    eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwicm9vbUlkIjoxMDAwNzI2MywiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
+-    eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
 - *注意，JWT 默认是不加密的，任何人都可以读到，所以不要把秘密信息放在这个部分。
 
 ##### 3.3 Signature
@@ -58,9 +58,9 @@ Signature 部分是对前两部分的签名，防止数据篡改。
         base64UrlEncode(Payload),
         secret)
 
-- (2)将算出的签名使用Base64URL算法转成字符串，对应的上面Header以及Payload（假设secret为123456）生成签名：b_SzsgUdAycx0IMNdDGvKXj5wFZhotNWA8i7-wxP7sg
+- (2)将算出的签名使用Base64URL算法转成字符串，对应的上面Header以及Payload（假设secret为123456）生成签名：DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 - (3)最后把 Header、Payload、Signature 三个部分拼成一个字符串，每个部分之间用"."（点）分隔，对应的就是上面完整的token：
-    		eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwicm9vbUlkIjoxMDAwNzI2MywiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.b_SzsgUdAycx0IMNdDGvKXj5wFZhotNWA8i7-wxP7sg
+    		eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 
 #### 4.jwt官方网站上有各种语言的类库。
 
