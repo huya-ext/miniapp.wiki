@@ -2,7 +2,7 @@
 
 虎牙开放API通过[JWT](https://jwt.io/)方式进行接入验签操作。
 
-#### 1.JWT的结构：
+### 1.JWT的结构：
 JWT通过以下三部分组成：
 ```
     Header
@@ -16,8 +16,8 @@ JWT通过以下三部分组成：
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 
-#### 2.各字段说明
-##### 3.1 Header
+### 2.各字段说明
+#### 3.1 Header
 Header部分是一个JSON字符串，描述 JWT 的元数据：
 ```
 {
@@ -33,7 +33,7 @@ Header部分是一个JSON字符串，描述 JWT 的元数据：
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 ```
 
-##### 3.2 Payload
+#### 3.2 Payload
 Payload部分也是一个JSON字符串，用来存放实际需要传递的数据。
 以下是虎牙开放API约定的必填字段：
 ```
@@ -52,7 +52,7 @@ eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
 ```
 - *注意，JWT的数据传递默认是不加密的，请不要把秘密信息放在这个部分。*
 
-##### 3.3 Signature（sToken）
+#### 3.3 Signature
 Signature部分是对前两部分（Header和Payload）的签名，防止数据篡改。
 
 - (1)首先需要指定一个密钥（secret），这个密钥对应的是开发者申请的appId的secret。
@@ -67,11 +67,13 @@ HMACSHA256(
 ```
 DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
-- (4)最后把Header、Payload、Signature三个部分拼成一个字符串，每个部分之间用"."（点）分隔，上面例子对应的sToken是：
+#### 3.4 sToken
+
+最后把Header、Payload、Signature三个部分拼成一个字符串，每个部分之间用"."（点）分隔，上面例子对应的sToken是：
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 
-#### 4.jwt官方网站上有各种语言的类库。
+### 3.jwt官方网站上有各种语言的类库。
 
 
