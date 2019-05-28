@@ -29,7 +29,10 @@ Header.Payload.Signature
 
 - (1)上面alg属性表示签名的算法（algorithm），字符串类型，默认是 HMAC SHA256（写成 HS256）；
 - (2)typ属性表示这个令牌（token）的类型（type），字符串类型，JWT 令牌统一写为JWT；
-- (3)接入虎牙api也是使用HMAC SHA256加密算法，将json string运用Base64URL算法(可在jwt.io网站验证)，base64UrlEncode(Header)对应转换后字符串为eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
+- (3)接入虎牙api也是使用HMAC SHA256加密算法，将json string运用Base64URL算法(可在jwt.io网站验证)，base64UrlEncode(Header)对应转换后字符串为
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
+```
 
 ##### 3.2 Payload
 Payload 部分也是一个 JSON 对象，用来存放实际需要传递的数据。虎牙api约定以下字段：
@@ -44,7 +47,9 @@ Payload 部分也是一个 JSON 对象，用来存放实际需要传递的数据
 - (2)exp等于iat加600,即exp=iat+600，整型；
 - (3)appId为开发者申请的开发者账号，字符串类型；
 - (4)将上面的json string运用Base64URL算法（可以在jwt.io网站验证）；base64UrlEncode(Payload)，对应上面就是：
--    eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
+```
+eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
+```
 - *注意，JWT 默认是不加密的，任何人都可以读到，所以不要把秘密信息放在这个部分。
 
 ##### 3.3 Signature
@@ -57,9 +62,13 @@ Signature 部分是对前两部分的签名，防止数据篡改。
         base64UrlEncode(Payload),
         secret)
 
-- (2)将算出的签名使用Base64URL算法转成字符串，对应的上面Header以及Payload（假设secret为123456）生成签名：DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
+- (2)将算出的签名使用Base64URL算法转成字符串，对应的上面Header以及Payload（假设secret为123456）生成签名：
+```
+DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
+```
 - (3)最后把 Header、Payload、Signature 三个部分拼成一个字符串，每个部分之间用"."（点）分隔，对应的就是上面完整的token：
-    		eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
+```		eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
+```
 
 #### 4.jwt官方网站上有各种语言的类库。
 
