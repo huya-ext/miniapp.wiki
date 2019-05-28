@@ -37,7 +37,6 @@ Payload 部分也是一个 JSON 对象，用来存放实际需要传递的数据
 	{
 	   "iat":1556188391,
 	   "exp":1556188991,
-	   "roomId":10007263, 
 	   "appId":"xxxxxxxxxxxx"
 	}
 
