@@ -67,10 +67,12 @@ HMACSHA256(
 ```
 DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
-#### 3.4 sToken
+#### 3.4 JWT串(sToken)
 
-最后把Header、Payload、Signature三个部分拼成一个字符串，每个部分之间用"."（点）分隔，上面例子对应的sToken是：
+最后把Header、Payload、Signature三个部分拼成一个字符串，每个部分之间用"."（点）分隔，上面例子对应的JWT串(sToken)是：
 ```
+拼成：Header.Payload.Signature
+
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 
