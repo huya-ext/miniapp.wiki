@@ -1,23 +1,18 @@
 # 开放API 鉴权说明
 
-虎牙开放API通过[JWT](https://jwt.io/)的作为接入验签的主要方式，jwt相关详细可以参考官方网站：https://jwt.io/
+虎牙开放API通过[JWT](https://jwt.io/)方式进行接入验签操作。
 
-### 一、JWT 的数据结构
-
-#### 1.实际的 JWT 大概就像下面这样，它是一个很长的字符串，中间用点（.）分隔成三个部分。
-注意，JWT 内部是没有换行的。
-```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
-```
-
-#### 2.JWT 的三个部分依次如下。
+#### 1.JWT的结构：
 ```
     Header（头部） 
     Payload（负载） 
     Signature（签名） 
 ```
-写成一行，就是下面的样子:
+中间通过英文点号"."拼接，样例如下：
 Header.Payload.Signature
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
+```
 
 #### 3.各字段说明（不用关心head与payload json中key的字典序，按照自己代码生成完成token）
 ##### 3.1 Header 部分是一个 JSON 对象，描述 JWT 的元数据，通常是下面的样子。
