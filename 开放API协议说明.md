@@ -3,39 +3,39 @@
 ### 一、协议说明
 
 #### 1.command命令请求json格式
-
+```
 	{
 	    "command":"subscribeNotice",
 	    "data":["getMessageNotice","getVipEnterBannerNotice","getSendItemNotice", "getOnTVAwardNotice"],
 	    "reqId":"请求端的某一次请求的唯一标识",
 	}
-
+```
 ##### 1.1目前支持两种命令：
 
-- (1)subscribeNotice订阅消息命令；
-- (2)unsubscribeNotice取消订阅消息命令；
+- (1)subscribeNotice 订阅消息命令；
+- (2)unsubscribeNotice 取消订阅消息命令；
 - (3)各个字段介绍：
     - command：即上面的两种命令中的一种；
     - data：命令的参数，目前支持以下几种消息
-         - getMessageNotice弹幕消息
-         - getVipEnterBannerNotice高级用户进场消息
-         - getSendItemNotice送礼消息
-         - getOnTVAwardNotice上电视中奖；
+         - getMessageNotice 弹幕消息
+         - getVipEnterBannerNotice 高级用户进场消息
+         - getSendItemNotice 送礼消息
+         - getOnTVAwardNotice 上电视中奖；
     - reqId：在发送命令是客户端生成的唯一id，只是用于对应命令与命令对应的rsp；
 - (4)可以在同一个websocket连接中通过发送命令，来同时订阅多个事件，也可以取消订阅，更加灵活
 
 
 #### 2.通用回包结构，包括命令回包（订阅/取消订阅），以及所有的订阅通知消息通用返回json数据格式
-
+```
 	{
 	    "notice:"xxxxxxxxx";         //对应通知类型，command：表示命令回包；getMessageNotice：弹幕事件；getSendItemNotice：送礼事件；getVipEnterBannerNotice：进场事件
 	    "data":{},                   //data对应的数据根据notice来解析，不同的notice对应不同的结构
 	    "statusCode":xxx,            //返回码，成功200
 	    "statusMsg":"xxxxxxx"        //其他错误返回的描述信息
 	}
-
+```
 #### 3.命令回包对应data字段，对应notice：command
-
+```
 	{
 	    "command":"subscribeNotice",   //对应的命令（订阅/取消订阅），subscribeNotice：订阅； unsubscribeNotice：取消订阅
 	    "data":["getMessageNotice","getVipEnterBannerNotice"，"getSendItemNotice"],  //command执行操作的对应的开放平台开放的接口数组
@@ -44,9 +44,9 @@
 	    "ret":xxx,  							//错误码，命令执行的返回码，全部成功为0，部分成功为1，全部失败为-1；
 	    "msg":"xxxxx"   						//对应ret的msg信息 
 	}
-
+```
 #### 4.弹幕事件对应通用回包结构data字段，对应notice：getMessageNotice
-
+```
 	{
 	    "badgeName":"小九",              //粉丝徽章名称
 	    "content":"我靠",                  //弹幕内容
@@ -59,9 +59,9 @@
 	    "senderGender":1,                //发送弹幕的用户性别
 	    "showMode":0
 	}
-
+```
 #### 5.送礼事件对应通用回包结构data字段，对应notice：getSendItemNotice
-
+```
 	{
 	    "itemName":"钞票枪",
 	    "unionId":"xxxxxx",
@@ -72,9 +72,9 @@
 	    "sendNick":"我是一颗小虎牙",
 		"senderAvatarurl":"http://huyaimg.msstatic.com/avatar/1025/06/fc11540e8d823369d21988b7b52996_180_135.jpg"
 	}
-
+```
 #### 6.高级用户进场事件对应通用回包结构data字段，对应notice：getVipEnterBannerNotice
-
+```
 	{
 	    "badgeName":"小九",
 	    "fansLevel":5,
@@ -82,12 +82,12 @@
 	    "nobleName":"帝皇",
 	    "unionId":"xxxxxx",
 	    "roomId":10004859,
-		"userAvatarUrl":"http://test.huyaimg.msstatic.com/avatar/1060/b5/f3cccacf0a4efdcb0dacfaf6ed32b3_180_135.jpg?1510058616",
+```		"userAvatarUrl":"http://test.huyaimg.msstatic.com/avatar/1060/b5/f3cccacf0a4efdcb0dacfaf6ed32b3_180_135.jpg?1510058616",
 	    "userNick":"仙剑其夏装"
 	}
-
+```
 #### 7.上电视中奖事件
-
+```
 	{
 	    "roomId":1234567,           //房间号
 	    "title":"上电视主题",        //房间主播设置的上电视主播
@@ -96,11 +96,11 @@
 	    "endTime":1545466778,       //结束时间
 	    "awardUserList":[{"unionId":"xxxxxxxxxx", "userNick":"xxxxxx", "awardName":"xxxxx", "content":"xxxxx", }]   //中奖列表
 	}
-
+```
 ### 二、返回json数据例子：
 
 #### 1.发送命令的rsp：
-
+```
 	{
 	    "data":
 	    {
@@ -115,9 +115,9 @@
 	    "statusCode":200,
 	    "statusMsg":""
 	}
-
+```
 #### 2.高级用户进场消息
-
+```
 	{
 	    "data":
 	    {
@@ -132,9 +132,9 @@
 	    "statusCode":200,
 	    "statusMsg":""
 	}
-
+```
 #### 3.弹幕消息
-
+```
 	{
 	    "data":
 	    {
@@ -153,9 +153,9 @@
 	    "statusCode":200,
 	    "statusMsg":""
 	}
-
+```
 #### 4.送礼消息
-
+```
 	{
 	    "data":
 	    {
@@ -172,9 +172,9 @@
 	    "statusCode":200,
 	    "statusMsg":""
 	}
-
+```
 #### 5.上电视中奖消息
-
+```
 	 {
 	    "data":
 	    {
@@ -189,3 +189,4 @@
 	    "statusCode":200,
 	    "statusMsg":""
 	 }
+```
