@@ -41,11 +41,11 @@
 
 ### 三、发送请求
 - 通过https方式发送请求
-- 上面生成的签名通过http的header进行传输
+- 上面生成的签名通过设置http Header参数authorization进行传输
 
-###### header参数：
+###### Header参数：
 
 | 参数名称            | 类型   |  备注                                       |
 | --------------- | ---- | -------------------- | 
-| authorization      | string  | 请求凭证              |
+| authorization      | string  | 请求的签名凭证              |
 
