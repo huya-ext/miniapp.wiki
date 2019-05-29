@@ -36,6 +36,7 @@
     "profileId": "unImSOHlQBsY",
     "roomId": "1134",
     "userId": "uneNiaInYX/41",
+    "jti": "38630308-6c49-423b-aee9-a35486e80d84"
 }
 ```
 ### 三、发送请求
