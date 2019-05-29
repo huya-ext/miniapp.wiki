@@ -16,28 +16,27 @@
 
 | 参数名称            | 类型   |  备注                                       |
 | --------------- | ---- | -------------------- | 
+| iat      | number  | token生成时间戳（秒）             |
+| exp      | number  | 过期时间戳（秒）              |
+| extId      | string  | 小程序uuid              |
 | creator      | string  | 创建者（token生成方：SYS平台，DEV开发者）             |
 | role      | string  | 用户身份：U用户，P主播（可选）              |
 | profileId      | string  | 主播unionId              |
-| extId      | string  | 小程序uuid              |
-| exp      | number  | 过期时间戳（秒）              |
-| userId      | string  | 用户unionId（可选）              |
-| iat      | number  | token生成时间戳（秒）             |
 | roomId      | string  | 主播房间号（可选）             |
+| userId      | string  | 用户unionId（可选）              |
 
 ###### payload样例
 
-	{
-		"creator": "SYS",
-		"role": "U",
-		"profileId": "unImSOHlQBsY",
-		"extId": "aaaaa",
-		"exp": 1555928891,
-		"userId": "uneNiaInYX/41",
-		"iat": 1555921691,
-		"roomId": "1134",
-		"jti": "38630308-6c49-423b-aee9-a35486e80d84"
-	}
+{
+    "iat": 1555921691,
+    "exp": 1555928891,
+    "extId": "aaaaa",
+    "creator": "SYS",
+    "role": "U",
+    "profileId": "unImSOHlQBsY",
+    "roomId": "1134",
+    "userId": "uneNiaInYX/41",
+}
 
 ### 三、发送请求
 - 通过https方式发送请求
