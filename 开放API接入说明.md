@@ -6,23 +6,25 @@
 
 > 正式环境域名：ws-apiext.huya.com
 
-### 二、JS demo(token可以按照上面的说明到jwt.io生成然后写到js代码中)
+### 二、例子
 
 (1)、生成签名
 
-按照[开放API 鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（JWT token）
+按照[统一鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（即JWT token）
 
-(2)、JS demo：
+(2)、调用方式：
 
 - 1.建立webSocket连接
 
-```javascript
+```javascript代码：
+
 	var socket = new WebSocket("ws://ws-apiext.huya.com/index.html?do=comm&roomId=201314&appId=dev8c9e5a2e4w92d6d&iat=1556265172&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NTYyNjU3NzIsImlhdCI6MTU1NjI2NTE3Miwicm9vbUlkIjoyMDEzMTQsImFwcElkIjoiIGRldjhjOWU1YTJlNHc5MmQ2ZCAifQ.Ev4XMgh_nSXGmFZFbPr6sglRz5r-RZ-U584na7Qwp0E");
 ```
 
 - 2.在成功建立连接后，用于向服务器发送订阅通知消息以及取消订阅通知消息两种命令，同时保持与服务器的心跳，同一个websocket连接可以同时订阅多个消息
 
-```javascript
+```javascript代码：
+
 	socket.onopen=function(event)
 	{
 		//发送subscribeNotice command
@@ -36,7 +38,8 @@
 
 - 3.处理到来的信令
  
-```javascript
+```javascript代码：
+
 socket.onmessage = function(event){  
     console.log('onmessage: ',event.data);  
     var json = JSON.parse(event.data);
@@ -85,7 +88,7 @@ socket.onmessage = function(event){
 
 (1)、生成签名
 
-按照[开放API 鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（JWT token）
+按照[统一鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（即JWT token）
 
 
 (2)、调用接口时加上appId、sToken、iat、exp等必要参数字段
