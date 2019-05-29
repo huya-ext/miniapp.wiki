@@ -26,9 +26,9 @@ Header部分是一个JSON字符串，描述 JWT 的元数据：
 }
 ```
 
-- (1)alg属性表示签名的算法，字符串类型，默认是HS256（HMACSHA256）；
-- (2)typ属性表示token的类型，字符串类型，统一为JWT；
-- (3)将Header对应的Json字符串进行base64UrlEncode(header)（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
+- 1.alg属性表示签名的算法，字符串类型，默认是HS256（HMACSHA256）；
+- 2.typ属性表示token的类型，字符串类型，统一为JWT；
+- 3.将Header对应的Json字符串进行base64UrlEncode(header)（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 ```
@@ -43,10 +43,10 @@ Payload部分也是一个JSON字符串，用来存放实际需要传递的数据
     "appId":"xxxxxxxxxxxx"
 }
 ```
-- (1)iat属性表示当前时间的unix时间戳，整型；
-- (2)exp属性表示过期时间的unix时间戳，整型，通常设置10分钟有效，即exp=iat+600；
-- (3)appId属性为开发者申请的开发者账号，字符串类型；
-- (4)将Payload对应的Json字符串进行base64UrlEncode(payload)（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
+- 1.iat属性表示当前时间的unix时间戳，整型；
+- 2.exp属性表示过期时间的unix时间戳，整型，通常设置10分钟有效，即exp=iat+600；
+- 3.appId属性为开发者申请的开发者账号，字符串类型；
+- 4.将Payload对应的Json字符串进行base64UrlEncode(payload)（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
 ```
 eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
 ```
@@ -55,15 +55,15 @@ eyJpYXQiOjE1NTYxODgzOTEsImV4cCI6MTU1NjE4ODk5MSwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ
 #### 3.3 Signature
 Signature部分是对前两部分（Header和Payload）的签名，防止数据篡改。
 
-- (1)首先需要指定一个密钥（secret），这个密钥对应的是开发者申请的appId的secret。
-- (2)使用HMACSHA256算法计算出签名,完整的签名生成如下（可在[jwt.io](https://jwt.io/)验证）（例子中的secret为123456）：
+- 1.首先需要指定一个密钥（secret），这个密钥对应的是开发者申请的appId的secret。
+- 2.使用HMACSHA256算法计算出签名,完整的签名生成如下（可在[jwt.io](https://jwt.io/)验证）（例子中的secret为123456）：
 ```
 HMACSHA256(
     base64UrlEncode(Header) + "." +
     base64UrlEncode(Payload),
-    secret)
+    secret)    //*注意：secret不需要base64UrlEncode*
 ```
-- (3)将计算出的签名进行base64UrlEncode（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
+- 3.将计算出的签名进行base64UrlEncode（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
 ```
 DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
