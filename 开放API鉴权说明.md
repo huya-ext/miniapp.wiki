@@ -61,7 +61,7 @@ Signature部分是对前两部分（Header和Payload）的签名，防止数据�
 HMACSHA256(
     base64UrlEncode(Header) + "." +
     base64UrlEncode(Payload),
-    secret)    //*注意：secret不需要base64UrlEncode*
+    secret)    //**注意：secret不需要base64UrlEncode**
 ```
 - 3.将计算出的签名进行base64UrlEncode（可在[jwt.io](https://jwt.io/)验证），转换后的字符串为：
 ```
