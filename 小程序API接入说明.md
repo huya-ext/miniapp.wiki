@@ -10,7 +10,7 @@
 
 按照[统一鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（即JWT token）
 
-*其中Payload需要做以下调整*：
+**其中Payload需要做以下调整**：
 
 ###### payload参数：
 
