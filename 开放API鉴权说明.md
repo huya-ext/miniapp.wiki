@@ -69,7 +69,7 @@ DFdsMFu_VzPkUUS1eu_Kwyzvc6vSQ-x_HI3wEut72cU
 ```
 #### 3.4 JWT串(sToken)
 
-最后把Header、Payload、Signature三个部分拼成一个字符串，每个部分之间用"."（点）分隔，上面例子对应的JWT串(sToken)是：
+最后把Header、Payload、Signature三部分拼成字符串，每个部分之间用"."（点）分隔，上面例子对应的JWT串(sToken)是：
 ```
 拼成：Header.Payload.Signature
 
