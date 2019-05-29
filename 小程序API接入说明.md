@@ -18,6 +18,7 @@
 | --------------- | ---- | -------------------- | 
 | iat      | number  | token生成时间戳（秒）             |
 | exp      | number  | 过期时间戳（秒）              |
+| appId      | string  | 小程序开发者appid              |
 | extId      | string  | 小程序uuid              |
 | creator      | string  | 创建者（token生成方：SYS平台，DEV开发者）             |
 | role      | string  | 用户身份：U用户，P主播（可选）              |
@@ -30,7 +31,8 @@
 {
     "iat": 1555921691,
     "exp": 1555928891,
-    "extId": "aaaaa",
+    "appId": "appId",
+    "extId": "extId",
     "creator": "SYS",
     "role": "U",
     "profileId": "unImSOHlQBsY",
