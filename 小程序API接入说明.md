@@ -26,7 +26,7 @@
 | userId      | string  | 用户unionId（可选）              |
 
 ###### payload样例
-
+```
 {
     "iat": 1555921691,
     "exp": 1555928891,
@@ -37,7 +37,7 @@
     "roomId": "1134",
     "userId": "uneNiaInYX/41",
 }
-
+```
 ### 三、发送请求
 - 通过https方式发送请求
 - 上面生成的签名通过设置http Header参数authorization进行传输
