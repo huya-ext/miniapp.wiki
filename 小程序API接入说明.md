@@ -1,0 +1,51 @@
+#### 小程序API接入说明
+
+## HTTPS 方式
+
+### 一、域名
+
+> 正式环境域名：https://apiext.huya.com
+
+### 二、生成签名
+
+按照[统一鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（即JWT token）
+
+*其中Payload需要做以下调整*：
+
+###### payload参数：
+
+| 参数名称            | 类型   |  备注                                       |
+| --------------- | ---- | -------------------- | 
+| creator      | string  | 创建者（token生成方：SYS平台，DEV开发者）             |
+| role      | string  | 用户身份：U用户，P主播（可选）              |
+| profileId      | string  | 主播unionId              |
+| extId      | string  | 小程序uuid              |
+| exp      | number  | 过期时间戳（秒）              |
+| userId      | string  | 用户unionId（可选）              |
+| iat      | number  | token生成时间戳（秒）             |
+| roomId      | string  | 主播房间号（可选）             |
+
+###### payload样例
+
+	{
+		"creator": "SYS",
+		"role": "U",
+		"profileId": "unImSOHlQBsY",
+		"extId": "aaaaa",
+		"exp": 1555928891,
+		"userId": "uneNiaInYX/41",
+		"iat": 1555921691,
+		"roomId": "1134",
+		"jti": "38630308-6c49-423b-aee9-a35486e80d84"
+	}
+
+### 三、发送请求
+- 通过https方式发送请求
+- 上面生成的签名通过http的header进行传输
+
+###### header参数：
+
+| 参数名称            | 类型   |  备注                                       |
+| --------------- | ---- | -------------------- | 
+| authorization      | string  | 请求凭证              |
+
