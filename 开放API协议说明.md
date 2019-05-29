@@ -12,15 +12,15 @@
 ```
 ##### 1.1目前支持两种命令：
 
-- (1)subscribeNotice 订阅消息命令；
-- (2)unsubscribeNotice 取消订阅消息命令；
+- (1)subscribeNotice: 订阅消息命令；
+- (2)unsubscribeNotice: 取消订阅消息命令；
 - (3)各个字段介绍：
     - command：即上面的两种命令中的一种；
     - data：命令的参数，目前支持以下几种消息
-         - getMessageNotice 弹幕消息
-         - getVipEnterBannerNotice 高级用户进场消息
-         - getSendItemNotice 送礼消息
-         - getOnTVAwardNotice 上电视中奖；
+         - getMessageNotice: 弹幕消息
+         - getVipEnterBannerNotice: 高级用户进场消息
+         - getSendItemNotice: 送礼消息
+         - getOnTVAwardNotice: 上电视中奖；
     - reqId：在发送命令是客户端生成的唯一id，只是用于对应命令与命令对应的rsp；
 - (4)可以在同一个websocket连接中通过发送命令，来同时订阅多个事件，也可以取消订阅，更加灵活
 
