@@ -12,7 +12,6 @@
 
 按照[开放API 鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)生成对应的鉴权sToken（JWT token）
 
-
 (2)、JS demo：
 
 - 1.建立webSocket连接
