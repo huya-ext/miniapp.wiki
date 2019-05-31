@@ -16,3 +16,8 @@ npm install -g cnpm --registry=https://registry.npm.taobao.org
 
 ### 5.小程序能支持react,vue以外的框架吗？比如angular、backBone等。
 对不起，目前暂不支持，后续会按需增加框架。
+
+### 6.调试时，扫码识别无反应？
+通过以下两点确保调试环境正常：
+(1)建议通过电脑开WIFI，然后手机连接电脑的WIFI。
+(2)手机和电脑必须在一个网下，如果在同一个网下扫码无效（AP隔离），参考(1)解决。
