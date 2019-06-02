@@ -6,7 +6,7 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 #### 方法一
 打开 TestFlight，点击右上角 Redeem，输入 **kTq4kQS6** 即可开始下载
 
-#### 方法二
+#### 方法二(推荐)
 手机浏览器打开 [https://testflight.apple.com/join/kTq4kQS6](https://testflight.apple.com/join/kTq4kQS6)，点击“开始测试”，会自动跳转到 TestFlight 中，点击接受并下载即可。
 <div align="center">
 <img src="./images/tf_web.png" width="200px" border="1px"/>
