@@ -1,5 +1,5 @@
 # 简介
-虎牙小程序平台为App小程序开发提供了独立的[模拟调试器工具](https://github.com/huya-ext/miniapp/wiki/DownloadApp)，该环境提供完整的SDK功能，包括API接口和消息通道，返回的数据可以由开发者自行模拟。
+虎牙小程序平台为App小程序开发提供了独立的[模拟调试工具](https://github.com/huya-ext/miniapp/wiki/DownloadApp)，该环境提供完整的SDK功能，包括API接口和消息通道，返回的数据可以由开发者自行模拟。
 
 # 模拟调试器界面教程
 使用虎牙小程序开发者app扫码可以打开虎牙小程序模拟调试器。模拟调试器界面如下图所示:
