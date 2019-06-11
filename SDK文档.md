@@ -2,8 +2,8 @@
 
 ## 当前版本
 
-* WEB：[https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js)
-* PC：[https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-pc.js)
+* WEB：[https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-web.js)
+* PC：[https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-pc.js)
 
 ## 接口概述
 
@@ -28,6 +28,10 @@
 | 宿主（UI） | [hyExt.context.showActivityBadge](./hyExt.context.showActivityBadge) | 【观众】显示互动通道红点 |
 | | [hyExt.context.showToast](./hyExt.context.showToast) | 显示Toast提示 |
 | 宿主（用户） | [hyExt.context.getUserInfo](./hyExt.context.getUserInfo) | 获取用户信息 |
+| 宿主（直播间） | [hyExt.context.getLiveInfo](./hyExt.context.getLiveInfo) | 获取直播间信息 |
+| | [hyExt.context.getWeekRank](./hyExt.context.getWeekRank) | 获取周贡榜 |
+| | [hyExt.context.getFansRank](./hyExt.context.getFansRank) | 获取粉丝榜 |
+| | [hyExt.context.getVip](./hyExt.context.getVip) | 获取贵宾 |
 | 日志 | hyExt.logger.debug | 记录DEBUG级别日志 |
 | | hyExt.logger.info | 记录INFO级别日志 |
 | | hyExt.logger.warn | 记录WARN级别日志 |
@@ -41,3 +45,5 @@
 | | [hyExt.onUnload](./hyExt.onUnload) | 监听unload消息 |
 | | [hyExt.onEnterForeground](./hyExt.onEnterForeground) | 监听进入前台消息 |
 | | [hyExt.onLeaveForeground](./hyExt.onLeaveForeground) | 监听退出前台消息 |
+| 流 | [hyExt.stream.addZone](./hyExt.stream.addZone) | 创建映射区域 |
+| | [hyExt.stream.removeZone](./hyExt.stream.removeZone) | 删除映射区域 |

@@ -1,6 +1,7 @@
 ### hyExt.storage.getItem
 
 > - 根据键获取存储的数据
+> - since 1.1.0
 
 #### 例子
 

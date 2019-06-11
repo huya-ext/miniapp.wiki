@@ -4,6 +4,7 @@
 > - 需要用户授权使用
 > - 后台接口需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)
 > - 代理请求会加上`authorization <token>`头，小程序后台服务可以根据这个头校验当前请求是否从虎牙小程序平台发出
+> - since 1.1.0
 
 #### 例子
 
