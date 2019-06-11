@@ -45,5 +45,5 @@
 | | [hyExt.onUnload](./hyExt.onUnload) | 监听unload消息 |
 | | [hyExt.onEnterForeground](./hyExt.onEnterForeground) | 监听进入前台消息 |
 | | [hyExt.onLeaveForeground](./hyExt.onLeaveForeground) | 监听退出前台消息 |
-| 直播流 | [hyExt.stream.addZone](./hyExt.stream.addZone) | 创建映射区域 |
-| | [hyExt.stream.removeZone](./hyExt.stream.removeZone) | 删除映射区域 |
+| 直播流 | [hyExt.stream.addZone](./hyExt.stream.addZone) | 【主播】创建映射区域 |
+| | [hyExt.stream.removeZone](./hyExt.stream.removeZone) | 【主播】删除映射区域 |
