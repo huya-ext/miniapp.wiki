@@ -27,7 +27,7 @@
 | data[]["giftEnName"]             | string     | 礼物中文名称             |
 | data[]["iconUrl"]             | string     | 图标url             |
 | data[]["gifUrl"]             | string     | gif url             |
-| data[]["prizeYb"]             | double     | 礼物对应Y币价格，注：小于0表示该方式不可用             |
+| data[]["prizeYb"]             | double     | 礼物对应虎牙币价格，注：小于0表示该方式不可用             |
 | data[]["prizeGoldbean"]             | int | 礼物对应金豆价格，注：小于0表示该方式不可用             |
 | data[]["prizeSilverbean"]             | int| 礼物对应银豆价格，注：小于0表示该方式不可用             |
 
