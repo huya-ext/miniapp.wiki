@@ -54,27 +54,26 @@ curl "https://open-apiext.huya.com/proxy/index?do=getLiveGiftInfoList&appId=xxxx
 code: 200,
 message: "成功",
 data: [
-{
-prizeSilverbean: 1000,
-giftCnName: "虎粮",
-iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_1__24_1551927228.jpg",
-gifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_1__gif_1532944034.gif",
-prizeYb: 0.1,
-giftId: 4,
-giftEnName: "huliang",
-prizeGoldbean: 100
-},
-{
-prizeSilverbean: -1,
-giftCnName: "藏宝图",
-iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/12_1__24_1551927570.jpg",
-gifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/12_1__gif_1532944022.gif",
-prizeYb: 4999,
-giftId: 12,
-giftEnName: "bao",
-prizeGoldbean: 5000000
-}
-}
+ {
+  prizeSilverbean: 1000,
+  giftCnName: "虎粮",
+  iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_1__24_1551927228.jpg",
+  gifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_1__gif_1532944034.gif",
+  prizeYb: 0.1,
+  giftId: 4,
+  giftEnName: "huliang",
+  prizeGoldbean: 100
+ },
+ {
+  prizeSilverbean: -1,
+  giftCnName: "藏宝图",
+  iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/12_1__24_1551927570.jpg",
+  gifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/12_1__gif_1532944022.gif",
+  prizeYb: 4999,
+  giftId: 12,
+  giftEnName: "bao",
+  prizeGoldbean: 5000000
+ }
 ]
 }
 ```
