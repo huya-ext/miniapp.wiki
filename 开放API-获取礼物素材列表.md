@@ -22,14 +22,14 @@
 | -------           | -------    | -------                  |
 | code             | int     | 参考下面的接口返回码             |
 | message             | string     | 消息提示             |
-| data["giftId"]             | int     | 礼物id             |
-| data["giftCnName"]             | string     | 礼物英文名称           |
-| data["giftEnName"]             | string     | 礼物中文名称             |
-| data["iconUrl"]             | string     | 图标url             |
-| data["gifUrl"]             | string     | gif url             |
-| data["prizeYb"]             | double     | 礼物对应Y币价格，注：小于0表示该方式不可用             |
-| data["prizeGoldbean"]             | int | 礼物对应金豆价格，注：小于0表示该方式不可用             |
-| data["prizeSilverbean"]             | int| 礼物对应银豆价格，注：小于0表示该方式不可用             |
+| data[]["giftId"]             | int     | 礼物id             |
+| data[]["giftCnName"]             | string     | 礼物英文名称           |
+| data[]["giftEnName"]             | string     | 礼物中文名称             |
+| data[]["iconUrl"]             | string     | 图标url             |
+| data[]["gifUrl"]             | string     | gif url             |
+| data[]["prizeYb"]             | double     | 礼物对应Y币价格，注：小于0表示该方式不可用             |
+| data[]["prizeGoldbean"]             | int | 礼物对应金豆价格，注：小于0表示该方式不可用             |
+| data[]["prizeSilverbean"]             | int| 礼物对应银豆价格，注：小于0表示该方式不可用             |
 
 ##### 接口返回码
 
