@@ -17,7 +17,7 @@
 - 1.建立webSocket连接
 
 ```
-var socket = new WebSocket("ws://ws-apiext.huya.com/index.html?do=comm&roomId=201314&appId=dev8c9e5a2e4w92d6d&iat=1556265172&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NTYyNjU3NzIsImlhdCI6MTU1NjI2NTE3Miwicm9vbUlkIjoyMDEzMTQsImFwcElkIjoiIGRldjhjOWU1YTJlNHc5MmQ2ZCAifQ.Ev4XMgh_nSXGmFZFbPr6sglRz5r-RZ-U584na7Qwp0E");
+var socket = new WebSocket("ws://ws-apiext.huya.com/index.html?do=comm&roomId=201314&appId=xxxxxxxxxxxx&iat=1556265172&exp=1556265800&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYyNjUxNzIsImV4cCI6MTU1NjI2NTgwMCwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.h1z1KK04LCVtQz7oQF3sWVyKY3qOqi_l6zA4U8fvc7k");
 ```
 
 - 2.在成功建立连接后，用于向服务器发送订阅通知消息以及取消订阅通知消息两种命令，同时保持与服务器的心跳，同一个websocket连接可以同时订阅多个消息
