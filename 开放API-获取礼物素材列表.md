@@ -43,7 +43,7 @@
 ##### 1.3.调用例子
 
 ```
-curl "https://open-apiext.huya.com/proxy/index?do=getLiveGiftInfoList&appId=xxxxxxxxxx&iat=1556265172&exp=1556265800&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTg3MTM2MDAsImV4cCI6MTU1ODgwMDAwMCwicm9vbUlkIjo1MTg1MTIsImFwcElkIjoiZGV2OGM5ZTVhOTJkNmQzYSJ9.uG6l_MWKMyeX-pqi-925dIQsIIPGnSoBuYdXTnZmSqY"
+curl "https://open-apiext.huya.com/proxy/index?do=getLiveGiftInfoList&appId=xxxxxxxxxxxx&iat=1556188391&exp=1556188991&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOiIxNTU2MTg4MzkxIiwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgiLCJleHAiOjE1MTYyMzkwMjJ9.orgGrvSuB1zEJY0njtDhZbWYFSaip5egpYrNAdV-ppo"
 ```
 
 ##### 1.4.接口返回JSON
