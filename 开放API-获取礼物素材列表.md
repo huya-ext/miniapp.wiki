@@ -10,8 +10,8 @@
 | 参数名称           | 类型       | 描述                       |
 | -------           | -------    | -------                  |
 | appId             | string     | 开发者的appId             |            |
-| iat             | int     | jwt签发时间（unix时间戳）             |
-| exp             | int     | jwt过期时间（unix时间戳）           |
+| iat             | int     | jwt签发时间（unix时间戳），不少于当前时间             |
+| exp             | int     | jwt过期时间（unix时间戳），通常exp=iat+600，注意不能超过当前时间1个小时           |
 | sToken             | string     | jwt鉴权生成的token             |
 
 ##### 1.2.返回（JSON）
