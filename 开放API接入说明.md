@@ -94,7 +94,8 @@ socket.onmessage = function(event){
 (2)、调用接口时加上appId、sToken、iat、exp等必要参数字段
 
 ```
-curl "https://open-apiext.huya.com/channel/index?do=getChannelInfoByRoom&roomId=334224&appId=dev235kljsf234lkfsdfdf&iat=1556265172&&exp=1556265800&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTg3MTM2MDAsImV4cCI6MTU1ODgwMDAwMCwicm9vbUlkIjo1MTg1MTIsImFwcElkIjoiZGV2OGM5ZTVhOTJkNmQzYSJ9.uG6l_MWKMyeX-pqi-925dIQsIIPGnSoBuYdXTnZmSqY"
+curl "https://open-apiext.huya.com/channel/index?do=getChannelInfoByRoom&roomId=518512&appId=xxxxxxxxxxxx&iat=1556265172&exp=1556265800&sToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1NTYyNjUxNzIsImV4cCI6MTU1NjI2NTgwMCwiYXBwSWQiOiJ4eHh4eHh4eHh4eHgifQ.h1z1KK04LCVtQz7oQF3sWVyKY3qOqi_l6zA4U8fvc7k"
+
 ```
 (3)、返回json数据
 
