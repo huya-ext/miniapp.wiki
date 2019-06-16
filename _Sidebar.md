@@ -24,15 +24,14 @@
 ## [SDK使用说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)
 * [SDK文档](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)
 * [历史版本说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E5%8E%86%E5%8F%B2%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
-## [API使用说明](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
-* [统一鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
-* [小程序API](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
-    * [小程序API接入说明](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
-    * [小程序API列表](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E5%88%97%E8%A1%A8)
-    * [小程序API错误码](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%88%97%E8%A1%A8)
-* [开放API](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
-    * [开放API接入说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
-    * [开放API 列表](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI-%E5%88%97%E8%A1%A8)
+## [小程序API](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
+* [小程序API接入说明](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
+* [小程序API列表](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E5%88%97%E8%A1%A8)
+* [小程序API错误码](https://github.com/huya-ext/HuyaMiniPrograms/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E5%88%97%E8%A1%A8)
+
+## [开放API](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
+* [开放API接入说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
+* [开放API 列表](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI-%E5%88%97%E8%A1%A8)
 
 ## 小程序商店
 * 暂未开放
