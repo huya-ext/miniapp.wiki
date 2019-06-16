@@ -33,6 +33,7 @@
 
 * **主播端（虎牙助手端）**: 用于主播在虎牙助手APP开播时设置小程序面向观众所展示的相关内容，入口放置于虎牙助手APP工具内。 
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou1.jpg)
+
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou2.jpg)
 
 * **观众网页端（WEB端）**: 在[虎牙主站](https://www.huya.com)直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
