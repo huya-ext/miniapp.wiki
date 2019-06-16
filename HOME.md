@@ -31,7 +31,7 @@
 ![](https://v-cms-img.huya.com/huya/hy-ext/pc1.jpg)
 ![](https://v-cms-img.huya.com/huya/hy-ext/pc2.jpg)
 
-* **主播端（虎牙助手端）**: 用于主播在虎牙助手APP开播时设置小程序面向观众所展示的相关内容，入口放置于虎牙助手APP工具内。 
+* **主播端（虎牙助手）**: 用于主播在虎牙助手APP开播时设置小程序面向观众所展示的相关内容，入口放置于虎牙助手APP工具内。 
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou1.jpg)
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou2.jpg)
 
@@ -55,9 +55,9 @@
 
 终端与WEB前端技术栈的对应关系：
 
-主播端（PC端） | 主播端（虎牙助手端） | 观众网页端（WEB端） | 观众移动端（APP端）
+主播端（PC端） | 主播端（虎牙助手） | 观众网页端（WEB端） | 观众移动端（APP端）
 ----------|----------|----------|----------
-HTML + JS + CSS | React-Native | HTML + JS + CSS | React-Native                        
+HTML+JS+CSS | React-Native | HTML+JS+CSS | React-Native                        
 
 ## 创建你的HelloWorld
 
