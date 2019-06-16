@@ -40,7 +40,7 @@
 | | [hyExt.storage.setItem](./hyExt.storage.setItem) | 【主播】设置值 |
 | | [hyExt.storage.getKeys](./hyExt.storage.getKeys) | 【主播】获取键的集合 |
 | | [hyExt.storage.removeItem](./hyExt.storage.removeItem) | 【主播】删除值 |
-| 代理 | [hyExt.requestEbs](./hyExt.requestEbs) | 调用网络（小程序后台） |
+| 网络调用 | [hyExt.requestEbs](./hyExt.requestEbs) | 网络调用（小程序后台） |
 | 生命周期 | [hyExt.onLoad](./hyExt.onLoad) | 监听load消息 |
 | | [hyExt.onUnload](./hyExt.onUnload) | 监听unload消息 |
 | | [hyExt.onEnterForeground](./hyExt.onEnterForeground) | 监听进入前台消息 |
