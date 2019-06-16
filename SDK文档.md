@@ -12,6 +12,11 @@
 | 小程序消息 | [hyExt.observer.on](./hyExt.observer.on) | 监听小程序消息 |
 | | [hyExt.observer.off](./hyExt.observer.off) | 取消监听小程序消息 |
 | | [hyExt.observer.emit](./hyExt.observer.emit) | 【主播】触发小程序消息 |
+| 网络调用 | [hyExt.requestEbs](./hyExt.requestEbs) | 网络调用（小程序后台） |
+| 生命周期 | [hyExt.onLoad](./hyExt.onLoad) | 监听load消息 |
+| | [hyExt.onUnload](./hyExt.onUnload) | 监听unload消息 |
+| | [hyExt.onEnterForeground](./hyExt.onEnterForeground) | 监听进入前台消息 |
+| | [hyExt.onLeaveForeground](./hyExt.onLeaveForeground) | 监听退出前台消息 |
 | 宿主（消息） | [hyExt.context.on](./hyExt.context.on) | 监听宿主消息 |
 | | [hyExt.context.off](./hyExt.context.off) | 取消监听宿主消息 |
 | 宿主（订阅） | [hyExt.context.leadSubscribe](./hyExt.context.leadSubscribe) | 【观众】发起订阅 |
@@ -40,10 +45,5 @@
 | | [hyExt.storage.setItem](./hyExt.storage.setItem) | 【主播】设置值 |
 | | [hyExt.storage.getKeys](./hyExt.storage.getKeys) | 【主播】获取键的集合 |
 | | [hyExt.storage.removeItem](./hyExt.storage.removeItem) | 【主播】删除值 |
-| 网络调用 | [hyExt.requestEbs](./hyExt.requestEbs) | 网络调用（小程序后台） |
-| 生命周期 | [hyExt.onLoad](./hyExt.onLoad) | 监听load消息 |
-| | [hyExt.onUnload](./hyExt.onUnload) | 监听unload消息 |
-| | [hyExt.onEnterForeground](./hyExt.onEnterForeground) | 监听进入前台消息 |
-| | [hyExt.onLeaveForeground](./hyExt.onLeaveForeground) | 监听退出前台消息 |
 | 直播流 | [hyExt.stream.addZone](./hyExt.stream.addZone) | 【主播】创建映射区域 |
 | | [hyExt.stream.removeZone](./hyExt.stream.removeZone) | 【主播】删除映射区域 |
