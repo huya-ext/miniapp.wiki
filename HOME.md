@@ -28,14 +28,17 @@
 
 具体终端如下：
 * **主播端（PC端）**: 用于主播在PC主播端开播时设置小程序面向观众所展示的相关内容，入口放置于PC开播工具内。 
+
 ![](https://v-cms-img.huya.com/huya/hy-ext/pc1.jpg)
 ![](https://v-cms-img.huya.com/huya/hy-ext/pc2.jpg)
 
 * **主播端（虎牙助手）**: 用于主播在虎牙助手APP开播时设置小程序面向观众所展示的相关内容，入口放置于虎牙助手APP工具内。 
+
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou1.jpg)
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou2.jpg)
 
 * **观众网页端（WEB端）**: 在[虎牙主站](https://www.huya.com)直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
+
 ![](https://v-cms-img.huya.com/huya/hy-ext/web1.jpg?123)
 
 
