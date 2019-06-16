@@ -67,7 +67,7 @@ hyext init HelloWorld
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
 
-**3. 引用web端SDK**
+3. 引用web端SDK
 
 **注意：这个步骤非常重要，忽略掉这个步骤可能导致Web端小程序一直处于加载中的状态。**
 
