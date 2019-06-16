@@ -100,8 +100,8 @@ hyext run dev
 ![](https://v-cms-img.huya.com/huya/hy-ext/new19.png?v1)
 
 ## 小程序相关开发导航
-* [开发示例](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E7%A4%BA%E4%BE%8B)
 * [开发者中心](https://github.com/huya-ext/miniapp/wiki/ems)
 * [前端开发指南](https://github.com/huya-ext/miniapp/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 * [SDK文档](https://github.com/huya-ext/miniapp/wiki/SDK%E6%96%87%E6%A1%A3)
-* [开发者后台API](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
+* [小程序API](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
+* [Demo实例](https://github.com/huya-ext/miniapp/tree/master/demo)
