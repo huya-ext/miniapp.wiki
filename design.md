@@ -21,6 +21,21 @@
 ![](https://v-cms-img.huya.com/huya/hy-ext/design4.png)
 
 
+## 尽可能简单的流程体验
+
+一般而言我们建议在单个页面快速交互完成任务，不管是互动、活动或是简单的小游戏。当有些任务需要多个步骤来完成时，尽量保证做到步骤的最少化。当步骤（包括结果反馈）少于等于3步时，建议使用弹窗作为步骤的信息承载。
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design5.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design6.png)
+
+我们不建议设计步骤超过3步的任务。当设计的任务步骤大于3步时，建议使用页面跳转，每个页面都需要在顶部留出返回路径，防止用户迷失。使用单独的悬浮返回按钮置于右上角，或者将导航区域变成页面title和返回都是合理的方案。
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design7.png)
+
+
+
+
 
 
 
