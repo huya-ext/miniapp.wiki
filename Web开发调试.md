@@ -115,11 +115,31 @@ Web开发环境提供完整的SDK功能，调用SDK的API时，涉及到直播�
     * 响应HTTP头：使用JSON字符串输入
     * 响应状态码：HTTP状态码，例如200
     * 响应内容：字符串
-* 如果希望直接调用小程序后台，启用“直接发送到EBS”，这时候会直接使用浏览器发送AJAX请求（小程序服务需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)，否则会出现跨域问题）
+* 如果希望直接调用小程序后台，启用“直接发送到EBS”，这时候会直接使用浏览器发送AJAX请求**（小程序服务需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)，否则会出现跨域问题）**
 
 根据调用的参数完成模拟输入后，单击“OK”按钮，SDK就能返回开发者输入的模拟数据或者返回直接调用（通过浏览器）小程序后台返回的数据。
 
-**注意：**由于并不能使用JSONP等方式，所以小程序后台服务需要支持CORS。
+**注意：由于并不能使用JSONP等方式，所以小程序后台服务需要支持CORS。**
+
+如果使用“自定义token”模拟授权token的下发，需要为CORS做特殊的配置，以express为例：
+
+```javascript
+// Enable CORS from client-side
+app.use(function (req, res, next) {
+  res.header("Access-Control-Allow-Origin", "*");
+  res.header("Access-Control-Allow-Methods", "PUT, GET, POST, DELETE, OPTIONS");
+  res.header("Access-Control-Allow-Headers", "Origin, X-Requested-With, Content-Type, Accept, Authorization, Access-Control-Allow-Credentials");
+  res.header("Access-Control-Allow-Credentials", "true");
+  if (req.method == "OPTIONS") {
+    res.send(200);
+  }
+  else {
+    next();
+  }
+});
+```
+
+具体可以参考[这里](https://www.jianshu.com/p/2f264dac6f32)。
 
 完成输入后，单击“保存到缓存”可以把当前输入的内容保存到第二个标签页中：
 
