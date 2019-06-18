@@ -87,3 +87,42 @@
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/design18.png)
 
+## 视觉建议
+
+### ⻚⾯尺⼨与通⽤间距
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design19.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design20.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design21.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design22.png)
+
+### ⻚⾯内导航样式
+
+我们建议保持导航在页面的顶部，以一条bar的区域承载，样式上应与虎牙的主导航样式保持一定的差异性。
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design23.png)
+
+一般来说不建议导航项超过3个，当超过3个的导航项时，可以尝试在导航bar上做快速展开3个以上的导航项的功能。
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design24.png)
+
+### 按钮样式
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design25.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design26.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design27.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design28.png)
+
+### 图标 / 预览图规范
+
+设计师需要给小程序设计入口图标以及预览图，用于虎牙直播APP和助手端的展示。
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design30.png)
+
+![](https://v-cms-img.huya.com/huya/hy-ext/design31.png)
