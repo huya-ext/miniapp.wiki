@@ -91,7 +91,7 @@
 
 ### 页面尺寸与通用间距
 
-![](https://v-cms-img.huya.com/huya/hy-ext/design19.png?123)
+![](https://v-cms-img.huya.com/huya/hy-ext/design19.png?xxxxxxxx)
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/design20.png?123)
 
