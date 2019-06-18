@@ -89,7 +89,7 @@
 
 ## 视觉建议
 
-### ⻚⾯尺⼨与通⽤间距
+### 页面尺寸与通用间距
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/design19.png)
 
