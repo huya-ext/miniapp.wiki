@@ -15,7 +15,7 @@
 
 | 参数名称            | 类型   |  备注                                       |
 | --------------- | ---- | -------------------- | 
-| authorization      | string  | 请求凭证（详细请查看EBS鉴权说明）              |
+| authorization      | string  | 请求凭证（详细请查看[小程序API接入说明](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)）              |
 
 
 ###### POST参数：
