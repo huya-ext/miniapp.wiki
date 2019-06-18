@@ -125,6 +125,12 @@
 
 设计师需要给小程序设计入口图标以及预览图，用于虎牙直播APP和助手端的展示。
 
-![](https://v-cms-img.huya.com/huya/hy-ext/design30.png)
+![](https://v-cms-img.huya.com/huya/hy-ext/design30.png?11111)
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/design31.png)
+
+## 相关下载
+
+[虎牙小程序设计指南0618.pdf](https://github.com/huya-ext/miniapp/blob/master/doc/%E8%99%8E%E7%89%99%E5%B0%8F%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%970618.pdf)
+[虎牙小程序基础样式库.sketch](https://github.com/huya-ext/miniapp/blob/master/doc/%E8%99%8E%E7%89%99%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%9F%BA%E7%A1%80%E6%A0%B7%E5%BC%8F%E5%BA%93.sketch)
+[虎牙小程序基础样式库.psd.zip](https://github.com/huya-ext/miniapp/blob/master/doc/%E8%99%8E%E7%89%99%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%9F%BA%E7%A1%80%E6%A0%B7%E5%BC%8F%E5%BA%93.psd.zip)
