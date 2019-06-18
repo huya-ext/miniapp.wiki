@@ -115,7 +115,7 @@ Web开发环境提供完整的SDK功能，调用SDK的API时，涉及到直播�
     * 响应HTTP头：使用JSON字符串输入
     * 响应状态码：HTTP状态码，例如200
     * 响应内容：字符串
-* 如果希望直接调用小程序后台，启用“直接发送到EBS”，这时候会直接使用浏览器发送AJAX请求（小程序服务需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)，否则会出现跨域问题）
+* 如果希望直接调用小程序后台，启用“直接发送到EBS”，这时候会直接使用浏览器发送AJAX请求（**小程序服务需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS**)，否则会出现跨域问题）
 
 根据调用的参数完成模拟输入后，单击“OK”按钮，SDK就能返回开发者输入的模拟数据或者返回直接调用（通过浏览器）小程序后台返回的数据。
 
