@@ -12,11 +12,11 @@
 hyExt.context.onSubscriberChange({
   userNick: 'foo'
 }, subscriberInfo => {
-  hyExt.info('有新订阅观众', subscriberInfo)
+  hyExt.logger.info('有新订阅观众', subscriberInfo)
 }).then(() => {
-  hyExt.info('监听成功')
+  hyExt.logger.info('监听成功')
 }).catch(err => {
-  hyExt.warn('监听失败', err)
+  hyExt.logger.warn('监听失败', err)
 })
 ```
 

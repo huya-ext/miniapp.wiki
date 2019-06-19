@@ -8,9 +8,9 @@
 
 ```javascript
 hyExt.storage.removeItem('key').then(() => {
-  hyExt.info('删除成功', value)
+  hyExt.logger.info('删除成功', value)
 }).catch(err => {
-  hyExt.warn('删除失败', err)
+  hyExt.logger.warn('删除失败', err)
 })
 ```
 

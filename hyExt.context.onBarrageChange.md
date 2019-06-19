@@ -12,11 +12,11 @@
 hyExt.context.onBarrageChange({
   sendNick: 'foo'
 }, barrageInfo => {
-  hyExt.info('有新弹幕', barrageInfo)
+  hyExt.logger.info('有新弹幕', barrageInfo)
 }).then(() => {
-  hyExt.info('监听成功')
+  hyExt.logger.info('监听成功')
 }).catch(err => {
-  hyExt.warn('监听失败', err)
+  hyExt.logger.warn('监听失败', err)
 })
 ```
 

@@ -7,9 +7,9 @@
 
 ```javascript
 hyExt.storage.getItem('key').then(value => {
-  hyExt.info('获取成功', value)
+  hyExt.logger.info('获取成功', value)
 }).catch(err => {
-  hyExt.warn('获取失败', err)
+  hyExt.logger.warn('获取失败', err)
 })
 ```
 

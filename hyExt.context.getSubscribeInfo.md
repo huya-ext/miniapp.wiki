@@ -9,7 +9,7 @@
 
 ```javascript
 hyExt.context.getSubscribeInfo().then(isSubscribed => {
-  hyExt.info(isSubscribed)
+  hyExt.logger.info(isSubscribed)
 })
 ```
 

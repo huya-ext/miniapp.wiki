@@ -8,9 +8,9 @@
 
 ```javascript
 hyExt.storage.setItem('key', 'value').then(() => {
-  hyExt.info('设置成功', value)
+  hyExt.logger.info('设置成功', value)
 }).catch(err => {
-  hyExt.warn('设置失败', err)
+  hyExt.logger.warn('设置失败', err)
 })
 ```
 

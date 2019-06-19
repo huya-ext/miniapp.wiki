@@ -8,7 +8,7 @@
 
 ```javascript
 hyExt.context.getSubscriberSummary().then(subscriberSummary => {
-  hyExt.info(subscriberSummary)   // 订阅了当前直播间的订阅者的信息
+  hyExt.logger.info(subscriberSummary)   // 订阅了当前直播间的订阅者的信息
 })
 ```
 

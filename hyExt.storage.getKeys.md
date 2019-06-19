@@ -8,9 +8,9 @@
 
 ```javascript
 hyExt.storage.getKeys().then(keys => {
-  hyExt.info('获取成功', keys)
+  hyExt.logger.info('获取成功', keys)
 }).catch(err => {
-  hyExt.warn('获取失败', err)
+  hyExt.logger.warn('获取失败', err)
 })
 ```
 
