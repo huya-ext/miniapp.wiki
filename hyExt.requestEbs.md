@@ -55,8 +55,10 @@ hyExt.requestEbs({
 | host | String | 小程序后台主机名 |
 | port | Number | 小程序后台端口号 |
 | path | String | 小程序后台服务路径 |
-| httpMethod | String | HTTP方法 |
+| httpMethod | String | HTTP方法(支持GET，POST[[注1]](#tips1)，PUT，DELETE) |
 | param | Object | 参数 |
+
+<span id="tips1">注1：POST形式目前仅允许使用JSON提交，即application/json</span>
 
 #### 返回
 
