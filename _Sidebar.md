@@ -15,6 +15,7 @@
 * [开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
     * [Web开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
     * [Web开发API使用限制](https://github.com/huya-ext/miniapp/wiki/Web开发API使用限制)
+    * [PC开发调试](https://github.com/huya-ext/miniapp/wiki/PC开发调试)
     * [App开发调试](https://github.com/huya-ext/miniapp/wiki/App开发调试)
     * [App开发API使用限制](https://github.com/huya-ext/miniapp/wiki/App开发API使用限制)
 * [ReactNative调试APP下载](https://github.com/huya-ext/miniapp/wiki/DownloadApp)
