@@ -56,9 +56,10 @@ hyExt.requestEbs({
 | port | Number | 小程序后台端口号 |
 | path | String | 小程序后台服务路径 |
 | httpMethod | String | HTTP方法(支持GET，POST[[注1]](#tips1)，PUT，DELETE) |
-| param | Object | 参数 |
+| param | Object | 参数[[注2]](#tips2) |
 
 <span id="tips1">注1：POST形式目前仅允许使用JSON提交，即application/json</span>
+<span id="tips2">注2：param仅支持键值都是字符串的对象，如果值不是字符串则会根据各个端上的方式强行转换成字符串，例如Web会使用String()进行强制转换</span>
 
 #### 返回
 
