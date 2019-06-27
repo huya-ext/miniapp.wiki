@@ -10,7 +10,7 @@
 ```javascript
 // 使用端上的事件监听获取发言结果
 hyExt.context.on('barrageSubmit', barrageInfo => {...})
-// 弹出端上的送礼引导UI
+// 弹出端上的发言引导UI
 hyExt.context.leadBarrage().then(() => {
   hyExt.logger.info('发起发言成功')
 }).catch(err => {
