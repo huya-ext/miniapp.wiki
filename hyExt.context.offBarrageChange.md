@@ -1,6 +1,7 @@
 ### hyExt.context.offBarrageChange
 
 > - 取消弹幕消息的监听
+> - since 1.1.0
 
 #### 例子
 

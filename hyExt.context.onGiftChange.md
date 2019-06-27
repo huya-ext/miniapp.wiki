@@ -4,6 +4,7 @@
 > - 需要给出对应的过滤条件
 > - 只保留最新的一次监听
 > - 最大触发频率为每50毫秒一条
+> - since 1.1.0
 
 #### 例子
 
@@ -11,11 +12,11 @@
 hyExt.context.onGiftChange({
   sendNick: 'foo'
 }, giftInfo => {
-  hyExt.info('有新礼物', giftInfo)
+  hyExt.logger.info('有新礼物', giftInfo)
 }).then(() => {
-  hyExt.info('监听成功')
+  hyExt.logger.info('监听成功')
 }).catch(err => {
-  hyExt.warn('监听失败', err)
+  hyExt.logger.warn('监听失败', err)
 })
 ```
 

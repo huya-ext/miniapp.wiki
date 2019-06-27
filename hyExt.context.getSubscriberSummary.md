@@ -1,13 +1,14 @@
 ### hyExt.context.getSubscriberSummary
 
 > - 主播端专用
-> - 获取当前主播的订阅概况（TODO）
+> - 获取当前主播的订阅概况
+> - since 1.1.0
 
 #### 例子
 
 ```javascript
 hyExt.context.getSubscriberSummary().then(subscriberSummary => {
-  hyExt.info(subscriberSummary)   // 订阅了当前直播间的订阅者的信息
+  hyExt.logger.info(subscriberSummary)   // 订阅了当前直播间的订阅者的信息
 })
 ```
 
@@ -32,6 +33,6 @@ hyExt.context.getSubscriberSummary().then(subscriberSummary => {
 
 ```javascript
 {
-  // TODO
+  subscribeCount: 5 // 当前主播订阅人数
 }
 ```

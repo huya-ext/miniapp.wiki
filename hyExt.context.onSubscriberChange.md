@@ -4,6 +4,7 @@
 > - 监听当前主播有新订阅观众的消息
 > - 需要给出对应的过滤条件
 > - 只保留最新的一次监听
+> - since 1.1.0
 
 #### 例子
 
@@ -11,11 +12,11 @@
 hyExt.context.onSubscriberChange({
   userNick: 'foo'
 }, subscriberInfo => {
-  hyExt.info('有新订阅观众', subscriberInfo)
+  hyExt.logger.info('有新订阅观众', subscriberInfo)
 }).then(() => {
-  hyExt.info('监听成功')
+  hyExt.logger.info('监听成功')
 }).catch(err => {
-  hyExt.warn('监听失败', err)
+  hyExt.logger.warn('监听失败', err)
 })
 ```
 

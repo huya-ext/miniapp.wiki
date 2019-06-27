@@ -2,14 +2,15 @@
 
 > - 主播端专用
 > - 获取存储中的所有键的集合
+> - since 1.1.0
 
 #### 例子
 
 ```javascript
 hyExt.storage.getKeys().then(keys => {
-  hyExt.info('获取成功', keys)
+  hyExt.logger.info('获取成功', keys)
 }).catch(err => {
-  hyExt.warn('获取失败', err)
+  hyExt.logger.warn('获取失败', err)
 })
 ```
 

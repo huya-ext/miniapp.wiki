@@ -1,0 +1,30 @@
+如果在创建项目时选择使用 ReactNative 开发小程序，你会需要虎牙 App 来调试小程序。不同于正式版本，提供给开发者的特殊版本包含调试所需的工具，你可以按下面的说明下载使用。
+
+### iOS
+iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight/) 进行分发，你需要先在 AppStore 下载 TestFlight，然后按如下方法安装。如果你手机上已经有正式版的虎牙 App，TestFlight 版本会覆盖正式版本。
+
+#### 方法一
+打开 TestFlight，点击右上角 Redeem，输入 **kTq4kQS6** 即可开始下载
+
+#### 方法二(推荐)
+手机浏览器打开 [https://testflight.apple.com/join/kTq4kQS6](https://testflight.apple.com/join/kTq4kQS6)，点击“开始测试”，会自动跳转到 TestFlight 中，点击接受并下载即可。
+<div align="center">
+<img src="./images/tf_web.png" width="200px" border="1px"/>
+<img src="./images/tf_install.png" width="200px" style="margin-left:60px" border="1px"/>
+</div>
+
+### Android
+
+#### 最新版本
+下载地址|MD5|更新日志|更新时间
+---- | ---- | ----| ----|
+|[虎牙直播-6.15.7-24835](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24835-official.apk)|9e10fec2a579f8b70bddc763d23d67fc|优化调试页面|2019-05-31|
+
+
+#### 历史版本
+仅保留最近三个
+
+下载地址|MD5|更新日志
+---- | ---- | ----
+|[虎牙直播-6.15.7-24635](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24635-official.apk)|6D5FB471DCC55762B75E77ABE5352BE5|优化调试弹窗|
+|[虎牙直播-6.15.7-24665](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24665-official.apk)|BCB7C9A4096765F736372ECF6F4F2E08|支持远程调试功能|

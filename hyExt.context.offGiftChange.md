@@ -1,6 +1,7 @@
 ### hyExt.context.offGiftChange
 
 > - 取消礼物消息的监听
+> - since 1.1.0
 
 #### 例子
 

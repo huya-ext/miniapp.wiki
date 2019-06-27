@@ -1,6 +1,7 @@
 ### hyExt.onEnterForeground
 
 > - 监听小程序进入前台生命周期
+> - since 1.1.0
 
 #### 例子
 

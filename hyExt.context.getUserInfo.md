@@ -2,14 +2,15 @@
 
 > - 获取当前用户信息
 > - 需要用户授权使用
+> - since 1.1.0
 
 #### 例子
 
 ```javascript
 hyExt.context.getUserInfo().then(userInfo => {
-  hyExt.info('获取用户信息成功', userInfo)
+  hyExt.logger.info('获取用户信息成功', userInfo)
 }).catch(err => {
-  hyExt.warn('获取用户信息失败', err)
+  hyExt.logger.warn('获取用户信息失败', err)
 })
 ```
 

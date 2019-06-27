@@ -1,14 +1,15 @@
 ### hyExt.storage.getItem
 
 > - 根据键获取存储的数据
+> - since 1.1.0
 
 #### 例子
 
 ```javascript
 hyExt.storage.getItem('key').then(value => {
-  hyExt.info('获取成功', value)
+  hyExt.logger.info('获取成功', value)
 }).catch(err => {
-  hyExt.warn('获取失败', err)
+  hyExt.logger.warn('获取失败', err)
 })
 ```
 

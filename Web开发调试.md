@@ -7,7 +7,7 @@
 
 # 入门
 
-在浏览器中输入虎牙小程序平台线上[开发环境](http://hyext.msstatic.com/hy-ext-comp/1.1.0/dev/index.html)：
+在浏览器中输入虎牙小程序平台线上[开发环境](http://hyext.msstatic.com/hy-ext-comp/1.2.0/dev/index.html)：
 
 ![001](https://raw.githubusercontent.com/wiki/huya-ext/miniapp/images/dev/web/001.png)
 
@@ -52,7 +52,7 @@
 
 这个图标是“活动通道组件”小程序的表现形式之一，根据业务的发展，后续虎牙小程序平台会退出更多的表现形式。
 
-由于演示的需要，把小程序的域名和路径修改为SDK提供的demo页面继续演示。重新输入小程序域名和路径，单击“修改”按钮，小程序信息修改完成。接着单击“预览”按钮，刷新页面。
+由于演示的需要，把小程序的域名和路径修改为SDK提供的[demo页面](https://hyext.msstatic.com/hy-ext/1.2.0/dev/web.html)继续演示。重新输入小程序域名和路径，单击“修改”按钮，小程序信息修改完成。接着单击“预览”按钮，刷新页面。
 
 单击图标，弹出一个面板：
 
@@ -62,7 +62,7 @@
 
 # 调试
 
-Web开发环境提供完整的SDK功能，调用SDK的API时，涉及到直播间或许扩展后台的行为，有以下的处理方法：
+Web开发环境提供完整的SDK功能，调用SDK的API时，涉及到直播间或许小程序后台的行为，有以下的处理方法：
 
 * 涉及宿主信息（例如当前用户、主播等），在左上方的宿主区进行输入。
 * 涉及宿主能力（例如订阅、通用UI接口等），使用提示的方式表示调用宿主能力成功。
@@ -110,16 +110,36 @@ Web开发环境提供完整的SDK功能，调用SDK的API时，涉及到直播�
 
 对话框分成两个标签页。第一个页是当前请求的信息和模拟返回的输入，包括：
 
-* 信息包括调用SDK接口时传入的参数，包括HTTP头、主机名、端口、路径等，方便开发者了解当前调用的是哪个扩展后台接口
+* 信息包括调用SDK接口时传入的参数，包括HTTP头、主机名、端口、路径等，方便开发者了解当前调用的是哪个小程序后台接口
 * 模拟输入包括：
     * 响应HTTP头：使用JSON字符串输入
     * 响应状态码：HTTP状态码，例如200
     * 响应内容：字符串
-* 如果希望直接调用扩展后台，启用“直接发送到EBS”，这时候会直接使用浏览器发送AJAX请求（小程序服务需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)，否则会出现跨域问题）
+* 如果希望直接调用小程序后台，启用“直接发送到EBS”，这时候会直接使用浏览器发送AJAX请求**（小程序服务需要支持[CORS](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS)，否则会出现跨域问题）**
 
-根据调用的参数完成模拟输入后，单击“OK”按钮，SDK就能返回开发者输入的模拟数据或者返回直接调用（通过浏览器）扩展后台返回的数据。
+根据调用的参数完成模拟输入后，单击“OK”按钮，SDK就能返回开发者输入的模拟数据或者返回直接调用（通过浏览器）小程序后台返回的数据。
 
-**注意：**由于并不能使用JSONP等方式，所以扩展后台服务需要支持CORS。
+**注意：由于并不能使用JSONP等方式，所以小程序后台服务需要支持CORS。**
+
+如果使用“自定义token”模拟授权token的下发，需要为CORS做特殊的配置，以express为例：
+
+```javascript
+// Enable CORS from client-side
+app.use(function (req, res, next) {
+  res.header("Access-Control-Allow-Origin", "*");
+  res.header("Access-Control-Allow-Methods", "PUT, GET, POST, DELETE, OPTIONS");
+  res.header("Access-Control-Allow-Headers", "Origin, X-Requested-With, Content-Type, Accept, Authorization, Access-Control-Allow-Credentials");
+  res.header("Access-Control-Allow-Credentials", "true");
+  if (req.method == "OPTIONS") {
+    res.send(200);
+  }
+  else {
+    next();
+  }
+});
+```
+
+具体可以参考[这里](https://www.jianshu.com/p/2f264dac6f32)。
 
 完成输入后，单击“保存到缓存”可以把当前输入的内容保存到第二个标签页中：
 

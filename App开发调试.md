@@ -1,8 +1,8 @@
 # 简介
-虎牙小程序平台为App小程序开发提供了独立的模拟调试器环境，该环境提供完整的SDK功能，包括API接口和消息通道，返回的数据可以由开发者自行模拟。
+虎牙小程序平台为App小程序开发提供了独立的[模拟调试工具](https://github.com/huya-ext/miniapp/wiki/DownloadApp)，该环境提供完整的SDK功能，包括API接口和消息通道，返回的数据可以由开发者自行模拟。
 
 # 模拟调试器界面教程
-使用虎牙小程序开发者app扫码可以打开虎牙小程序模拟调试器。模拟调试器界面如下图所示
+使用虎牙小程序开发者app扫码可以打开虎牙小程序模拟调试器。模拟调试器界面如下图所示:
 
 ![](media/15572306885666/15572106339477.jpg)
 
@@ -52,9 +52,19 @@
 hyExt.requestEbs()
 
 **使用方法：**
-开启直接请求开发者服务器时，服务器返回JSON格式消息，如果端口是80，则使用http协议，否则使用https协议；关闭直接请求开发者服务器时，则返回右边编辑框中自定义JSON消息转换成的字符串
 
-![](media/15572306885666/15572312947325.jpg)
+模拟器支持直接请求开发者服务器和使用自定义模拟数据，开发者服务器返回数据和自定义模拟数据必须是JSON格式。请求开发者服务器时默认使用https协议，关闭https开关后使用http协议。**如果小程序加载完就发送ebs请求，关闭https开关后需要reload才生效**
+
+开发者服务器可能需要JWT，调试环境请求开发者服务器时默认不会携带JWT，开发者可以通过header参数携带模拟JWT，key必须使用authorization，header如下：
+
+```
+header:{
+  authorization:'ejioalkjeofjlekfjaioejfalkhgjeo'
+}
+```
+
+![](media/15572306885666/15586010385636.jpg)
+
 
 
 ## 订阅
@@ -131,8 +141,6 @@ hyExt.context.onGiftChange()
 编辑框中设置用户昵称和头像url，通过hyExt.context.getUserInfo()获取户昵称和头像url消息。设置的消息必须为json格式，并且包含userNick、userAvatarUrl字段，userNick为用户昵称，userAvatarUrl为用户头像url，userNick、userAvatarUrl都必须为string格式
 
 ![](media/15572306885666/15572814701593.jpg)
-
-
 
 
 

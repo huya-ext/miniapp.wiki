@@ -2,14 +2,15 @@
 
 > - 主播端专用
 > - 设置存储的数据
+> - since 1.1.0
 
 #### 例子
 
 ```javascript
 hyExt.storage.setItem('key', 'value').then(() => {
-  hyExt.info('设置成功', value)
+  hyExt.logger.info('设置成功', value)
 }).catch(err => {
-  hyExt.warn('设置失败', err)
+  hyExt.logger.warn('设置失败', err)
 })
 ```
 

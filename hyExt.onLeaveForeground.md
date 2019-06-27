@@ -1,6 +1,7 @@
 ### hyExt.onLeaveForeground
 
 > - 监听小程序离开前台生命周期
+> - since 1.1.0
 
 #### 例子
 

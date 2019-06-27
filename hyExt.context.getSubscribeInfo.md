@@ -3,12 +3,13 @@
 > - 观众端专用
 > - 获取当前观众是否订阅当前主播
 > - 观众没登陆的时候返回`false`
+> - since 1.1.0
 
 #### 例子
 
 ```javascript
 hyExt.context.getSubscribeInfo().then(isSubscribed => {
-  hyExt.info(isSubscribed)
+  hyExt.logger.info(isSubscribed)
 })
 ```
 

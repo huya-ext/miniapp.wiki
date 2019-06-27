@@ -7,9 +7,9 @@
 * **小程开发平台**：
    * **开发核心**：
      * **小程序前端**：由宿主基础组件、开发SDK 以及开发者提交的小程序业务逻辑代码组成，可在虎牙直播间内运行
-     * **小程序服务后台**：小程序系统平台对应的后台服务，包括账号创建、小程序创建、上下架、代码构建、审核发布等
+     * **小程序服务后台**：小程序平台提供的后台服务，包括小程序API，以及账号创建、小程序创建、上下架、代码构建、审核发布等
    * **开发者中心**：面向开发者的小程序管理后台，提供对小程序的配置、版本管理、审核发布等操作功能
-* **小程序商店**：即虎牙小程序的应用商店，提供小程序搜索，以及主播安装/卸载小程序功能
+* **小程序商店**：即虎牙小程序的应用商店，提供小程序搜索，以及主播添加/移除小程序功能
 * **小程序**：即开发者开发的小程序，包括提交到虎牙开发者中心的小程序前端代码，以及对应的小程序后台（可选）
 
 ## 小程序创建流程
@@ -27,18 +27,24 @@
 虎牙小程序支持在虎牙平台的主要终端运行小程序，开发者可根据具体业务场景设计对应终端的小程序。
 
 具体终端如下：
-* **主播端（PC端）**: 用于主播在开播时设置小程序面向观众所展示的相关内容，入口放置于开播工具内。 
+* **主播端（PC端）**: 用于主播在PC主播端开播时设置小程序面向观众所展示的相关内容，入口放置于PC开播工具内。 
 
+![](https://v-cms-img.huya.com/huya/hy-ext/pc1.jpg)
+![](https://v-cms-img.huya.com/huya/hy-ext/pc2.jpg)
+
+* **主播端（虎牙助手）**: 用于主播在虎牙助手APP开播时设置小程序面向观众所展示的相关内容，入口放置于虎牙助手APP工具内。 
+
+![](https://v-cms-img.huya.com/huya/hy-ext/zhushou1.jpg)
+![](https://v-cms-img.huya.com/huya/hy-ext/zhushou2.jpg)
 
 * **观众网页端（WEB端）**: 在[虎牙主站](https://www.huya.com)直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
 
-![](https://v-cms-img.huya.com/huya/hy-ext/web1.jpg)
+![](https://v-cms-img.huya.com/huya/hy-ext/web1.jpg?123)
 
 
 * **观众移动端（APP端）**: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
-
 <center class="half">
-    <img src="https://v-cms-img.huya.com/huya/hy-ext/APP.jpg" width="340"/>         <img src="https://v-cms-img.huya.com/huya/hy-ext/APP2.jpg" width="340"/>
+    <img src="https://v-cms-img.huya.com/huya/hy-ext/app1.jpg" width="340"/>         <img src="https://v-cms-img.huya.com/huya/hy-ext/app2.jpg?123" width="340"/>
 </center>
 
 ## 开发技术栈说明
@@ -50,9 +56,9 @@
 
 终端与WEB前端技术栈的对应关系：
 
-主播端 | 观众网页端 | 观众APP端
-----------|----------|----------
-HTML + JS + CSS | HTML + JS + CSS | React-Native                        
+主播端（PC端） | 主播端（虎牙助手） | 观众网页端（WEB端） | 观众移动端（APP端）
+----------|----------|----------|----------
+HTML+JS+CSS | React-Native | HTML+JS+CSS | React-Native                        
 
 ## 创建你的HelloWorld
 
@@ -66,7 +72,7 @@ hyext init HelloWorld
 ```
 ![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
 
-**3. 引用web端SDK**
+3. 引用web端SDK
 
 **注意：这个步骤非常重要，忽略掉这个步骤可能导致Web端小程序一直处于加载中的状态。**
 
@@ -83,7 +89,7 @@ https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js
 ```
 hyext run dev
 ```
-![](https://v-cms-img.huya.com/huya/hy-ext/new10.png)
+![](https://v-cms-img.huya.com/huya/hy-ext/new10.png?v1)
 
 5. 在开发者中心创建小程序,配置好测试路径以及访问白名单，点击“在商店中查看”按钮进入小程序商店。
 
@@ -99,8 +105,8 @@ hyext run dev
 ![](https://v-cms-img.huya.com/huya/hy-ext/new19.png?v1)
 
 ## 小程序相关开发导航
-* [开发示例](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E7%A4%BA%E4%BE%8B)
+* [Demo示例](https://github.com/huya-ext/miniapp/tree/master/demo)
 * [开发者中心](https://github.com/huya-ext/miniapp/wiki/ems)
 * [前端开发指南](https://github.com/huya-ext/miniapp/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 * [SDK文档](https://github.com/huya-ext/miniapp/wiki/SDK%E6%96%87%E6%A1%A3)
-* [开发者后台API](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%90%8E%E5%8F%B0api)
+* [小程序API](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
