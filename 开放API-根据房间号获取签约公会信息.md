@@ -12,7 +12,7 @@
 | appId             | string     | 开发者的appId             |
 | roomId             | int     | 房间号             |
 | iat             | int     | jwt签发时间（unix时间戳），即生成sToken的当前unix时间戳           |
-| exp             | int     | jwt过期时间（unix时间戳），通常exp=iat+600，注意不少于当前时间且不超过当前时间10分钟|
+| exp             | int     | jwt过期时间（unix时间戳），通常exp=iat+600，注意不少于当前时间且不超过当前时间60分钟|
 | sToken             | string     | jwt鉴权生成的token             |
 
 ##### 1.2.返回（JSON）
