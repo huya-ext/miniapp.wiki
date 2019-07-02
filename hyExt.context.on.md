@@ -1,6 +1,6 @@
 ### hyExt.context.on
 
-> - 监听平台级消息
+> - 监听当前观众发生的事件消息
 > - 主播端和观众端通用
 > - 消息内容是对象
 > - since 1.1.0
@@ -9,7 +9,7 @@
 
 ```javascript
 hyExt.context.on('subscribeSubmit', isSubscribed => {
-  hyExt.logger.info('收到平台订阅变化消息', isSubscribed)
+  hyExt.logger.info('收到当前观众的订阅事件消息', isSubscribed)
 })
 ```
 
