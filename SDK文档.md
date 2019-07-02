@@ -38,7 +38,7 @@
 | | | [hyExt.context.getFansRank](./hyExt.context.getFansRank) | 获取粉丝榜 |
 | | | [hyExt.context.getVip](./hyExt.context.getVip) | 获取贵宾 |
 | 开发 | 小程序消息 | [hyExt.observer.on](./hyExt.observer.on) | 监听小程序消息 |
-| | [hyExt.observer.off](./hyExt.observer.off) | 取消监听小程序消息 |
+| | | [hyExt.observer.off](./hyExt.observer.off) | 取消监听小程序消息 |
 | | | [hyExt.observer.emit](./hyExt.observer.emit) | 【主播】触发小程序消息 |
 | | 存储 | [hyExt.storage.getItem](./hyExt.storage.getItem) | 获取值 |
 | | | [hyExt.storage.setItem](./hyExt.storage.setItem) | 【主播】设置值 |
