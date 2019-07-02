@@ -1,6 +1,6 @@
 ### hyExt.context.off
 
-> - 取消监听平台级消息
+> - 取消监听当前观众发生的事件
 > - 主播端和观众端通用
 > - since 1.1.0
 
@@ -9,7 +9,7 @@
 ```javascript
 // 只需监听一次的场景
 let handler = isSubscribed => {
-  hyExt.logger.info('收到平台消息', isSubscribed)
+  hyExt.logger.info('收到事件消息', isSubscribed)
   hyExt.context.off('subscribeSubmit', handler)
 }
 hyExt.context.on('subscribeSubmit', handler)
