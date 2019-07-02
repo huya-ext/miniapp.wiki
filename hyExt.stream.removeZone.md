@@ -1,6 +1,6 @@
 ### hyExt.stream.removeZone
 
-> - 删除投射区域
+> - 删除白板
 > - since 1.2.0
 
 #### 例子
@@ -9,9 +9,9 @@
 
 ```javascript
 hyExt.stream.removeZone().then(() => {
-  hyExt.logger.info('删除投射区域成功')
+  hyExt.logger.info('删除白板成功')
 }).catch(err => {
-  hyExt.logger.warn('删除投射区域失败', err)
+  hyExt.logger.warn('删除白板失败', err)
 })
 ```
 
