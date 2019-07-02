@@ -45,5 +45,5 @@
 | | | [hyExt.storage.getKeys](./hyExt.storage.getKeys) |【主播端】获取键的集合 |
 | | | [hyExt.storage.removeItem](./hyExt.storage.removeItem) |【主播端】删除值 |
 | | 网络 | [hyExt.requestEbs](./hyExt.requestEbs) | 发起网络请求 |
-| | 白板 | [hyExt.stream.addZone](./hyExt.stream.addZone) |【主播端】创建映射区域 |
-| | | [hyExt.stream.removeZone](./hyExt.stream.removeZone) |【主播端】删除映射区域 |
+| | 白板 | [hyExt.stream.addZone](./hyExt.stream.addZone) |【主播端】创建白板 |
+| | | [hyExt.stream.removeZone](./hyExt.stream.removeZone) |【主播端】删除白板 |
