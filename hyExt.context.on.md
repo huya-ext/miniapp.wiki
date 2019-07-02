@@ -9,7 +9,7 @@
 
 ```javascript
 hyExt.context.on('subscribeSubmit', isSubscribed => {
-  hyExt.logger.info('收到当前用户的订阅事件', isSubscribed)
+  hyExt.logger.info('收到当前观众的订阅事件', isSubscribed)
 })
 ```
 
