@@ -17,7 +17,7 @@
 | | | hyExt.logger.info | 记录INFO级别日志 |
 | | | hyExt.logger.warn | 记录WARN级别日志 |
 | | | hyExt.logger.error | 记录ERROR级别日志 |
-| 直播间 | 宿主（消息） | [hyExt.context.on](./hyExt.context.on) | 监听宿主消息 |
+| 直播间 | 宿主（事件消息） | [hyExt.context.on](./hyExt.context.on) | 监听宿主事件消息 |
 | | | [hyExt.context.off](./hyExt.context.off) | 取消监听宿主消息 |
 | | 宿主（订阅） | [hyExt.context.leadSubscribe](./hyExt.context.leadSubscribe) | 【观众】发起订阅 |
 | | | [hyExt.context.getSubscribeInfo](./hyExt.context.getSubscribeInfo) | 【观众】获取当前观众是否已订阅 |
