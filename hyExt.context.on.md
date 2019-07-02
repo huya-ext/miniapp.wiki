@@ -1,6 +1,6 @@
 ### hyExt.context.on
 
-> - 监听当前观众发生的事件
+> - 监听当前用户(观众/主播)发生的事件
 > - 主播端和观众端通用
 > - 消息内容是对象
 > - since 1.1.0
@@ -9,7 +9,7 @@
 
 ```javascript
 hyExt.context.on('subscribeSubmit', isSubscribed => {
-  hyExt.logger.info('收到当前观众的订阅事件', isSubscribed)
+  hyExt.logger.info('收到当前用户的订阅事件', isSubscribed)
 })
 ```
 
@@ -26,13 +26,13 @@ hyExt.context.on('subscribeSubmit', isSubscribed => {
 | - | - |
 | subscribeSubmit | 【观众端】当前观众订阅状态发生变化 |
 | giftSubmit | 【观众端】当前观众送礼 |
-| barrageSubmit | 当前观众发送弹幕 |
+| barrageSubmit | 当前用户发送弹幕 |
 
 其中subscribeSubmit的消息内容是：
 
 | 参数 | 类型 | 备注 |
 | - | - | - |
-| isSubscribed | Boolean | 当前用户是否订阅了主播 |
+| isSubscribed | Boolean | 当前观众是否订阅了主播 |
 
 其中giftSubmit的消息内容是：
 
