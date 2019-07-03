@@ -6,7 +6,7 @@
 ```
 {
     "command":"subscribeNotice",
-    "data":["getMessageNotice","getVipEnterBannerNotice","getSendItemNotice", "getOnTVAwardNotice"],
+    "data":["getMessageNotice","getVipEnterBannerNotice","getSendItemNotice", "getOnTVAwardNotice", "getOpenNobleNotice", "getOpenGuardianNotice"],
     "reqId":"请求端的某一次请求的唯一标识",
 }
 ```
@@ -20,7 +20,9 @@
          - getMessageNotice: 弹幕消息
          - getVipEnterBannerNotice: 高级用户进场消息
          - getSendItemNotice: 送礼消息
-         - getOnTVAwardNotice: 上电视中奖；
+         - getOnTVAwardNotice: 上电视中奖
+         - getOpenNobleNotice: 开通续费贵族 
+         - getOpenGuardianNotice: 开通续费守护
     - reqId：在发送命令是客户端生成的唯一id，只是用于对应命令与命令对应的rsp；
 - (4)可以在同一个websocket连接中通过发送命令，来同时订阅多个事件，也可以取消订阅，更加灵活
 
@@ -37,32 +39,36 @@
 #### 3.命令回包对应data字段，对应notice：command
 ```
 {
-    "command":"subscribeNotice",   //对应的命令（订阅/取消订阅），subscribeNotice：订阅； unsubscribeNotice：取消订阅
+    "command":"subscribeNotice",           //对应的命令（订阅/取消订阅），subscribeNotice：订阅； unsubscribeNotice：取消订阅
     "data":["getMessageNotice","getVipEnterBannerNotice"，"getSendItemNotice"],  //command执行操作的对应的开放平台开放的接口数组
-    "failedList":[""],  					 //当ret等于1 部分失败时对应data中的失败列表
+    "failedList":[""],  		   //当ret等于1 部分失败时对应data中的失败列表
     "reqId":"请求端的某一次请求的唯一标识",  //客户端command请求的唯一标识，客户端生成的，服务器回填，用于标识某一次comman请求与对应的请求rsp
-    "ret":xxx,  							//错误码，命令执行的返回码，全部成功为0，部分成功为1，全部失败为-1；
-    "msg":"xxxxx"   						//对应ret的msg信息 
+    "ret":xxx,  			  //错误码，命令执行的返回码，全部成功为0，部分成功为1，全部失败为-1；
+    "msg":"xxxxx"   		          //对应ret的msg信息 
 }
 ```
 #### 4.弹幕事件对应通用回包结构data字段，对应notice：getMessageNotice
 ```
 {
-    "badgeName":"小九",              //粉丝徽章名称
-    "content":"我靠",                  //弹幕内容
-    "fansLevel":7,                     //粉丝等级
-    "nobleLevel":4,                    //贵族等级
-    "unionId":"xxxxxx",                //unionId为用户唯一的加密字符串Id
-    "roomId":10004859,               //房间号
-    "sendNick":"我是一颗小虎牙",      //发送弹幕的用户昵称
-    "senderAvatarUrl":"",              //发送弹幕的用户头像
+    "badgeName":"小九",                //粉丝徽章名称
+    "content":"我靠",                 //弹幕内容
+    "fansLevel":7,                    //粉丝等级
+    "nobleLevel":4,                   //贵族等级
+    "unionId":"xxxxxx",               //unionId为用户唯一的加密字符串Id
+    "roomId":10004859,                //房间号
+    "sendNick":"我是一颗小虎牙",       //发送弹幕的用户昵称
+    "senderAvatarUrl":"",             //发送弹幕的用户头像
     "senderGender":1,                //发送弹幕的用户性别
+    "senderLevel":10,                //用户等级
     "showMode":0
 }
 ```
 #### 5.送礼事件对应通用回包结构data字段，对应notice：getSendItemNotice
 ```
 {
+    "badgeName":"小九",
+    "fansLevel":5,
+    "nobleLevel":2,
     "itemName":"钞票枪",
     "unionId":"xxxxxx",
     "presenterNick":"009一个字啊",
@@ -70,7 +76,8 @@
     "sendItemComboHits":4,              //送礼连击数
     "sendItemCount":1,
     "sendNick":"我是一颗小虎牙",
-    "senderAvatarurl":"http://huyaimg.msstatic.com/avatar/1025/06/fc11540e8d823369d21988b7b52996_180_135.jpg"
+    "senderAvatarurl":"http://huyaimg.msstatic.com/avatar/1025/06/fc11540e8d823369d21988b7b52996_180_135.jpg"，
+    "senderLevel":10                    //用户等级
 }
 ```
 #### 6.高级用户进场事件对应通用回包结构data字段，对应notice：getVipEnterBannerNotice
@@ -83,10 +90,11 @@
     "unionId":"xxxxxx",
     "roomId":10004859,
     "userAvatarUrl":"http://test.huyaimg.msstatic.com/avatar/1060/b5/f3cccacf0a4efdcb0dacfaf6ed32b3_180_135.jpg?1510058616",
-    "userNick":"仙剑其夏装"
+    "userNick":"仙剑其夏装",
+    "userLevel":10           //用户等级
 }
 ```
-#### 7.上电视中奖事件
+#### 7.上电视中奖事件，对应notice：getOnTVAwardNotice
 ```
 {
     "roomId":1234567,           //房间号
@@ -94,7 +102,40 @@
     "awardName":"奖品名称",      //房间主播设置的奖品名称
     "awardNum":1,               //房间主播设置的上电视最大中奖数量
     "endTime":1545466778,       //结束时间
-    "awardUserList":[{"unionId":"xxxxxxxxxx", "userNick":"xxxxxx", "awardName":"xxxxx", "content":"xxxxx", }]   //中奖列表
+    "awardUserList":[{"unionId":"xxxxxxxxxx", "userNick":"xxxxxx", "userLevel":10, "awardName":"xxxxx", "content":"xxxxx", }]   //中奖列表
+}
+```
+#### 8.开通续费贵族事件，对应notice：getOpenNobleNotice
+```
+{
+    "startTime":1561910400,         //贵族生效unix时间戳
+    "endTime":1569686399,           //贵族失效unix时间戳
+    "openFlag":1,                   //1代表首次(非贵族开通任一贵族,或者低等级贵族更换高等级的贵族操作,都并入到首开)，2代表续费
+    "months":1,                     //开通月数
+    "nobleLevel":6,
+    "nobleName":"帝皇",
+    "presenterNick":"‘九九\"啊哈哈",
+    "roomId":10004859,
+    "unionId":"unKbNwiZUXelTGihqCaRum3ky5QbomoGog",
+    "userAvatarUrl":"",
+    "userLevel":14,                 //用户等级
+    "userNick":"xxxxxxxx"
+}
+```
+#### 9.开通续费守护事件，对应notice：getOpenGuardianNotice
+```
+{
+    "startTime":1561910400,         //守护生效unix时间戳
+    "endTime":1569686399,           //守护失效unix时间戳
+    "openDays":60,                  //开通或者续费天数
+    "lastGuardianLevel":1,          //开通或者续费之前的守护等级
+    "openGuardianLevel":3,          //开通或续费后守护等级
+    "presenterNick":"‘九九\"啊哈哈",
+    "roomId":10004859,
+    "unionId":"unKbNwiZUXelTGihqCaRum3ky5QbomoGog",
+    "userAvatarUrl":"",
+    "userLevel":14,                 //用户等级
+    "userNick":"xxxxxxxx"
 }
 ```
 ### 二、返回json数据例子：
@@ -126,7 +167,8 @@
         "roomId":10007263,
         "unionId":"opQ0/FU7vxxRFnbSNoIaCyBXjKhkZ70mYy",
         "userAvatarUrl":"",
-        "userNick":"xxxxxxx"
+        "userNick":"xxxxxxx",
+        "userLevel":10
     },
     "notice":"getVipEnterBannerNotice",
     "statusCode":200,
@@ -146,6 +188,7 @@
         "sendNick":"xxxxxxx",
         "senderAvatarUrl":"",
         "senderGender":1,
+        "senderLevel":10,
         "showMode":0,
         "unionId":"opQ0/FU7vxxRFnbSNoIaCyBXjKhkZ70mYy"
     },
@@ -159,6 +202,9 @@
 {
     "data":
     {
+        "fansLevel":3,
+        "badgeName":"小九",
+        "nobleLevel":2,
         "itemName":"血瓶",
         "presenterNick":"xxxxxxx",
         "roomId":10007263,
@@ -166,6 +212,7 @@
         "sendItemCount":1,
         "sendNick":"xxxxxxx",
         "senderAvatarurl":"",
+        "senderLevel":10,
         "unionId":"opQ0/FU7vxxRFnbSNoIaCyBXjKhkZ70mYy"
     },
     "notice":"getSendItemNotice",
@@ -180,7 +227,7 @@
     {
         "awardName":"1111",
         "awardNum":2,
-        "awardUserList":[{"awardName":"1111","content":"看我独占电视","unionId":"unAa+8o5UV3yIM/I1fqsH2/SfgyIs0YLQS","userNick":"虎牙直播-xxxxx"}],
+        "awardUserList":[{"awardName":"1111","content":"看我独占电视","unionId":"unAa+8o5UV3yIM/I1fqsH2/SfgyIs0YLQS","userNick":"虎牙直播-xxxxx", "userLevel":10}],
         "endTime":1556260699,
         "roomId":10006965,
         "title":""
