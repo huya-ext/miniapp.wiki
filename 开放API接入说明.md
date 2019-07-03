@@ -65,7 +65,7 @@ socket.onmessage = function(event){
         {
             document.write('<font size="2" color="red"><strong>[<em>'+json.data.title+'</em>]:</strong>'+json.data.awardName+'</font><br>');
         }
-        else if(json.notice == 'getOpenNobleNotice')//开通贵族续费
+        else if(json.notice == 'getOpenNobleNotice')//开通续费贵族
         {
             document.write('<font size="2" color="red"><strong>[<em>'+json.data.userNick+'</em>]:</strong> '+ '开通续费贵族' +'</font><br>');
         }
