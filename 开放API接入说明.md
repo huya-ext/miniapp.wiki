@@ -32,7 +32,7 @@ var socket = new WebSocket("ws://ws-apiext.huya.com/index.html?do=comm&roomId=20
 socket.onopen=function(event)
     {
         //发送subscribeNotice command
-        socket.send('{"command":"subscribeNotice","data":["getMessageNotice","getVipEnterBannerNotice","getSendItemNotice","getOnTVAwardNotice"],"reqId":"123456789"}');
+        socket.send('{"command":"subscribeNotice","data":["getMessageNotice","getVipEnterBannerNotice","getSendItemNotice","getOnTVAwardNotice", "getOpenNobleNotice", "getOpenGuardianNotice"],"reqId":"123456789"}');
         //设置定时器以文本数据发送ping，保持与服务器的心跳
         setInterval(function(){
         socket.send('ping');
@@ -64,6 +64,14 @@ socket.onmessage = function(event){
         else if(json.notice == 'getOnTVAwardNotice')//上电视弹幕中奖
         {
             document.write('<font size="2" color="red"><strong>[<em>'+json.data.title+'</em>]:</strong>'+json.data.awardName+'</font><br>');
+        }
+        else if(json.notice == 'getOpenNobleNotice')//开通贵族续费
+        {
+            document.write('<font size="2" color="red"><strong>[<em>'+json.data.userNick+'</em>]:</strong> '+ '开通续费贵族' +'</font><br>');
+        }
+        else if(json.notice == 'getOpenGuardianNotice')//开通续费守护
+        {
+            document.write('<font size="2" color="red"><strong>[<em>'+json.data.userNick+'</em>]:</strong> '+ '开通续费守护' +'</font><br>');
         }
         else if(json.notice == 'command')//发送command的回包数据
         {
