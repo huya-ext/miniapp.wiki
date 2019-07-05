@@ -4,6 +4,7 @@
 > - 调用本接口后，页面滚动，截取的范围不会随着滚动而滚动，所以要取的最好的效果需要传入一个不跟随页面滚动的元素
 > - Web传入的参数类型为HTMLElement
 > - PC主播端小程序专用
+> - 支持设置某个颜色作为透明色叠加到视频流中
 > - since 1.2.0
 
 #### 例子
@@ -21,6 +22,13 @@ hyExt.stream.addZone(document.getElementById('zone')).then(() => {
 | 参数 | 类型 | 备注 |
 | - | - | - |
 | elem | HTMLElemnt | 截取的HTML元素 |
+| options | Object | 选项 |
+
+其中选项的结构为：
+
+| 字段 | 类型 | 备注 |
+| - | - | - |
+| screenColor | String | 透明底色配置，默认为空，即不启用透明底色 |
 
 #### 返回
 
