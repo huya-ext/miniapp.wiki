@@ -53,6 +53,7 @@
 * [issue](https://github.com/huya-ext/miniapp/issues)
 * Email: hy-ext@huya.com
 * QQ交流群: 619023706
+* [意见反馈](https://wj.qq.com/s2/3983880/fd5d)
 
 
 
