@@ -23,6 +23,7 @@
          - getOnTVAwardNotice: 上电视中奖
          - getOpenNobleNotice: 开通续费贵族 
          - getOpenGuardianNotice: 开通续费守护
+         - getUserMutedNotice: 房管禁言
     - reqId：在发送命令是客户端生成的唯一id，只是用于对应命令与命令对应的rsp；
 - (4)可以在同一个websocket连接中通过发送命令，来同时订阅多个事件，也可以取消订阅，更加灵活
 
@@ -136,6 +137,23 @@
     "userAvatarUrl":"",
     "userLevel":14,                 //用户等级
     "userNick":"xxxxxxxx"
+}
+```
+#### 10.房管禁言事件，对应notice：getUserMutedNotice
+```
+{
+    "auditorNick":"xxxxxxxxx",                                //房管昵称
+    "auditorRole":2,                                          //房管身份标识，1超管，2普通房管或公会管理
+    "auditorUnionId":"unJPqBTOU3FEM/Ti3ckv6zB4EjTmbJE2Ij",    //房管unionId
+    "mutedTime":604800,                                       //封禁时长，单位秒s
+    "autoUnmutedTime":1563528843,                             //自动解禁时间，unix时间戳
+    "mutedAction":0,                                          //封禁操作(0-禁言，1-封入黑名单)
+    "mutedReasonType":0,                                      //理由类型(0-默认理由，1-恶意刷屏，2-谩骂，3-刷广告，4-其他理由)
+    "mutedReasonDetail":"",                                   //理由详情（有可能为空）
+    "mutedUserNick":"xxxxxxxx",                               //被封禁用户昵称
+    "mutedUserText":"xxxxxxxxxxxxxxxxx",                      //公屏区的封禁内容，或者表示封禁入口途径（比如从榜单封禁）
+    "mutedUserUnionId":"und91n4GT9DHuG/IkTIJV7gV7S2IB3C5Q8",  //被封禁用户的unionId
+    "roomId":12214
 }
 ```
 ### 二、返回json数据例子：
