@@ -18,8 +18,8 @@ hyExt.storage.setItem('key', 'value').then(() => {
 
 | 参数 | 类型 | 备注 |
 | - | - | - |
-| key | String | 键 |
-| value | String | 值 |
+| key | String | 键（最大128个可见字符，只支持数字，大小写英文，下划线，加号；并首字符为英文） |
+| value | String | 值（不超过5K） |
 
 #### 返回
 
