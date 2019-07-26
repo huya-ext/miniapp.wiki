@@ -10,7 +10,6 @@
 | 类型 | 模块 | 接口名 | 说明 |
 | - | - | - | - |
 | 基础 | 生命周期 | [hyExt.onLoad](./hyExt.onLoad) | 监听load消息 |
-| | |[hyExt.onUnload](./hyExt.onUnload) | 监听unload消息 |
 | | |[hyExt.onEnterForeground](./hyExt.onEnterForeground) | 监听进入前台消息 |
 | | |[hyExt.onLeaveForeground](./hyExt.onLeaveForeground) | 监听退出前台消息 |
 | | 日志 | hyExt.logger.debug | 记录DEBUG级别日志 |
