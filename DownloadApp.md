@@ -18,7 +18,7 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 #### 最新版本
 下载地址|MD5|更新日志|更新时间
 ---- | ---- | ----| ----|
-|[虎牙直播-7.1.11-26285](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26285-official.apk)|65112893e2502a810dee1fa59dd25026|更新sdk版本 bugfix|2019-07-24|
+|[虎牙直播-7.1.11-26386](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26386-official.apk)|763399c793b984a34b282babf5e67f1e|更新sdk版本 bugfix|2019-07-28|
 
 
 #### 历史版本
