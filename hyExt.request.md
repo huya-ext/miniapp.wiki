@@ -39,7 +39,7 @@ hyExt.request({
   data: {
     foo: 'bar'
   }
-}).then({ data, statusCode, header } => {
+}).then(({ data, statusCode, header }) => {
   hyExt.logger.info('调用成功', data, statusCode, header)
 }).catch(err => {
   hyExt.logger.warn('调用失败', err)
