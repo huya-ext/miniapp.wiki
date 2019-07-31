@@ -54,6 +54,6 @@
 | | | [hyExt.storage.removeItem](./hyExt.storage.removeItem) |【主播端】删除值 |
 | | 网络 | [hyExt.requestEbs](./hyExt.requestEbs) | 发起网络请求（已废弃，请使用[request](./hyExt.request)接口） |
 | | | [hyExt.request](./hyExt.request) | 发起网络请求 |
-| | 文件 | [hyExt.fs.uploadImg](./hyExt.fs.uploadImg) |【主播端】创建白板 |
+| | 文件 | [hyExt.fs.uploadImg](./hyExt.fs.uploadImg) | 上传图片 |
 | | 白板 | [hyExt.stream.addZone](./hyExt.stream.addZone) |【主播端】创建白板 |
 | | | [hyExt.stream.removeZone](./hyExt.stream.removeZone) |【主播端】删除白板 |
