@@ -37,3 +37,4 @@ hyExt.context.getUserInfo().then(userInfo => {
 | - | - | - |
 | userNick | String | 用户昵称 |
 | userAvatarUrl | String | 用户头像地址 |
+| userLevel | Number | 用户等级（since 1.3.0） |

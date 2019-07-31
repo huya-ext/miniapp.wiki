@@ -2,8 +2,13 @@
 
 ## 当前版本
 
-* WEB：[https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-web.js)
-* PC：[https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.2.0/hy-ext-pc.js)
+* WEB：[https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-web.js)
+* PC：[https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-pc.js)
+
+## 端上版本支持情况
+
+| | 虎牙直播WEB端 | 虎牙直播APP | 虎牙助手（APP） | 虎牙PC开播端 | 虎牙PC观众端 |
+| 1.3.0 | 已支持 | 7.2.0 | 3.5.0 | 4.7.0 | 不支持 |
 
 ## 接口概述
 
@@ -26,6 +31,8 @@
 | | 礼物 | [hyExt.context.leadGift](./hyExt.context.leadGift) |【观众端】发起送礼引导 |
 | | | [hyExt.context.onGiftChange](./hyExt.context.onGiftChange) | 监听礼物变化消息 |
 | | | [hyExt.context.offGiftChange](./hyExt.context.offGiftChange) | 取消监听礼物变化消息 |
+| | | [hyExt.context.getGiftConf](./hyExt.context.getGiftConf) | 获取直播间礼物配置 |
+| | | [hyExt.context.sendGift](./hyExt.context.sendGift) | 指定礼物送礼 |
 | | 弹幕 | [hyExt.context.leadBarrage](./hyExt.context.leadBarrage) |【观众端】发起发言引导 |
 | | | [hyExt.context.onBarrageChange](./hyExt.context.onBarrageChange) | 监听弹幕变化消息 |
 | | | [hyExt.context.offBarrageChange](./hyExt.context.offBarrageChange) | 取消监听弹幕变化消息 |
@@ -36,6 +43,7 @@
 | | | [hyExt.context.getWeekRank](./hyExt.context.getWeekRank) | 获取周贡榜 |
 | | | [hyExt.context.getFansRank](./hyExt.context.getFansRank) | 获取粉丝榜 |
 | | | [hyExt.context.getVip](./hyExt.context.getVip) | 获取贵宾 |
+| | | [hyExt.context.getStreamerInfo](./hyExt.context.getStreamerInfo) | 获取主播信息 |
 | 小程序 | 消息 | [hyExt.observer.on](./hyExt.observer.on) | 监听小程序消息 |
 | | | [hyExt.observer.off](./hyExt.observer.off) | 取消监听小程序消息 |
 | | | [hyExt.observer.emit](./hyExt.observer.emit) |【主播端】触发小程序消息 |
@@ -43,6 +51,8 @@
 | | | [hyExt.storage.setItem](./hyExt.storage.setItem) |【主播端】设置值 |
 | | | [hyExt.storage.getKeys](./hyExt.storage.getKeys) |【主播端】获取键的集合 |
 | | | [hyExt.storage.removeItem](./hyExt.storage.removeItem) |【主播端】删除值 |
-| | 网络 | [hyExt.requestEbs](./hyExt.requestEbs) | 发起网络请求 |
+| | 网络 | [hyExt.requestEbs](./hyExt.requestEbs) | 发起网络请求（已废弃，请使用[request](./hyExt.request)接口） |
+| | | [hyExt.request](./hyExt.request) | 发起网络请求 |
+| | 文件 | [hyExt.fs.uploadImg](./hyExt.fs.uploadImg) |【主播端】创建白板 |
 | | 白板 | [hyExt.stream.addZone](./hyExt.stream.addZone) |【主播端】创建白板 |
 | | | [hyExt.stream.removeZone](./hyExt.stream.removeZone) |【主播端】删除白板 |
