@@ -3,15 +3,15 @@
 ### iOS
 iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight/) 进行分发，你需要先在 AppStore 下载 TestFlight，然后按如下方法安装。如果你手机上已经有正式版的虎牙 App，TestFlight 版本会覆盖正式版本。
 
-#### 方法一
-打开 TestFlight，点击右上角 Redeem，输入 **kTq4kQS6** 即可开始下载
-
-#### 方法二(推荐)
 手机浏览器打开 [https://testflight.apple.com/join/kTq4kQS6](https://testflight.apple.com/join/kTq4kQS6)，点击“开始测试”，会自动跳转到 TestFlight 中，点击接受并下载即可。
 <div align="center">
 <img src="./images/tf_web.png" width="200px" border="1px"/>
 <img src="./images/tf_install.png" width="200px" style="margin-left:60px" border="1px"/>
 </div>
+
+#### 2019.7.31
+- 内置 SDK 升级到 1.3.0
+- 支持 react-native-linear-gradient、react-native-shadow、react-native-vector-icons/AntDesign、react-native-vector-icons/Feather，CLI 开发中，安装 beta 版可体验
 
 ### Android
 
