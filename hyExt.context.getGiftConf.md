@@ -8,8 +8,8 @@
 ```javascript
 hyExt.context.getGiftConf().then(giftConf => {
   giftConf.forEach((index, item) => {
-    let { giftId, giftName, giftLogo, giftPrice } = item
-    hyExt.logger.info(giftId, giftName, giftLogo, giftPrice)
+    let { giftId, giftName, giftLogo, giftPriceHuya } = item
+    hyExt.logger.info(giftId, giftName, giftLogo, giftPriceHuya)
   })
 }).catch(err => {
   hyExt.logger.warn('get gift config failed', err)
