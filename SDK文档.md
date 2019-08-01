@@ -4,6 +4,8 @@
 
 * WEB：[https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-web.js)
 * PC：[https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-pc.js)
+* 虎牙直播APP：[https://www.npmjs.com/package/hyext-rn-sdk](https://www.npmjs.com/package/hyext-rn-sdk)
+* 虎牙助手APP：[https://www.npmjs.com/package/hyliveext-rn-sdk](https://www.npmjs.com/package/hyliveext-rn-sdk)
 
 ## 端上版本支持情况
 
