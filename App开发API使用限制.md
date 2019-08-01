@@ -52,4 +52,4 @@ hyext rn项目中不允许使用WebView组件。当App.js代码中使用了WebVi
 
 ## 不允许使用React Native Linking组件
 
-## 不允许使用React Native Alert、AlertIOS组件
+## 不允许使用React Native Alert、AlertIOS、ToastAndroid组件
