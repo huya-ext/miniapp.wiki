@@ -9,6 +9,9 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 <img src="./images/tf_install.png" width="200px" style="margin-left:60px" border="1px"/>
 </div>
 
+#### 2019.8.8
+- 内置 SDK 升级到 1.3.3
+
 #### 2019.7.31
 - 内置 SDK 升级到 1.3.0
 - 支持 react-native-linear-gradient、react-native-shadow、react-native-vector-icons/AntDesign、react-native-vector-icons/Feather，CLI 开发中，安装 beta 版可体验
