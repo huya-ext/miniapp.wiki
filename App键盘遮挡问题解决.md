@@ -23,7 +23,7 @@ KeyboardAvoidingView的详细介绍和用例请参考 https://facebook.github.io
 Android使用KeyboardAvoidingView设置behavior为padding即可解决键盘遮挡问题。
 
 ### iOS中KeyboardAvoidingView用法
-虎牙小程序模拟调试器中的rn页面顶部包括导航栏、模拟操作操作列表和模拟操作页面，iOS在使用KeyboardAvoidingView时需要设置keyboardVerticalOffset的值来修正这部分距离。
+虎牙小程序在直播间和模拟调试器中小程序页面大小一样，小程序没有铺满整个屏幕，iOS在使用KeyboardAvoidingView时需要设置keyboardVerticalOffset的值来修正这部分距离。
 
 - 计算keyboardVerticalOffset的值
 
