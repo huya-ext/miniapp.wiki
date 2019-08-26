@@ -36,7 +36,7 @@
 | | | [hyExt.context.onGiftChange](./hyExt.context.onGiftChange) | 监听礼物变化消息 |
 | | | [hyExt.context.offGiftChange](./hyExt.context.offGiftChange) | 取消监听礼物变化消息 |
 | | | [hyExt.context.getGiftConf](./hyExt.context.getGiftConf) | 获取直播间礼物配置 |
-| | | [hyExt.context.sendGift](./hyExt.context.sendGift) | 指定礼物送礼 |
+| | | [hyExt.context.sendGift](./hyExt.context.sendGift) |【观众端】指定礼物送礼 |
 | | 弹幕 | [hyExt.context.leadBarrage](./hyExt.context.leadBarrage) |【观众端】发起发言引导 |
 | | | [hyExt.context.onBarrageChange](./hyExt.context.onBarrageChange) | 监听弹幕变化消息 |
 | | | [hyExt.context.offBarrageChange](./hyExt.context.offBarrageChange) | 取消监听弹幕变化消息 |
