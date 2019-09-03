@@ -37,5 +37,5 @@ hyExt.context.getLiveInfo().then(liveInfo => {
 | gameName | String | 品类，如果`isOn`为`false`，则为上次开播的品类 |
 | liveCount | Number | 人气 ，如果`isOn`为`false`，则为上次开播的人气 |
 | roomTitle | String | 直播间介绍如果`isOn`为`false`，则为上次开播的直播间介绍 |
-| startTime | Number | 开播时间戳，如果`isOn`为`false`，则为上次开播的时间戳 |
+| startTime | Number | 开播时间戳（毫秒)，如果`isOn`为`false`，则为上次开播的时间戳 |
 | isOn | Boolean | 是否在播 |
