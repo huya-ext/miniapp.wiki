@@ -1,4 +1,7 @@
 # App开发API使用限制
+
+App开发小程序不允许使用受限接口，如果使用了会导致审核被拒！受限接口如下：
+
 ## 不允许使用以下js接口
 
 - XMLHttpRequest
@@ -14,6 +17,16 @@
 - File
 - FileList
 - FileReader
+
+## 不允许使用以下React Native组件
+
+- WebView
+- Linking
+- Alert
+- AlertIOS
+- ToastAndroid
+- Modal
+
 
 ## Image组件的图片来源仅支持本地图片和指定域名图片
 hyext rn项目中的Image组件不允许使用以下来源的图片:
@@ -44,12 +57,3 @@ hyext rn项目中只允许使用以下图片：
         /> //支持
 ```
 hyext框架将对require进行处理，上传rn项目时自动上传到虎牙服务器，并转换成url。
-
-## 不允许使用React Native WebView组件
-hyext rn项目中不允许使用WebView组件。当App.js代码中使用了WebView组件，模拟调试器界面如下图所示。
-
-![](media/15572306885666/15573883990489.jpg)
-
-## 不允许使用React Native Linking组件
-
-## 不允许使用React Native Alert、AlertIOS组件

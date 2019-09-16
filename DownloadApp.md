@@ -3,22 +3,25 @@
 ### iOS
 iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight/) 进行分发，你需要先在 AppStore 下载 TestFlight，然后按如下方法安装。如果你手机上已经有正式版的虎牙 App，TestFlight 版本会覆盖正式版本。
 
-#### 方法一
-打开 TestFlight，点击右上角 Redeem，输入 **kTq4kQS6** 即可开始下载
-
-#### 方法二(推荐)
 手机浏览器打开 [https://testflight.apple.com/join/kTq4kQS6](https://testflight.apple.com/join/kTq4kQS6)，点击“开始测试”，会自动跳转到 TestFlight 中，点击接受并下载即可。
 <div align="center">
 <img src="./images/tf_web.png" width="200px" border="1px"/>
 <img src="./images/tf_install.png" width="200px" style="margin-left:60px" border="1px"/>
 </div>
 
+#### 2019.8.8
+- 内置 SDK 升级到 1.3.3
+
+#### 2019.7.31
+- 内置 SDK 升级到 1.3.0
+- 支持 react-native-linear-gradient、react-native-shadow、react-native-vector-icons/AntDesign、react-native-vector-icons/Feather，CLI 开发中，安装 beta 版可体验
+
 ### Android
 
 #### 最新版本
 下载地址|MD5|更新日志|更新时间
 ---- | ---- | ----| ----|
-|[虎牙直播-7.1.11-26285](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26285-official.apk)|65112893e2502a810dee1fa59dd25026|更新sdk版本 bugfix|2019-07-24|
+|[虎牙直播-7.1.11-26655](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26655-official.apk)|fc933da9454f44e7c6067db678aab62f|EBS request接口优化|2019-08-05|
 
 
 #### 历史版本
@@ -26,6 +29,6 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 
 下载地址|MD5|更新日志
 ---- | ---- | ----
-|[虎牙直播-6.15.7-24835](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24835-official.apk)|9e10fec2a579f8b70bddc763d23d67fc|优化调试页面|
-|[虎牙直播-6.15.7-24635](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24635-official.apk)|6D5FB471DCC55762B75E77ABE5352BE5|优化调试弹窗|
-|[虎牙直播-6.15.7-24665](http://huyafile.msstatic.com/yygamelive-6.15.7-SNAPSHOT-24665-official.apk)|BCB7C9A4096765F736372ECF6F4F2E08|支持远程调试功能|
+|[虎牙直播-7.1.11-26596](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26596-official.apk)|ade0fdfb23ba5f93ef0d33d3d48479f2|小程序sdk-1.3.0|2019-08-02|
+|[虎牙直播-7.1.11-26564](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26564-official.apk)|d36c1c0efe8503f4537f8fe7126cf254|调试页面toast接口和存储接口问题修复|2019-08-01|
+|[虎牙直播-7.1.11-26491](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26491-official.apk)|994c1fe2dc5b75ba03a143a7266d68a0|调试页面键盘问题修复|

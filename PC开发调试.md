@@ -10,8 +10,10 @@
 
 下载虎牙小程序PC开发工具，地址如下：
 
-* [MAC](http://huyafile.msstatic.com/hy-ext-pc-devtool-mac-x64.zip)
-* [WIN](http://huyafile.msstatic.com/hy-ext-pc-devtool-win32-x64.zip)
+| 版本 | | |
+| - | - | - |
+| 1.2.0 | [MAC](http://huyafile.msstatic.com/hy-ext-pc-devtool-mac-x64-1-2-0.zip) | [WIN](http://huyafile.msstatic.com/hy-ext-pc-devtool-win32-x64-1-2-0.zip) |
+| 1.3.0 | [MAC](http://huyafile.msstatic.com/hy-ext-pc-devtool-mac-x64-1-3-0.zip) | [WIN](http://huyafile.msstatic.com/hy-ext-pc-devtool-win32-x64-1-3-0.zip) |
 
 以PC为例，下载对应的开发工具，解压到任意目录，双击目录下面的`hy-ext-pc-devtool.exe`，打开虎牙小程序PC开发工具：
 

@@ -20,6 +20,7 @@
     * [PC开发调试](https://github.com/huya-ext/miniapp/wiki/PC开发调试)
     * [App开发调试](https://github.com/huya-ext/miniapp/wiki/App开发调试)
     * [App开发API使用限制](https://github.com/huya-ext/miniapp/wiki/App开发API使用限制)
+    * [App键盘遮挡问题解决](https://github.com/huya-ext/miniapp/wiki/App键盘遮挡问题解决)
 * [ReactNative调试APP下载](https://github.com/huya-ext/miniapp/wiki/DownloadApp)
 
 ## [SDK使用说明](https://github.com/huya-ext/HuyaMiniPrograms/wiki/SDK%E6%96%87%E6%A1%A3)

@@ -28,7 +28,7 @@ hyExt.stream.addZone(document.getElementById('zone')).then(() => {
 
 | 字段 | 类型 | 备注 |
 | - | - | - |
-| screenColor | String | 透明底色配置，默认为空，即不启用透明底色, 格式为‘#rrggbb'，例如'#ff0000' |
+| screenColor | String | 指定删除颜色，格式为‘#rrggbb'，默认为空。例如，白色背景指定'#ffffff'后，背景为透明底 |
 
 #### 返回
 
