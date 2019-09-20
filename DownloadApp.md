@@ -21,7 +21,7 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 #### 最新版本
 下载地址|MD5|更新日志|更新时间
 ---- | ---- | ----| ----|
-|[虎牙直播-7.1.11-26655](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26655-official.apk)|fc933da9454f44e7c6067db678aab62f|EBS request接口优化|2019-08-05|
+|[虎牙直播-7.3.2-27655](http://huyafile.msstatic.com/yygamelive-7.3.2-SNAPSHOT-27655-official.apk)|2a5755c173de079486bdecf95d9ee53b|支持下发调试链接|2019-09-20|
 
 
 #### 历史版本
@@ -29,6 +29,6 @@ iOS 版本的开发者包用 [TestFlight](https://developer.apple.com/testflight
 
 下载地址|MD5|更新日志
 ---- | ---- | ----
+|[虎牙直播-7.1.11-26655](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26655-official.apk)|fc933da9454f44e7c6067db678aab62f|EBS request接口优化|2019-08-05|
 |[虎牙直播-7.1.11-26596](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26596-official.apk)|ade0fdfb23ba5f93ef0d33d3d48479f2|小程序sdk-1.3.0|2019-08-02|
 |[虎牙直播-7.1.11-26564](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26564-official.apk)|d36c1c0efe8503f4537f8fe7126cf254|调试页面toast接口和存储接口问题修复|2019-08-01|
-|[虎牙直播-7.1.11-26491](http://huyafile.msstatic.com/yygamelive-7.1.11-SNAPSHOT-26491-official.apk)|994c1fe2dc5b75ba03a143a7266d68a0|调试页面键盘问题修复|
