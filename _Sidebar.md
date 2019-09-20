@@ -11,7 +11,7 @@
 * [发布](https://github.com/huya-ext/miniapp/wiki/ems#26-版本发布)
 
 ## [前端开发指南](https://github.com/huya-ext/miniapp/wiki/前端开发指南)
-* 开发工具
+* [开发工具](https://github.com/huya-ext/miniapp/wiki/%E8%84%9A%E6%89%8B%E6%9E%B6)
     * [使用教程](https://github.com/huya-ext/miniapp/wiki/脚手架)
     * [更新日志](https://github.com/huya-ext/miniapp/wiki/脚手架更新日志)
 * [开发调试](https://github.com/huya-ext/miniapp/wiki/Web开发调试)
