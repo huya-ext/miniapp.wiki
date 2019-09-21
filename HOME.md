@@ -16,10 +16,12 @@
 ![](https://v-cms-img.huya.com/huya/hy-ext/new8.png)
 
 ## 开发者中心
-提供简单易用的开发者管理后台，简化开发者对小程序的配置、版本管理、审核发布等流程。[了解更多>>](https://github.com/huya-ext/miniapp/wiki/ems)
+
+提供简单易用的[小程序管理后台](https://ext.huya.com/)，方便开发者对小程序进行创建、设置、版本管理和发布等。[了解更多>>](https://github.com/huya-ext/miniapp/wiki/ems)
 
 ## 小程序商店
-主播在商店能够对其直播间进行小程序的安装与卸载。（暂未开放、敬请期待）
+
+主播在[商店](https://appstore.huya.com/)能够对其直播间进行小程序的安装与卸载。
 
 ## 终端显示
 
@@ -47,66 +49,68 @@
     <img src="https://v-cms-img.huya.com/huya/hy-ext/app1.jpg" width="340"/>         <img src="https://v-cms-img.huya.com/huya/hy-ext/app2.jpg?123" width="340"/>
 </center>
 
-## 开发技术栈说明
-* 小程序终端开发方式主要以WEB前端开发的技术栈为主，包括 HTML+CSS+Javascript 以及 React-Native
+## 小程序开发
 
-* 请务必使用官方提供的[脚手架(hyext)](https://github.com/huya-ext/miniapp/wiki/%E8%84%9A%E6%89%8B%E6%9E%B6)进行开发，目前支持框架以及类库包括Vue、React、JQuery以及原生React-Native。
+虎牙小程序具有多个终端，终端的开发技术栈目前有 Web 和 React-Native 两种，同时需要采用官方提供的[开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)进行开发。[了解更多>>](https://github.com/huya-ext/miniapp/wiki/脚手架#创建)
 
-* 虎牙小程序对开发者所使用的框架、插件依赖有所限制，如需新增插件与类库，可发送邮件至hy-ext@huya.com或到[github issue](https://github.com/huya-ext/miniapp/issues)反馈，我们会及时跟进。
+### 创建你的HelloWorld
 
-终端与WEB前端技术栈的对应关系：
+1. 安装开发者工具。
 
-主播端（PC端） | 主播端（虎牙助手） | 观众网页端（WEB端） | 观众移动端（APP端）
-----------|----------|----------|----------
-HTML+JS+CSS | React-Native | HTML+JS+CSS | React-Native                        
+**要求 node 8.x 或 10.x，npm >= 5.2。**
 
-## 创建你的HelloWorld
-
-1. 安装开发者工具脚手架。
 ```
-npm install -g hyext
-```
-2. 初始化项目并选择框架。
-```
-hyext init HelloWorld
-```
-![](https://v-cms-img.huya.com/huya/hy-ext/new9.png)
-
-3. 引用web端SDK
-
-**注意：这个步骤非常重要，忽略掉这个步骤可能导致Web端小程序一直处于加载中的状态。**
-
-对于主播端，请在html中引用如下sdk链接:           
-```
-https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-pc.js
-```
-对于用户端，请在html中引用如下sdk链接:           
-```
-https://hyext.msstatic.com/hy-ext/1.1.0/hy-ext-web.js
+mkdir hello-world
+cd hello-world
+npm init -y
+npm i -D hyext
 ```
 
-4. 执行命令启动本地服务进行开发调试。
+2. 创建项目。
+
 ```
-hyext run dev
+npx hyext init
 ```
-![](https://v-cms-img.huya.com/huya/hy-ext/new10.png?v1)
 
-5. 在开发者中心创建小程序,配置好测试路径以及访问白名单，点击“在商店中查看”按钮进入小程序商店。
+![hyext-init](./images/hyext/init.png)
 
-![](https://v-cms-img.huya.com/huya/hy-ext/new18.png)
-![](https://v-cms-img.huya.com/huya/hy-ext/new20.png)
+这里选择 `vue` 或 `react`。
 
-6. 在小程序商店进行安装。
+3. 启动本地开发服务
 
-![](https://v-cms-img.huya.com/huya/hy-ext/new14.png)
+```
+npx hyext start
+```
 
-7. 进入直播间，在互动通道栏找到配置好的小程序icon,点击打开即可预览。
+5. 创建小程序
+
+前往[开发中心](https://ext.huya.com/)创建您的第一个程序。
+
+![GitHub Logo](./images/ems/aa.png)
+
+![GitHub Logo](./images/ems/cc.png)
+
+6. 创建小程序版本
+
+点击小程序卡片，进入小程序版本管理页面，创建小程序的第一个版本。
+
+![GitHub Logo](./images/ems/ff.png)
+
+7. 小程序设置
+
+进入小程序设置页，按提示进行程序配置和访问权限设置。
+
+![GitHub Logo](./images/ems/jj.png)
+
+![GitHub Logo](./images/ems/kk.png)
+![GitHub Logo](./images/ems/l.png)
+
+7. 安装小程序
+
+配置完毕后，点击![应用商店入口](./images/ems/gotoappstore.png)前往该小程序的应用商店详情页，使用一个拥有“主播身份”的账号点击“添加”以将该小程序安装到直播间。
+
+![GitHub Logo](./images/appstore/add.png)
+
+8. 主播安装完毕后，（白名单内的）观众在访问其直播间时，即会在互动通道栏查看到该小程序的入口，点击即可打开预览。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new19.png?v1)
-
-## 小程序相关开发导航
-* [Demo示例](https://github.com/huya-ext/miniapp/tree/master/demo)
-* [开发者中心](https://github.com/huya-ext/miniapp/wiki/ems)
-* [前端开发指南](https://github.com/huya-ext/miniapp/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
-* [SDK文档](https://github.com/huya-ext/miniapp/wiki/SDK%E6%96%87%E6%A1%A3)
-* [小程序API](https://github.com/huya-ext/miniapp/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8FAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
