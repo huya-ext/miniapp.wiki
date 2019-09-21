@@ -57,7 +57,7 @@
 
 #### 1. 安装开发者工具。
 
-**要求 node 8.x 或 10.x，npm >= 5.2。**
+要求 node [8.x](https://nodejs.org/dist/latest-v8.x/) 或 [10.x](https://nodejs.org/dist/latest-v10.x/)，npm >= 5.2。
 
 ```
 mkdir hello-world
