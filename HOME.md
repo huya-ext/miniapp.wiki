@@ -84,7 +84,7 @@ npx hyext start
 
 #### 4. 创建小程序
 
-前往[开发中心](https://ext.huya.com/)创建您的第一个程序。
+前往[开发者中心](https://ext.huya.com/)创建您的第一个程序。
 
 ![GitHub Logo](./images/ems/aa.png)
 
@@ -102,7 +102,7 @@ npx hyext start
 
 ![GitHub Logo](./images/ems/jj.png)
 
-![GitHub Logo](./images/ems/kk.png)
+![GitHub Logo](./images/ems/asd.png)
 ![GitHub Logo](./images/ems/l.png)
 
 #### 7. 安装
