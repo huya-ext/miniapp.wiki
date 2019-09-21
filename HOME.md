@@ -55,7 +55,7 @@
 
 ### 创建你的HelloWorld
 
-1. 安装开发者工具。
+#### 1. 安装开发者工具。
 
 **要求 node 8.x 或 10.x，npm >= 5.2。**
 
@@ -66,7 +66,7 @@ npm init -y
 npm i -D hyext
 ```
 
-2. 创建项目。
+#### 2. 创建项目。
 
 ```
 npx hyext init
@@ -76,13 +76,13 @@ npx hyext init
 
 这里选择 `vue` 或 `react`。
 
-3. 启动本地开发服务
+#### 3. 启动本地开发服务
 
 ```
 npx hyext start
 ```
 
-5. 创建小程序
+#### 4. 创建小程序
 
 前往[开发中心](https://ext.huya.com/)创建您的第一个程序。
 
@@ -90,13 +90,13 @@ npx hyext start
 
 ![GitHub Logo](./images/ems/cc.png)
 
-6. 创建小程序版本
+#### 5. 创建小程序版本
 
 点击小程序卡片，进入小程序版本管理页面，创建小程序的第一个版本。
 
 ![GitHub Logo](./images/ems/ff.png)
 
-7. 小程序设置
+#### 6. 小程序设置
 
 进入小程序设置页，按提示进行程序配置和访问权限设置。
 
@@ -105,12 +105,14 @@ npx hyext start
 ![GitHub Logo](./images/ems/kk.png)
 ![GitHub Logo](./images/ems/l.png)
 
-7. 安装小程序
+#### 7. 安装
 
 配置完毕后，点击![应用商店入口](./images/ems/gotoappstore.png)前往该小程序的应用商店详情页，使用一个拥有“主播身份”的账号点击“添加”以将该小程序安装到直播间。
 
 ![GitHub Logo](./images/appstore/add.png)
 
-8. 主播安装完毕后，（白名单内的）观众在访问其直播间时，即会在互动通道栏查看到该小程序的入口，点击即可打开预览。
+#### 8. 预览
+
+主播安装完毕后，（白名单内的）观众在访问其直播间时，即会在互动通道栏查看到该小程序的入口，点击即可打开预览。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new19.png?v1)
