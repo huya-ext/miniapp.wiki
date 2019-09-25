@@ -51,6 +51,10 @@
 
 ## 小程序开发
 
+![dev](./images/hyext/dev.png)
+
+虎牙小程序无论是在开发时还是正式发布后，终端的运行环境始终是线上环境，区别在于开发状态下的小程序终端的访问地址由本地开发服务所提供。
+
 虎牙小程序具有多个终端，终端的开发技术栈目前有 Web 和 React-Native 两种，同时需要采用官方提供的[开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)进行开发。[了解更多>>](https://github.com/huya-ext/miniapp/wiki/脚手架#创建)
 
 ### 创建你的HelloWorld
