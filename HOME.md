@@ -120,3 +120,10 @@ npx hyext start
 主播安装完毕后，（白名单内的）观众在访问其直播间时，即会在互动通道栏查看到该小程序的入口，点击即可打开预览。（在此状态下的小程序的访问地址由本地开发服务所提供，需要本地开发服务已启动(`npx hyext start`)的情况下才能正常预览。）
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/new19.png?v1)
+
+#### 9. 更多
+
+* [将内测版的小程序提交测试并分享他人体验](https://github.com/huya-ext/miniapp/wiki/ems#233-%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90)
+* [深入了解开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)
+* [小程序API](https://github.com/huya-ext/miniapp/wiki/SDK文档)
+* [开放API](https://github.com/huya-ext/miniapp/wiki/开放API接入说明)
