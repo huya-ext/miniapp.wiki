@@ -127,3 +127,4 @@ npx hyext start
 * [深入了解开发工具](https://github.com/huya-ext/miniapp/wiki/脚手架)
 * [小程序API](https://github.com/huya-ext/miniapp/wiki/SDK文档)
 * [开放API](https://github.com/huya-ext/miniapp/wiki/开放API接入说明)
+* [小程序设计指南](https://github.com/huya-ext/miniapp/wiki/design)
