@@ -7,7 +7,7 @@
 
 ```javascript
 hyExt.context.getGiftConf().then(giftConf => {
-  giftConf.forEach((index, item) => {
+  giftConf.forEach((item, index) => {
     let { giftId, giftName, giftLogo, giftPriceHuya } = item
     hyExt.logger.info(giftId, giftName, giftLogo, giftPriceHuya)
   })
