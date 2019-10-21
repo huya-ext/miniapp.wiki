@@ -9,7 +9,7 @@
 
 ```javascript
 hyExt.action.closeEntrance({
-  extType: ''
+  extTypes: ''
 }).then(() => {
   hyExt.logger.info('关闭入口成功')
 }).catch(err => {
