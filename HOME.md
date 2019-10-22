@@ -23,28 +23,26 @@
 
 主播在[商店](https://appstore.huya.com/)能够对其直播间进行小程序的安装与卸载。
 
-## 终端显示
+## 小程序终端
 
-### 形态
-虎牙小程序支持在虎牙平台的主要终端运行小程序，开发者可根据具体业务场景设计对应终端的小程序。
+虎牙小程序由主播端和观众端构成，每个终端类型都是可选的，目前支持的终端类型有：
 
-具体终端如下：
-* **主播端（PC端）**: 用于主播在PC主播端开播时设置小程序面向观众所展示的相关内容，入口放置于PC开播工具内。 
+* **主播端（PC）**: 用于主播在PC主播端开播时设置小程序面向观众所展示的相关内容，入口放置于PC开播工具内。 
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/pc1.jpg)
 ![](https://v-cms-img.huya.com/huya/hy-ext/pc2.jpg)
 
-* **主播端（虎牙助手）**: 用于主播在虎牙助手APP开播时设置小程序面向观众所展示的相关内容，入口放置于虎牙助手APP工具内。 
+* **主播端（开播助手APP）**: 用于主播在虎牙助手APP开播时设置小程序面向观众所展示的相关内容，入口放置于虎牙助手APP工具内。 
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou1.jpg)
 ![](https://v-cms-img.huya.com/huya/hy-ext/zhushou2.jpg)
 
-* **观众网页端（WEB端）**: 在[虎牙主站](https://www.huya.com)直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
+* **观众端（WEB）**: 在[虎牙主站](https://www.huya.com)直播间内展示小程序内容，入口放置于视频下方的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
 
 ![](https://v-cms-img.huya.com/huya/hy-ext/web1.jpg?123)
 
 
-* **观众移动端（APP端）**: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
+* **观众端（APP）**: 和观众网页端相似，区别在于在APP端直播间内展示小程序内容，入口放置于公屏右侧的互动通道模块，点击即可打开（更多放置入口目前正在开发中，敬请期待）。
 <center class="half">
     <img src="https://v-cms-img.huya.com/huya/hy-ext/app1.jpg" width="340"/>         <img src="https://v-cms-img.huya.com/huya/hy-ext/app2.jpg?123" width="340"/>
 </center>
