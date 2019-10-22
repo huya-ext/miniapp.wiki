@@ -2,8 +2,8 @@
 
 ## 当前版本
 
-* WEB：[https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-web.js)
-* PC：[https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-pc.js)
+* WEB：[https://hyext.msstatic.com/hy-ext/1.4.0/hy-ext-web.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-web.js)
+* PC：[https://hyext.msstatic.com/hy-ext/1.4.0/hy-ext-pc.js](https://hyext.msstatic.com/hy-ext/1.3.0/hy-ext-pc.js)
 * 虎牙直播APP：[https://www.npmjs.com/package/hyext-rn-sdk](https://www.npmjs.com/package/hyext-rn-sdk)
 * 虎牙助手APP：[https://www.npmjs.com/package/hyliveext-rn-sdk](https://www.npmjs.com/package/hyliveext-rn-sdk)
 
@@ -11,6 +11,7 @@
 
 | 版本 | 虎牙直播WEB端 | 虎牙直播APP | 虎牙助手（APP） | 虎牙PC开播端 | 虎牙PC观众端 |
 | - | - | - | - | - | - |
+| 1.4.0 | 已支持 | 7.4.5 | 不支持 | 4.9.0 | 不支持 |
 | 1.3.0 | 已支持 | 7.2.0 | 3.5.0 | 4.7.0 | 不支持 |
 | 1.2.0 | 已支持 | 7.1.0 | 3.4.6 | 4.5.3 | 不支持 |
 
@@ -60,3 +61,5 @@
 | | 文件 | [hyExt.fs.uploadImg](./hyExt.fs.uploadImg) | 上传图片 |
 | | 白板 | [hyExt.stream.addZone](./hyExt.stream.addZone) |【主播端】创建白板 |
 | | | [hyExt.stream.removeZone](./hyExt.stream.removeZone) |【主播端】删除白板 |
+| 控制 | 小程序入口 | [hyExt.action.showEntrance](./hyExt.action.showEntrance) | 【主播端】显示观众端小程序入口 |
+| | | [hyExt.action.closeEntrance](./hyExt.action.closeEntrance) | 【主播端】隐藏观众端小程序入口 |

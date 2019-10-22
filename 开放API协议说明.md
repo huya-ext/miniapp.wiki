@@ -24,6 +24,7 @@
          - getOpenNobleNotice: 开通续费贵族 
          - getOpenGuardianNotice: 开通续费守护
          - getUserMutedNotice: 房管禁言
+         - getShareLiveNotice: 分享直播间
     - reqId：在发送命令是客户端生成的唯一id，只是用于对应命令与命令对应的rsp；
 - (4)可以在同一个websocket连接中通过发送命令，来同时订阅多个事件，也可以取消订阅，更加灵活
 
@@ -69,16 +70,18 @@
 {
     "badgeName":"小九",
     "fansLevel":5,
-    "nobleLevel":2,
-    "itemName":"钞票枪",
-    "unionId":"xxxxxx",
+    "itemId":20206,
+    "itemName":"荧光棒",
+    "nobleLevel":2,   
     "presenterNick":"009一个字啊",
     "roomId":10004859,
     "sendItemComboHits":4,              //送礼连击数
     "sendItemCount":1,
     "sendNick":"我是一颗小虎牙",
     "senderAvatarurl":"http://huyaimg.msstatic.com/avatar/1025/06/fc11540e8d823369d21988b7b52996_180_135.jpg"，
-    "senderLevel":10                    //用户等级
+    "senderLevel":10,                   //用户等级
+    "totalPay":10,                      //此次送礼支付总额（单位：分）
+    "unionId":"xxxxxx"
 }
 ```
 #### 6.高级用户进场事件对应通用回包结构data字段，对应notice：getVipEnterBannerNotice
@@ -154,6 +157,21 @@
     "mutedUserText":"xxxxxxxxxxxxxxxxx",                      //公屏区的封禁内容，或者表示封禁入口途径（比如从榜单封禁）
     "mutedUserUnionId":"und91n4GT9DHuG/IkTIJV7gV7S2IB3C5Q8",  //被封禁用户的unionId
     "roomId":12214
+}
+```
+#### 11.分享直播间事件，对应notice：getShareLiveNotice
+```
+{
+    "actionUrl":"xxxxxxxxxxxxxx",                  //直播间跳转链接
+    "content":"",                                  //分享内容
+    "imageUrl":"",                                 //分享图片的url
+    "presenterUnionId":"xxxxxxxxxxxxxxx",
+    "roomId":16780937,
+    "shareType":0,                                 //分享类型，默认0
+    "sharerNick":"会飞的小小菠萝呀",
+    "sharerUnionId":"xxxxxxxxxxxxxxxx",
+    "subtitle":"",                                                       //直播间副标题
+    "title":"房间号16780937 -【星秀】大家好~欢迎大家来到小天儿的直播间"     //直播间标题
 }
 ```
 ### 二、返回json数据例子：
