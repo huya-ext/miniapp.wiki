@@ -1,1 +1,1 @@
-请移步 -> [web开发调试](https://dev.huya.com/docs/#/Web开发调试)
+请移步 -> [虎牙小程序官方文档](https://dev.huya.com/docs/)
