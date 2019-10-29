@@ -1,1 +1,1 @@
-请移步 -> [虎牙小程序SDK发布日志](https://github.com/huya-ext/miniapp/wiki/SDK历史版本说明)
+请移步 -> [虎牙小程序SDK发布日志](https://dev.huya.com/docs/#/SDK历史版本说明)
