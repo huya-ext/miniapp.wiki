@@ -45,11 +45,3 @@
 * [统一鉴权说明](https://github.com/huya-ext/miniapp/wiki/%E7%BB%9F%E4%B8%80%E9%89%B4%E6%9D%83%E8%AF%B4%E6%98%8E)
 * [开放API接入说明](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
 * [开放API 列表](https://github.com/huya-ext/miniapp/wiki/%E5%BC%80%E6%94%BEAPI-%E5%88%97%E8%A1%A8)
-
-## 小程序商店
-* 暂未开放
-
-## 敬请期待
-* 支付能力
-* 音视频能力
-* AI能力
