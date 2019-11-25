@@ -85,28 +85,54 @@ data: [
   prizeGoldbean: 100,
   giftInfoRoom: [
    {
-   roomId: 660002,
-   giftCnName: "稳住 能赢",
-   conUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_4__24_1553832476.jpg",
-   gifUrl: "http://huyaimg.msstatic.com/cdnimage/actprop/4_4__gif_1511423631.gif",      
-  },
-  {
-   roomId: 11423741,
-   giftCnName: "稳住 能赢",
-   gifUrl: "http://huyaimg.msstatic.com/cdnimage/actprop/4_4__gif_1511423631.gif",
-   iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_4__24_1553832476.jpg",   
-  }
+    roomId: 660002,
+    giftCnName: "稳住 能赢",
+    conUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_4__24_1553832476.jpg",
+    gifUrl: "http://huyaimg.msstatic.com/cdnimage/actprop/4_4__gif_1511423631.gif",      
+   },
+   {
+    roomId: 11423741,
+    giftCnName: "稳住 能赢",
+    gifUrl: "http://huyaimg.msstatic.com/cdnimage/actprop/4_4__gif_1511423631.gif",
+    iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_4__24_1553832476.jpg",   
+   },
+   ...
   ]
  },
  {
-  prizeSilverbean: -1,
+  giftId: 20206,
+  giftCnName: "荧光棒",
+  giftEnName: "glowstick",
+  iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/20206_1__24_1551927372.jpg",
+  gifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/20206_1__gif_1550645314.gif",
+  prizeYb: 0.1,
+  prizeGoldbean: 100,
+  prizeSilverbean: -1
+  giftInfoGame: [
+  {
+   gameId: 2793,
+   gameGiftCnName: "平底锅",
+   gameGifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/20206_2__gif_1527652163.gif",
+   gameIconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/20206_2__24_1554278820.jpg"
+  },
+  {
+   gameId: 3307,
+   gameGiftCnName: "空投箱",
+   gameGifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/20206_4__gif_1527652196.gif",
+   gameIconUrl: "http://huyaimg.msstatic.com/cdnimage/actprop/20206_4__24_1517557684.jpg",
+  },
+  ...
+ ]
+ }
+ {
+  giftId: 12,
   giftCnName: "藏宝图",
+  giftEnName: "bao",
   iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/12_1__24_1551927570.jpg",
   gifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/12_1__gif_1532944022.gif",
   prizeYb: 4999,
-  giftId: 12,
-  giftEnName: "bao",
   prizeGoldbean: 5000000
+  prizeSilverbean: -1,
  }
 ]
 }
