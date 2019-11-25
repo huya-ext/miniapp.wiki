@@ -30,8 +30,16 @@
 | data[]["prizeYb"]             | double     | 礼物对应虎牙币价格，注：小于0表示该方式不可用             |
 | data[]["prizeGoldbean"]             | int | 礼物对应金豆价格，注：小于0表示该方式不可用             |
 | data[]["prizeSilverbean"]             | int| 礼物对应银豆价格，注：小于0表示该方式不可用             |
-| data[]["giftInfoRoom"]             | string| 生效直播间属性，json格式             |
-| data[]["giftInfoGame"]             | string| 生效品类属性，json格式             |
+| data[]["giftInfoRoom"]             | string| json格式，生效直播间属性，表示该礼物所在直播间的特有属性             |
+| data[]["giftInfoRoom"][]['roomId']             | int | 生效直播间的房间号       | 
+| data[]["giftInfoRoom"][]['giftCnName']             | string | 生效直播间的礼物名称，表示该礼物本直播间的礼物名称       | 
+| data[]["giftInfoRoom"][]['iconUrl']             | string | 生效直播间的礼物图标url      | 
+| data[]["giftInfoRoom"][]['gifUrl']             | string | 生效直播间的礼物gif url       | 
+| data[]["giftInfoGame"]             | string| json格式，生效品类属性，表示该礼物所在品类的特有属性             |
+| data[]["giftInfoGame"][]['gameId']             | int | 生效品类的品类id       | 
+| data[]["giftInfoGame"][]['gameGifUrl']             | string | 生效品类的礼物名称，表示该礼物本品类下的礼物名称       | 
+| data[]["giftInfoGame"][]['gameIconUrl']             | string | 生效品类的礼物图标url      | 
+| data[]["giftInfoGame"][]['gameGiftCnName']             | string | 生效品类的礼物gif url       | 
 
 ##### 接口返回码
 
