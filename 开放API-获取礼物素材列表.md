@@ -30,8 +30,8 @@
 | data[]["prizeYb"]             | double     | 礼物对应虎牙币价格，注：小于0表示该方式不可用             |
 | data[]["prizeGoldbean"]             | int | 礼物对应金豆价格，注：小于0表示该方式不可用             |
 | data[]["prizeSilverbean"]             | int| 礼物对应银豆价格，注：小于0表示该方式不可用             |
-| data[]["giftInfoRoom"]                | string| json格式，生效直播间属性，表示该礼物所在直播间的特有属性|
-| data[]["giftInfoGame"]                | string| json格式，生效品类属性，表示该礼物所在品类的特有属性 |
+| data[]["giftInfoRoom"]                | string| json格式，生效直播间属性，表示该礼物所在直播间的特有属性，详见giftInfoRoom字段说明|
+| data[]["giftInfoGame"]                | string| json格式，生效品类属性，表示该礼物所在品类的特有属性，详见giftInfoRoom字段说明 |
 
 ##### giftInfoRoom字段说明
 
@@ -75,14 +75,28 @@ code: 200,
 message: "成功",
 data: [
  {
-  prizeSilverbean: 1000,
+  giftId: 4,
   giftCnName: "虎粮",
+  giftEnName: "huliang",
   iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_1__24_1551927228.jpg",
   gifUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_1__gif_1532944034.gif",
-  prizeYb: 0.1,
-  giftId: 4,
-  giftEnName: "huliang",
-  prizeGoldbean: 100
+  prizeYb: 0.1, 
+  prizeSilverbean: 1000,
+  prizeGoldbean: 100,
+  giftInfoRoom: [
+   {
+   roomId: 660002,
+   giftCnName: "稳住 能赢",
+   conUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_4__24_1553832476.jpg",
+   gifUrl: "http://huyaimg.msstatic.com/cdnimage/actprop/4_4__gif_1511423631.gif",      
+  },
+  {
+   roomId: 11423741,
+   giftCnName: "稳住 能赢",
+   gifUrl: "http://huyaimg.msstatic.com/cdnimage/actprop/4_4__gif_1511423631.gif",
+   iconUrl: "https://huyaimg.msstatic.com/cdnimage/actprop/4_4__24_1553832476.jpg",   
+  }
+  ]
  },
  {
   prizeSilverbean: -1,
