@@ -31,7 +31,7 @@
 | data[]["prizeGoldbean"]             | int | 礼物对应金豆价格，注：小于0表示该方式不可用             |
 | data[]["prizeSilverbean"]             | int| 礼物对应银豆价格，注：小于0表示该方式不可用             |
 | data[]["giftInfoRoom"]             | string| 生效直播间属性，json格式             |
-| data[]["giftInfoRoom"]             | string| 生效品类属性，json格式             |
+| data[]["giftInfoGame"]             | string| 生效品类属性，json格式             |
 
 ##### 接口返回码
 
