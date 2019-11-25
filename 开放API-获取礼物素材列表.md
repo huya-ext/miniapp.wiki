@@ -30,10 +30,10 @@
 | data[]["prizeYb"]             | double     | 礼物对应虎牙币价格，注：小于0表示该方式不可用             |
 | data[]["prizeGoldbean"]             | int | 礼物对应金豆价格，注：小于0表示该方式不可用             |
 | data[]["prizeSilverbean"]             | int| 礼物对应银豆价格，注：小于0表示该方式不可用             |
-| data[]["giftInfoRoom"]                | string| json格式，生效直播间属性，表示该礼物所在直播间的特有属性，详细见giftInfoRoom字段说明            |
-| data[]["giftInfoGame"]                | string| json格式，生效品类属性，表示该礼物所在品类的特有属性，详细见giftInfoGame字段说明             |
+| data[]["giftInfoRoom"]                | string| json格式，生效直播间属性，表示该礼物所在直播间的特有属性|
+| data[]["giftInfoGame"]                | string| json格式，生效品类属性，表示该礼物所在品类的特有属性 |
 
-##### giftInfoRoom字段
+##### giftInfoRoom字段说明
 
 | 字段名称           | 类型       | 描述                       |
 | -------           | -------    | -------                  |
@@ -42,7 +42,7 @@
 | iconUrl               | string | 生效直播间的礼物图标url      | 
 | gifUrl                 | string | 生效直播间的礼物gif url       | 
 
-##### giftInfoGame字段
+##### giftInfoGame字段说明
 
 | 字段名称           | 类型       | 描述                       |
 | -------           | -------    | -------                  |
