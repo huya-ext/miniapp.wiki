@@ -35,6 +35,8 @@
 
 ##### giftInfoRoom字段
 
+| 字段名称           | 类型       | 描述                       |
+| -------           | -------    | -------                  |
 | roomId                 | int | 生效直播间的房间号       | 
 | giftCnName             | string | 生效直播间的礼物名称，表示该礼物在本直播间的礼物名称       | 
 | iconUrl               | string | 生效直播间的礼物图标url      | 
@@ -42,6 +44,8 @@
 
 ##### giftInfoGame字段
 
+| 字段名称           | 类型       | 描述                       |
+| -------           | -------    | -------                  |
 gameId                | int | 生效品类的品类id       | 
 gameGifUrl             | string | 生效品类的礼物名称，表示该礼物在本品类下的礼物名称       | 
 gameIconUrl             | string | 生效品类的礼物图标url      | 
