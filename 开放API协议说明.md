@@ -25,6 +25,7 @@
          - getOpenGuardianNotice: 开通续费守护
          - getUserMutedNotice: 房管禁言
          - getShareLiveNotice: 分享直播间
+         - getCaptionsNotice: 直播间语音识别字幕
     - reqId：在发送命令是客户端生成的唯一id，只是用于对应命令与命令对应的rsp；
 - (4)可以在同一个websocket连接中通过发送命令，来同时订阅多个事件，也可以取消订阅，更加灵活
 
@@ -68,34 +69,34 @@
 #### 5.送礼事件对应通用回包结构data字段，对应notice：getSendItemNotice
 ```
 {
-    "badgeName":"小九",
-    "fansLevel":5,
-    "itemId":20206,
-    "itemName":"荧光棒",
-    "nobleLevel":2,   
-    "presenterNick":"009一个字啊",
-    "roomId":10004859,
+    "badgeName":"小九",                 //粉丝徽章名称
+    "fansLevel":5,                      //粉丝徽章等级
+    "itemId":20206,                     //礼物id
+    "itemName":"荧光棒",                 //礼物名称
+    "nobleLevel":2,                     //贵族等级
+    "presenterNick":"009一个字啊",       //主播昵称
+    "roomId":10004859,                  //房间号
     "sendItemComboHits":4,              //送礼连击数
-    "sendItemCount":1,
-    "sendNick":"我是一颗小虎牙",
+    "sendItemCount":1,                  //送礼数量
+    "sendNick":"我是一颗小虎牙",         //送礼用户昵称
     "senderAvatarurl":"http://huyaimg.msstatic.com/avatar/1025/06/fc11540e8d823369d21988b7b52996_180_135.jpg"，
     "senderLevel":10,                   //用户等级
     "totalPay":10,                      //此次送礼支付总额（单位：分）
-    "unionId":"xxxxxx"
+    "unionId":"xxxxxx"                  //送礼用户唯一加密字符串id
 }
 ```
 #### 6.高级用户进场事件对应通用回包结构data字段，对应notice：getVipEnterBannerNotice
 ```
 {
-    "badgeName":"小九",
-    "fansLevel":5,
-    "nobleLevel":6,
-    "nobleName":"帝皇",
-    "unionId":"xxxxxx",
-    "roomId":10004859,
+    "badgeName":"小九",       //粉丝徽章名称
+    "fansLevel":5,            //粉丝等级
+    "nobleLevel":6,          //贵族等级
+    "nobleName":"帝皇",       //贵族名称
+    "unionId":"xxxxxx",      //进场用户唯一加密字符串id
+    "roomId":10004859,       //房间号
     "userAvatarUrl":"http://test.huyaimg.msstatic.com/avatar/1060/b5/f3cccacf0a4efdcb0dacfaf6ed32b3_180_135.jpg?1510058616",
-    "userNick":"仙剑其夏装",
-    "userLevel":10           //用户等级
+    "userNick":"仙剑其夏装",  //进场用户昵称
+    "userLevel":10           //进场用户等级
 }
 ```
 #### 7.上电视中奖事件，对应notice：getOnTVAwardNotice
@@ -116,14 +117,14 @@
     "endTime":1569686399,           //贵族失效unix时间戳
     "openFlag":1,                   //1代表首次(非贵族开通任一贵族,或者低等级贵族更换高等级的贵族操作,都并入到首开)，2代表续费
     "months":1,                     //开通月数
-    "nobleLevel":6,
-    "nobleName":"帝皇",
-    "presenterNick":"‘九九\"啊哈哈",
+    "nobleLevel":6,                 //贵族等级
+    "nobleName":"帝皇",             //贵族名称
+    "presenterNick":"‘九九\"啊哈哈", //主播昵称
     "roomId":10004859,
-    "unionId":"unKbNwiZUXelTGihqCaRum3ky5QbomoGog",
-    "userAvatarUrl":"",
+    "unionId":"unKbNwiZUXelTGihqCaRum3ky5QbomoGog",  //用户唯一加密字符串id
+    "userAvatarUrl":"",             //用户头像
     "userLevel":14,                 //用户等级
-    "userNick":"xxxxxxxx"
+    "userNick":"xxxxxxxx"           //用户昵称
 }
 ```
 #### 9.开通续费守护事件，对应notice：getOpenGuardianNotice
@@ -134,12 +135,12 @@
     "openDays":60,                  //开通或者续费天数
     "lastGuardianLevel":1,          //开通或者续费之前的守护等级
     "openGuardianLevel":3,          //开通或续费后守护等级
-    "presenterNick":"‘九九\"啊哈哈",
+    "presenterNick":"‘九九\"啊哈哈", //主播昵称
     "roomId":10004859,
-    "unionId":"unKbNwiZUXelTGihqCaRum3ky5QbomoGog",
-    "userAvatarUrl":"",
+    "unionId":"unKbNwiZUXelTGihqCaRum3ky5QbomoGog",  //用户唯一加密字符串id
+    "userAvatarUrl":"",             //用户头像
     "userLevel":14,                 //用户等级
-    "userNick":"xxxxxxxx"
+    "userNick":"xxxxxxxx"           //用户昵称
 }
 ```
 #### 10.房管禁言事件，对应notice：getUserMutedNotice
@@ -165,13 +166,22 @@
     "actionUrl":"xxxxxxxxxxxxxx",                  //直播间跳转链接
     "content":"",                                  //分享内容
     "imageUrl":"",                                 //分享图片的url
-    "presenterUnionId":"xxxxxxxxxxxxxxx",
-    "roomId":16780937,
+    "presenterUnionId":"xxxxxxxxxxxxxxx",          //主播唯一加密字符串id
+    "roomId":16780937,                             //房间号
     "shareType":0,                                 //分享类型，默认0
-    "sharerNick":"会飞的小小菠萝呀",
-    "sharerUnionId":"xxxxxxxxxxxxxxxx",
+    "sharerNick":"会飞的小小菠萝呀",                 //分享直播间用户昵称
+    "sharerUnionId":"xxxxxxxxxxxxxxxx",            //分享直播间用户唯一加密字符串id
     "subtitle":"",                                                       //直播间副标题
     "title":"房间号16780937 -【星秀】大家好~欢迎大家来到小天儿的直播间"     //直播间标题
+}
+```
+#### 12.直播间语音识别字幕，对应notice：getCaptionsNotice
+```
+{
+    "roomId":12345,                         //房间号
+    "pts":321434,                           //音频pts
+    "duration":10,                          //音频流持续时间，单位：s
+    "text":"xxxxxx",                        //语音识别出的文本内容
 }
 ```
 ### 二、返回json数据例子：
