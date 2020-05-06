@@ -62,7 +62,7 @@
     "sendNick":"我是一颗小虎牙",       //发送弹幕的用户昵称
     "senderAvatarUrl":"",             //发送弹幕的用户头像
     "senderGender":1,                //发送弹幕的用户性别
-    "senderLevel":10,                //用户等级
+    "senderLevel":10                 //用户等级
 }
 ```
 #### 5.送礼事件对应通用回包结构data字段，对应notice：getSendItemNotice
